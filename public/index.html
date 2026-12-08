@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AKSAM — Alf Kessab Al Maghreb | Nutrition Animale &amp; Négoce Céréales — Bir Jdid, Maroc</title>
+  <meta name="description" content="AKSAM (Alf Kessab Al Maghreb) — Fabricant industriel d'aliments composés pour ruminants (BOVI engraissement, vaches laitières, ovins), volailles, équins et négoce de céréales à Bir Jdid, Maroc." />
+  <meta property="og:title" content="AKSAM — Alf Kessab Al Maghreb | Nutrition Animale de Précision" />
+  <meta property="og:description" content="Unité industrielle d'aliments composés pour bétail et négoce de céréales à Bir Jdid, Maroc. Gammes BOVI, Lait, Ovins &amp; Export." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter+Tight:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>html,body{background-color:#ECEBE4;color:#111814;}</style>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- ===================================================================
+       Floating Header & Segmented Sliding Pill Nav
+       =================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#accueil" class="brand-pill" aria-label="AKSAM — Alf Kessab Al Maghreb">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0A120E"/>
+          <path d="M18 46L30.5 16H35.5L48 46H40.8L38 38.8H26.4L23.6 46H18ZM28.6 33H35.8L32.2 23.4L28.6 33Z" fill="#ECEBE4"/>
+          <path d="M44 16H50V22" stroke="#1E824F" stroke-width="3.2" stroke-linecap="square"/>
+          <circle cx="49" cy="45" r="3.5" fill="#B82552"/>
+        </svg>
+        <span class="brand-wordmark">AKSAM<sup>®</sup></span>
+      </a>
+
+      <nav class="nav-pill" id="desktopNav" aria-label="Navigation principale">
+        <span class="nav-slider" id="navSlider" aria-hidden="true"></span>
+        <a href="#accueil" class="nav-link is-active" data-i18n="nav.home">Accueil</a>
+        <a href="#gammes" class="nav-link" data-i18n="nav.products">Gammes</a>
+        <a href="#calculateur" class="nav-link" data-i18n="nav.calc">Calculateur</a>
+        <a href="#usine" class="nav-link" data-i18n="nav.plant">L'Usine</a>
+        <a href="#export" class="nav-link" data-i18n="nav.export">Export</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Choisir la langue">
+          <button type="button" class="lang-btn is-active" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="ar">عربي</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <a href="#contact" class="btn btn-primary header-cta">
+          <span data-i18n="nav.cta">Devis B2B</span>
+          <span class="btn-arrow" aria-hidden="true">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+              <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 6.5H17M3 13.5H17" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-head">
+      <span class="brand-wordmark" style="color:#F4F5F0;">AKSAM<sup>®</sup></span>
+      <button type="button" class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Fermer le menu">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M4 4L14 14M14 4L4 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-drawer-nav" aria-label="Navigation mobile">
+      <a href="#accueil" data-drawer-link data-i18n="nav.home">Accueil</a>
+      <a href="#gammes" data-drawer-link data-i18n="nav.products">Gammes</a>
+      <a href="#calculateur" data-drawer-link data-i18n="nav.calc">Calculateur</a>
+      <a href="#usine" data-drawer-link data-i18n="nav.plant">L'Usine</a>
+      <a href="#export" data-drawer-link data-i18n="nav.export">Export</a>
+      <a href="#contact" data-drawer-link data-i18n="nav.cta">Devis B2B</a>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <a href="tel:+212661966072" class="btn btn-light" style="width:100%;">+212 661 96 60 72</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===================================================================
+         Section 1 — Architectural Hero
+         =================================================================== -->
+    <section class="hero" id="accueil">
+      <div class="hero-media-wrap">
+        <img
+          src="/images/hero-plant.jpg"
+          alt="Unité industrielle et batterie de silos AKSAM à Bir Jdid, Maroc"
+          class="hero-media"
+          id="heroMedia"
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">BIR JDID · MAROC · EST. 2009</span>
+          </div>
+
+          <h1 class="hero-title" id="heroTitle">
+            <span class="line-mask"><span class="line-inner" data-i18n="hero.line1">NUTRITION</span></span>
+            <span class="line-mask"><span class="line-inner" data-i18n="hero.line2">ANIMALE DE</span></span>
+            <span class="line-mask"><span class="line-inner accent-word" data-i18n="hero.line3">PRÉCISION.</span></span>
+          </h1>
+
+          <p class="hero-sub" data-i18n="hero.sub">
+            Fabrication industrielle d'aliments composés pour ruminants, volailles et équins, et négoce de céréales au cœur de l'axe Chaouia–Doukkala.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">
+              <span data-i18n="hero.ctaPrimary">Demander un Devis B2B</span>
+              <span class="btn-arrow" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+
+            <a href="#calculateur" class="btn btn-glass">
+              <span data-i18n="hero.ctaSecondary">Estimer mon Tonnage</span>
+            </a>
+          </div>
+
+          <div class="hero-stats-frame">
+            <div class="hero-stat-card hero-stat-card--dark">
+              <div class="hero-stat-num tabular" data-count="15" data-suffix="+">15+</div>
+              <div class="hero-stat-label" data-i18n="hero.stat1">Années d'expertise industrielle en nutrition animale</div>
+            </div>
+            <div class="hero-stat-card hero-stat-card--light">
+              <div class="hero-stat-num tabular" data-count="8" data-suffix="+">8+</div>
+              <div class="hero-stat-label" data-i18n="hero.stat2">Silos de stockage grande capacité · Site Bir Jdid</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-status-pill">
+            <span class="hero-status-check" aria-hidden="true">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M2.5 6.3L4.9 8.7L9.5 3.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <span data-i18n="hero.status">Enlèvement Usine · Lun–Sam 08h00–17h00</span>
+          </div>
+
+          <div class="brand-plate">
+            <div class="brand-plate-top">
+              <div class="brand-plate-id">
+                <svg width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                  <rect width="64" height="64" rx="14" fill="#15623B"/>
+                  <path d="M18 46L30.5 16H35.5L48 46H40.8L38 38.8H26.4L23.6 46H18ZM28.6 33H35.8L32.2 23.4L28.6 33Z" fill="#FFFFFF"/>
+                </svg>
+                <div>
+                  <div class="brand-plate-name ltr-isolate">AKSAM</div>
+                  <div class="brand-plate-full ltr-isolate">Alf Kessab Al Maghreb S.A.R.L.</div>
+                </div>
+              </div>
+              <span class="brand-plate-badge" data-i18n="hero.plateBadge">Gamme BOVI</span>
+            </div>
+            <div class="brand-plate-meta tabular">
+              <span class="ltr-isolate">Km 5.3 RP 3475 · Laghdira</span>
+              <span class="ltr-isolate">33°16'N · 7°58'W</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Section 2 — Obsidian Ticker Bar, Scroll-Filled Manifesto & Lab Split
+         =================================================================== -->
+    <section class="obsidian-section" id="manifeste">
+      <div class="ticker-bar">
+        <div class="container ticker-inner">
+          <span>EST. 2009 <span class="ticker-muted">· ALF KESSAB AL MAGHREB</span></span>
+          <a href="#gammes" class="scroll-cue">
+            <span data-i18n="ticker.scroll">EXPLORER NOS GAMMES</span>
+            <span class="scroll-cue-circle" aria-hidden="true">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+                <path d="M6.5 2.5V10.5M6.5 10.5L3 7M6.5 10.5L10 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </a>
+          <span class="ticker-muted" data-i18n="ticker.axis">CASABLANCA · BIR JDID · JORF LASFAR</span>
+        </div>
+      </div>
+
+      <div class="container manifesto-wrap">
+        <p class="manifesto-text" id="manifestoText" data-i18n="manifesto.text">
+          Nous formulons des aliments composés avec la rigueur d'un industriel et l'exigence de l'éleveur marocain. Chaque tonne produite à Bir Jdid transforme des céréales sélectionnées en croissance mesurable, rendement laitier durable et rentabilité réelle sur le terrain.
+        </p>
+        <p class="manifesto-sub">
+          <strong data-i18n="manifesto.subStrong">De la sélection portuaire jusqu'à l'auge.</strong>
+          <span data-i18n="manifesto.subMuted"> Conçu pour les exploitations modernes, les coopératives et les revendeurs exigeants.</span>
+        </p>
+      </div>
+
+      <div class="container quality-split">
+        <div class="quality-grid">
+          <div class="quality-photo-frame reveal">
+            <img
+              src="/images/grain-lab.jpg"
+              alt="Matières premières sélectionnées et granulés d'aliments composés AKSAM"
+              loading="lazy"
+              width="1200"
+              height="900"
+            />
+            <div class="quality-photo-caption">
+              <span data-i18n="quality.caption">Contrôle matières premières · Maïs, Orge, Soja &amp; Granulés</span>
+              <span class="tabular" style="color:#9EE9BE;font-weight:600;">ONSSA</span>
+            </div>
+          </div>
+
+          <div class="quality-pillars reveal">
+            <div class="pillar-row">
+              <div class="pillar-idx">01</div>
+              <div>
+                <h3 class="pillar-title" data-i18n="quality.p1Title">Approvisionnement Bi-Portuaire Maîtrisé</h3>
+                <p class="pillar-desc" data-i18n="quality.p1Desc">
+                  Implantée entre les ports de Casablanca et de Jorf Lasfar, notre unité sécurise l'importation directe de maïs jaune, tourteau de soja, orge et compléments nutritionnels avec un stockage haute capacité en silos ventilés.
+                </p>
+              </div>
+            </div>
+
+            <div class="pillar-row">
+              <div class="pillar-idx">02</div>
+              <div>
+                <h3 class="pillar-title" data-i18n="quality.p2Title">Formulation Précision &amp; Granulation Homogène</h3>
+                <p class="pillar-desc" data-i18n="quality.p2Desc">
+                  Chaque formule — de l'engraissement bovin BOVI à la vache laitière haute production — est calibrée pour maximiser l'indice de consommation, l'appétence et la stabilité digestive du cheptel.
+                </p>
+              </div>
+            </div>
+
+            <div class="pillar-row">
+              <div class="pillar-idx">03</div>
+              <div>
+                <h3 class="pillar-title" data-i18n="quality.p3Title">Discipline Sanitaire &amp; Fiabilité Commerciale</h3>
+                <p class="pillar-desc" data-i18n="quality.p3Desc">
+                  Production alignée sur le cadre sanitaire ONSSA, traçabilité des lots, et solidité financière reconnue dans les échanges B2B (référencement Coface Quality Label).
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Section 3 — Product Catalog (Warm Alabaster Sheet)
+         =================================================================== -->
+    <section class="sheet-light" id="gammes">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <span>// 01</span>
+              <span data-i18n="products.kicker">GAMMES &amp; FICHES TECHNIQUES</span>
+            </div>
+            <h2 class="section-title" data-i18n="products.title">Des formulations calibrées pour chaque filière d'élevage.</h2>
+          </div>
+          <p class="section-lead" data-i18n="products.lead">
+            Consultez nos gammes phares en sacs de 50 kg ou en vrac départ usine Bir Jdid, avec fiches techniques consultables et devis direct selon votre tonnage.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="productFilters" role="tablist" aria-label="Filtrer par filière">
+          <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">Toutes les gammes</button>
+          <button type="button" class="filter-tab" data-filter="bovi" role="tab" aria-selected="false" data-i18n="filter.bovi">Bovins · BOVI</button>
+          <button type="button" class="filter-tab" data-filter="dairy" role="tab" aria-selected="false" data-i18n="filter.dairy">Vaches Laitières</button>
+          <button type="button" class="filter-tab" data-filter="sheep" role="tab" aria-selected="false" data-i18n="filter.sheep">Ovins</button>
+          <button type="button" class="filter-tab" data-filter="poultry" role="tab" aria-selected="false" data-i18n="filter.poultry">Volailles &amp; Équins</button>
+          <button type="button" class="filter-tab" data-filter="cereals" role="tab" aria-selected="false" data-i18n="filter.cereals">Négoce Céréales</button>
+        </div>
+
+        <div class="category-spotlight reveal" id="categorySpotlight">
+          <div class="spotlight-media">
+            <img id="spotlightImg" src="/images/bovi-cattle.jpg" alt="Bovins à l'engraissement gamme BOVI AKSAM" loading="lazy" />
+          </div>
+          <div class="spotlight-body">
+            <span class="spotlight-tag" id="spotlightTag">GAMME PHARE · RUMINANTS</span>
+            <h3 class="spotlight-title" id="spotlightTitle">Performance d'engraissement &amp; rendement laitier</h3>
+            <p class="spotlight-desc" id="spotlightDesc">
+              Nos aliments composés BOVI et Lait accompagnent les ateliers d'engraissement et élevages laitiers de la Chaouia–Doukkala et de tout le Royaume avec une régularité constante.
+            </p>
+            <div class="spotlight-chips" id="spotlightChips">
+              <span class="chip">Sacs 50 kg</span>
+              <span class="chip">Vrac Camion</span>
+              <span class="chip">Granulé Haute Tenue</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid"></div>
+
+        <p class="catalog-disclaimer" data-i18n="products.disclaimer">
+          * Les plages nutritionnelles présentées sont des repères techniques indicatifs. Les fiches analytiques complètes et formulations adaptées à vos fourrages sont fournies par notre équipe commerciale et technique sur demande.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Section 4 — Interactive B2B Ration & Tonnage Calculator
+         =================================================================== -->
+    <section class="calculator-section" id="calculateur">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">
+              <span>// 02</span>
+              <span data-i18n="calc.kicker">SIMULATEUR B2B</span>
+            </div>
+            <h2 class="section-title" data-i18n="calc.title">Estimez votre besoin en tonnage avant de commander.</h2>
+          </div>
+          <p class="section-lead" data-i18n="calc.lead">
+            Dimensionnez rapidement vos volumes mensuels ou saisonniers en tonnes et sacs de 50 kg, puis transmettez le récapitulatif directement au bureau commercial AKSAM.
+          </p>
+        </div>
+
+        <div class="calc-shell">
+          <div class="calc-controls">
+            <div>
+              <div class="calc-group-label">
+                <span data-i18n="calc.step1">1. Type d'élevage ou profil acheteur</span>
+              </div>
+              <div class="species-grid" id="calcSpeciesGrid">
+                <button type="button" class="species-btn is-active" data-species="bovi">
+                  <strong data-i18n="calc.spBovi">Bovins Engraissement</strong>
+                  <span data-i18n="calc.spBoviSub">Gamme BOVI · ~6,5 kg / tête / j</span>
+                </button>
+                <button type="button" class="species-btn" data-species="dairy">
+                  <strong data-i18n="calc.spDairy">Vaches Laitières</strong>
+                  <span data-i18n="calc.spDairySub">Gamme Lait · ~7,5 kg / tête / j</span>
+                </button>
+                <button type="button" class="species-btn" data-species="sheep">
+                  <strong data-i18n="calc.spSheep">Ovins Engraissement</strong>
+                  <span data-i18n="calc.spSheepSub">Gamme Ovin · ~1,1 kg / tête / j</span>
+                </button>
+                <button type="button" class="species-btn" data-species="reseller">
+                  <strong data-i18n="calc.spReseller">Revendeur / Dépôt</strong>
+                  <span data-i18n="calc.spResellerSub">Commande palettes &amp; camions complets</span>
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <div class="calc-group-label">
+                <span id="calcCountLabel" data-i18n="calc.step2">2. Effectif du cheptel (têtes)</span>
+                <span class="tabular" id="calcCountHint" style="color:var(--accent);">80 têtes</span>
+              </div>
+              <div class="range-row">
+                <input type="range" id="calcRange" class="range-slider" min="10" max="1000" step="10" value="80" aria-label="Quantité" />
+                <input type="number" id="calcNumber" class="range-number tabular" min="5" max="5000" value="80" aria-label="Saisie directe" />
+              </div>
+            </div>
+
+            <div>
+              <div class="calc-group-label">
+                <span data-i18n="calc.step3">3. Horizon d'approvisionnement</span>
+              </div>
+              <div class="cycle-pills" id="calcCycles">
+                <button type="button" class="cycle-pill is-active" data-days="30" data-i18n="calc.d30">30 jours</button>
+                <button type="button" class="cycle-pill" data-days="60" data-i18n="calc.d60">60 jours</button>
+                <button type="button" class="cycle-pill" data-days="90" data-i18n="calc.d90">90 jours</button>
+                <button type="button" class="cycle-pill" data-days="180" data-i18n="calc.d180">180 jours</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-output">
+            <div class="calc-output-inner">
+              <div class="calc-result-kicker" data-i18n="calc.outKicker">VOLUME ESTIMÉ · DÉPART USINE BIR JDID</div>
+              <div class="calc-big-tonnage tabular" id="calcTons">15,6 T</div>
+              <div class="calc-recommended" id="calcRecommended">Gamme conseillée : BOVI Croissance &amp; Finition</div>
+
+              <div class="calc-breakdown">
+                <div class="calc-mini-box">
+                  <span data-i18n="calc.sacksLabel">Équivalent sacs 50 kg</span>
+                  <strong class="tabular" id="calcSacks">312 sacs</strong>
+                </div>
+                <div class="calc-mini-box">
+                  <span data-i18n="calc.dailyLabel">Repère journalier</span>
+                  <strong class="tabular" id="calcDaily">520 kg / j</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-output-inner" style="display:flex;flex-direction:column;gap:14px;">
+              <p class="calc-note" data-i18n="calc.disclaimer">
+                Simulation indicative basée sur des moyennes de consommation d'aliments composés. Tarif usine et logistique établis sur devis selon volume et zone de livraison.
+              </p>
+              <button type="button" class="btn btn-light" id="calcApplyBtn" style="width:100%;">
+                <span data-i18n="calc.applyCta">Pré-remplir mon Devis avec ce Tonnage</span>
+                <span class="btn-arrow" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                    <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Section 5 — Industrial Infrastructure & Bordered Trust Panel
+         =================================================================== -->
+    <section class="trust-section" id="usine">
+      <div class="container">
+        <div class="trust-panel reveal">
+          <div>
+            <div class="section-kicker" style="color:#9EE9BE;">
+              <span>// 03</span>
+              <span data-i18n="plant.kicker">INFRASTRUCTURE &amp; CONFIANCE</span>
+            </div>
+            <h2 class="trust-heading" data-i18n="plant.title">Ancrée à Bir Jdid, connectée aux ports et aux bassins d'élevage.</h2>
+            <p class="trust-desc" data-i18n="plant.desc">
+              Notre site industriel sur la RP 3475 à Laghdira (Bir Jdid) combine une batterie de silos de grande capacité, une ligne de granulation dédiée et des entrepôts palettisés pour assurer des enlèvements fluides 6 jours sur 7.
+            </p>
+            <div class="port-strip">
+              <span class="port-pill" data-i18n="plant.p1">~50 km Port de Casablanca</span>
+              <span class="port-pill" data-i18n="plant.p2">~60 km Port de Jorf Lasfar</span>
+              <span class="port-pill" data-i18n="plant.p3">Bassin Chaouia–Doukkala</span>
+            </div>
+          </div>
+
+          <div class="trust-cards">
+            <div class="trust-card trust-card--light">
+              <div class="star-row" aria-label="4,1 sur 5 étoiles">
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8L10 14.8l-5.3 2.7 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8L10 14.8l-5.3 2.7 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8L10 14.8l-5.3 2.7 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8L10 14.8l-5.3 2.7 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="currentColor" opacity="0.28"><path d="M10 1.5l2.6 5.3 5.9.8-4.2 4.1 1 5.8L10 14.8l-5.3 2.7 1-5.8-4.2-4.1 5.9-.8L10 1.5z"/></svg>
+              </div>
+              <div>
+                <div class="trust-metric trust-metric--score tabular">4,1<span style="font-size:20px;opacity:0.55;">/5</span></div>
+                <div class="trust-label" data-i18n="plant.c1Title">Note Google Clients</div>
+                <p class="trust-sub" data-i18n="plant.c1Sub">80 % d'avis 4 et 5 étoiles saluant la qualité agro-alimentaire et la fiabilité fournisseur.</p>
+              </div>
+            </div>
+
+            <div class="trust-card trust-card--dark">
+              <div style="width:40px;height:40px;border-radius:12px;background:rgba(30,130,79,0.2);border:1px solid rgba(30,130,79,0.45);display:flex;align-items:center;justify-content:center;color:#9EE9BE;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 3l7 3v6c0 5-3.2 8.2-7 9-3.8-.8-7-4-7-9V6l7-3z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+              </div>
+              <div>
+                <div class="trust-metric">COFACE</div>
+                <div class="trust-label" data-i18n="plant.c2Title">Qualité &amp; Solvabilité B2B</div>
+                <p class="trust-sub" data-i18n="plant.c2Sub">Référencement Coface Quality Label et conformité au cadre réglementaire ONSSA.</p>
+              </div>
+            </div>
+
+            <div class="trust-card trust-card--media">
+              <img src="/images/dairy-farm.jpg" alt="Élevage laitier moderne partenaire au Maroc" loading="lazy" />
+              <div class="trust-card--media-caption">
+                <div class="trust-metric" style="font-size:26px;">SIAM</div>
+                <div class="trust-label" data-i18n="plant.c3Title">Présence Nationale</div>
+                <p class="trust-sub" style="opacity:0.86;" data-i18n="plant.c3Sub">Exposant au Salon International de l'Agriculture au Maroc (Meknès).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Section 6 — Export & Institutional Partnerships
+         =================================================================== -->
+    <section class="export-section" id="export">
+      <div class="container export-grid">
+        <div>
+          <div class="section-kicker" style="color:#9EE9BE;">
+            <span>// 04</span>
+            <span data-i18n="export.kicker">EXPORT &amp; GRANDS COMPTES</span>
+          </div>
+          <h2 class="section-title" style="color:#F4F5F0;margin-bottom:20px;" data-i18n="export.title">
+            Un partenaire industriel prêt pour les coopératives et l'export africain.
+          </h2>
+          <p class="trust-desc" style="max-width:480px;" data-i18n="export.lead">
+            Au-delà du marché national, AKSAM accompagne les coopératives laitières, grands ateliers d'engraissement, appels d'offres institutionnels et importateurs d'Afrique de l'Ouest grâce à une logistique portuaire réactive.
+          </p>
+          <button type="button" class="btn btn-accent" id="exportCtaBtn">
+            <span data-i18n="export.cta">Contacter la Direction Export</span>
+            <span class="btn-arrow" aria-hidden="true">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+        </div>
+
+        <div class="export-list reveal">
+          <div class="export-item">
+            <div class="export-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="export.i1Title">Corridor Export Casablanca &amp; Jorf Lasfar</h3>
+              <p data-i18n="export.i1Desc">Expédition facilitée par conteneurs 20' et 40' ou lots palettisés vers les marchés d'Afrique de l'Ouest et partenaires régionaux.</p>
+            </div>
+          </div>
+
+          <div class="export-item">
+            <div class="export-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 7l9-4 9 4-9 4-9-4z"/>
+                <path d="M3 12l9 4 9-4M3 17l9 4 9-4"/>
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="export.i2Title">Conditionnement Flexible &amp; Négoce Céréales</h3>
+              <p data-i18n="export.i2Desc">Livraison en sacs 50 kg, big-bags ou vrac pour les aliments composés ainsi que pour le négoce de céréales et légumineuses.</p>
+            </div>
+          </div>
+
+          <div class="export-item">
+            <div class="export-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M9 12h6M9 16h6M7 4h10a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="export.i3Title">Dossiers Techniques &amp; Contrats Cadres</h3>
+              <p data-i18n="export.i3Desc">Interlocuteurs dédiés pour les fournisseurs internationaux de matières premières, coopératives agricoles et contrats d'approvisionnement annuels.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Section 7 — B2B Contact & Quote Desk
+         =================================================================== -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-kicker">
+            <span>// 05</span>
+            <span data-i18n="contact.kicker">CONTACT &amp; DEVIS B2B</span>
+          </div>
+          <h2 class="section-title" data-i18n="contact.title">Parlez directement à notre équipe commerciale.</h2>
+          <p class="section-lead" style="margin-top:14px;" data-i18n="contact.lead">
+            Demandez un tarif départ usine Bir Jdid, une ouverture de compte revendeur ou un dossier export. Réponse rapide par téléphone et WhatsApp professionnel.
+          </p>
+
+          <div class="info-stack">
+            <div class="info-card">
+              <div class="info-card-label" data-i18n="contact.plantLabel">Unité Industrielle (Bir Jdid)</div>
+              <div class="info-card-value">Km 5.3 RP 3475, Laghdira, 24150 Bir Jdid, Maroc</div>
+              <div class="info-card-sub">Plus Code : 72H9+R8 Bir Jdid · GPS : 33.2796, -7.9816</div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card-label" data-i18n="contact.hqLabel">Siège Administratif &amp; Horaires</div>
+              <div class="info-card-value" data-i18n="contact.hqValue">Lissasfa, Casablanca · Lun – Sam : 08h00 – 17h00</div>
+              <div class="info-card-sub" data-i18n="contact.hqSub">Fermé le dimanche · Enlèvement camions sur site Bir Jdid</div>
+            </div>
+
+            <div class="info-card">
+              <div class="info-card-label" data-i18n="contact.phoneLabel">Ligne Commerciale &amp; Identité Légale</div>
+              <div class="info-card-value ltr-isolate"><a href="tel:+212661966072">+212 661 96 60 72</a></div>
+              <div class="info-card-sub ltr-isolate">Alf Kessab Al Maghreb S.A.R.L. · RC 223975 · ICE 000204094000032</div>
+            </div>
+          </div>
+
+          <div class="contact-quick-links">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=33.2795506,-7.9816468"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-glass"
+            >
+              <span data-i18n="contact.mapsBtn">Itinéraire Google Maps</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              href="https://wa.me/212661966072?text=Bonjour%20AKSAM%2C%20je%20souhaite%20recevoir%20un%20devis%20B2B."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-accent"
+            >
+              <span data-i18n="contact.waBtn">WhatsApp Commercial</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <form id="inquiryForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="fName" data-i18n="form.name">Nom complet *</label>
+                <input type="text" id="fName" name="name" required placeholder="Ex. Youssef El Mansouri" />
+              </div>
+
+              <div class="field">
+                <label for="fCompany" data-i18n="form.company">Ferme / Société / Coopérative</label>
+                <input type="text" id="fCompany" name="company" placeholder="Ex. Coopérative Doukkala Lait" />
+              </div>
+
+              <div class="field">
+                <label for="fPhone" data-i18n="form.phone">Téléphone / WhatsApp *</label>
+                <input type="tel" id="fPhone" name="phone" required placeholder="+212 6XX XX XX XX" />
+              </div>
+
+              <div class="field">
+                <label for="fRole" data-i18n="form.role">Votre profil</label>
+                <select id="fRole" name="role">
+                  <option value="Éleveur / Exploitation agricole" data-i18n="form.role1">Éleveur / Exploitation agricole</option>
+                  <option value="Revendeur / Distributeur" data-i18n="form.role2">Revendeur / Distributeur</option>
+                  <option value="Coopérative agricole" data-i18n="form.role3">Coopérative agricole</option>
+                  <option value="Partenaire Export / International" data-i18n="form.role4">Partenaire Export / International</option>
+                  <option value="Fournisseur Matières Premières" data-i18n="form.role5">Fournisseur Matières Premières</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="fRegion" data-i18n="form.region">Région / Pays</label>
+                <input type="text" id="fRegion" name="region" placeholder="Ex. El Jadida, Settat, Tadla, Sénégal..." />
+              </div>
+
+              <div class="field">
+                <label for="fProduct" data-i18n="form.product">Gamme souhaitée</label>
+                <select id="fProduct" name="product">
+                  <option value="Gamme BOVI — Bovins Engraissement">Gamme BOVI — Bovins Engraissement</option>
+                  <option value="Gamme AKSAM Lait — Vaches Laitières">Gamme AKSAM Lait — Vaches Laitières</option>
+                  <option value="Gamme AKSAM Ovins">Gamme AKSAM Ovins</option>
+                  <option value="Gamme Volailles & Équins">Gamme Volailles &amp; Équins</option>
+                  <option value="Négoce Céréales & Matières Premières">Négoce Céréales &amp; Matières Premières</option>
+                  <option value="Partenariat Export / Grands Comptes">Partenariat Export / Grands Comptes</option>
+                </select>
+              </div>
+
+              <div class="field field--full">
+                <label for="fTonnage" data-i18n="form.tonnage">Volume estimé (Tonnes ou Sacs 50 kg)</label>
+                <input type="text" id="fTonnage" name="tonnage" placeholder="Ex. 20 tonnes / mois — Sacs 50 kg" />
+              </div>
+
+              <div class="field field--full">
+                <label for="fMessage" data-i18n="form.message">Précisions (livraison, enlèvement usine, fiche technique...)</label>
+                <textarea id="fMessage" name="message" placeholder="Précisez vos besoins, votre périodicité ou toute question technique..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-submit-row">
+              <p class="form-note" data-i18n="form.note">Votre demande génère une référence dédiée et un récapitulatif instantané pour WhatsApp.</p>
+              <button type="submit" class="btn btn-primary" id="formSubmitBtn">
+                <span data-i18n="form.submit">Envoyer la Demande</span>
+                <span class="btn-arrow" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                    <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite">
+              <div class="form-feedback-title" id="feedbackTitle"></div>
+              <p class="form-feedback-text" id="feedbackText"></p>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-accent" id="feedbackWaLink" style="display:none;">
+                <span data-i18n="form.waFollowup">Ouvrir le récapitulatif sur WhatsApp</span>
+                <span class="btn-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================
+       Footer
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-col">
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
+            <svg width="34" height="34" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="14" fill="#15623B"/>
+              <path d="M18 46L30.5 16H35.5L48 46H40.8L38 38.8H26.4L23.6 46H18ZM28.6 33H35.8L32.2 23.4L28.6 33Z" fill="#FFFFFF"/>
+            </svg>
+            <strong style="font-family:var(--font-display);font-size:18px;letter-spacing:0.03em;">AKSAM</strong>
+          </div>
+          <p style="font-size:14px;color:var(--light-60);max-width:340px;margin:0;" data-i18n="footer.about">
+            Alf Kessab Al Maghreb S.A.R.L. — Fabrication d'aliments composés pour animaux et négoce de céréales depuis Bir Jdid, Maroc.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.navHead">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#gammes" data-i18n="nav.products">Gammes</a></li>
+            <li><a href="#calculateur" data-i18n="nav.calc">Calculateur</a></li>
+            <li><a href="#usine" data-i18n="nav.plant">L'Usine</a></li>
+            <li><a href="#export" data-i18n="nav.export">Export</a></li>
+            <li><a href="#contact" data-i18n="nav.cta">Devis B2B</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.legalHead">Coordonnées &amp; Mentions</h4>
+          <ul class="footer-links">
+            <li>Km 5.3 RP 3475, Laghdira, Bir Jdid</li>
+            <li>Siège : Lissasfa, Casablanca</li>
+            <li><a href="tel:+212661966072">+212 661 96 60 72</a></li>
+            <li style="color:var(--light-40);">RC 223975 · ICE 000204094000032</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-mega" aria-hidden="true">AKSAM</div>
+
+      <div class="footer-bottom">
+        <span>© 2026 AKSAM — Alf Kessab Al Maghreb S.A.R.L.</span>
+        <span data-i18n="footer.rights">Nutrition Animale Industrielle · Bir Jdid, Maroc</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================
+       Technical Datasheet Modal
+       =================================================================== -->
+  <div class="modal-backdrop" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="product-code" id="modalCode">SKU</span>
+          <h3 id="modalTitle" style="font-family:var(--font-display);font-size:26px;margin:10px 0 4px;">Produit</h3>
+          <p id="modalTarget" style="font-size:14.5px;color:var(--ink-muted);margin:0;"></p>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Fermer">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M3.5 3.5L12.5 12.5M12.5 3.5L3.5 12.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <table class="spec-table" id="modalSpecTable"></table>
+
+      <p id="modalAdvice" style="font-size:14px;line-height:1.55;color:var(--ink-muted);background:var(--alabaster);padding:14px 16px;border-radius:14px;margin:0;"></p>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="modalQuoteBtn" data-i18n="modal.quote">Demander un Tarif Usine</button>
+        <button type="button" class="btn btn-glass" id="modalPrintBtn" data-i18n="modal.print">Imprimer / PDF</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

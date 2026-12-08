@@ -1,0 +1,16 @@
+{
+  "name": "aksam-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AKSAM (Alf Kessab Al Maghreb) — Industrial animal feed & cereal trading corporate website on Cloudflare Workers",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "build": "node -e \"console.log('Static assets ready in ./public for Cloudflare Workers')\"",
+    "deploy": "wrangler deploy",
+    "dry-run": "wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
