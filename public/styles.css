@@ -2104,6 +2104,96 @@ html[lang="ar"] .trust-heading {
   margin-top: 22px;
 }
 
+/* Regional Distributor & Technical Visit Callout Bar */
+.network-callout {
+  margin-top: 22px;
+  padding: 24px 28px;
+  border-radius: 18px;
+  border: 1px solid var(--border-light);
+  background: rgba(250, 249, 246, 0.04);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.network-callout-title {
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.2vw, 28px);
+  font-weight: 600;
+  color: var(--light);
+  margin: 0 0 4px;
+}
+
+.network-callout-sub {
+  font-size: 13px;
+  color: var(--light-65);
+  margin: 0;
+  max-width: 620px;
+}
+
+.network-callout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* B2B FAQ Accordion */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border-dark);
+  border-radius: 14px;
+  padding: 14px 18px;
+}
+
+.faq-item summary {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--forest);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+  color: var(--brown);
+}
+
+.faq-item p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  margin: 10px 0 2px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-dark);
+}
+
 .form-card {
   background: var(--surface);
   border: 1px solid var(--border-dark);

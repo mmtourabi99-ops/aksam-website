@@ -282,10 +282,10 @@
 
         <div class="filter-bar" id="productFilters" role="tablist" aria-label="Filtrer par filière">
           <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">Toutes les gammes</button>
-          <button type="button" class="filter-tab" data-filter="bovi" role="tab" aria-selected="false" data-i18n="filter.bovi">Bovins · BOVI</button>
+          <button type="button" class="filter-tab" data-filter="bovi" role="tab" aria-selected="false" data-i18n="filter.bovi">Bovins · BOVI (V1/V3)</button>
           <button type="button" class="filter-tab" data-filter="dairy" role="tab" aria-selected="false" data-i18n="filter.dairy">Vaches Laitières</button>
-          <button type="button" class="filter-tab" data-filter="sheep" role="tab" aria-selected="false" data-i18n="filter.sheep">Ovins · Agneau Aïd</button>
-          <button type="button" class="filter-tab" data-filter="cmv" role="tab" aria-selected="false" data-i18n="filter.cmv">AKSAMIX™ CMV</button>
+          <button type="button" class="filter-tab" data-filter="sheep" role="tab" aria-selected="false" data-i18n="filter.sheep">Ovins &amp; Caprins (M1–M3)</button>
+          <button type="button" class="filter-tab" data-filter="cmv" role="tab" aria-selected="false" data-i18n="filter.cmv">AKSAMIX™ CMV (40 kg)</button>
           <button type="button" class="filter-tab" data-filter="cereals" role="tab" aria-selected="false" data-i18n="filter.cereals">Volailles &amp; Céréales</button>
         </div>
 
@@ -438,6 +438,7 @@
               <span class="port-pill" data-i18n="plant.p1">~50 km Port de Casablanca</span>
               <span class="port-pill" data-i18n="plant.p2">~60 km Port de Jorf Lasfar</span>
               <span class="port-pill" data-i18n="plant.p3">Agrément ONSSA ALP.53.25.17</span>
+              <span class="port-pill" data-i18n="plant.p4">Reportage TV National · RTM</span>
             </div>
           </div>
 
@@ -479,6 +480,19 @@
                 <p class="trust-sub" style="opacity:0.88;" data-i18n="plant.c3Sub">Présence active au Salon International de l'Agriculture au Maroc (Meknès).</p>
               </div>
             </div>
+          </div>
+        </div>
+
+        <div class="network-callout reveal">
+          <div>
+            <h3 class="network-callout-title" data-i18n="network.title">Réseau National, Distributeurs Agréés &amp; Visites AKSAM Lab</h3>
+            <p class="network-callout-sub" data-i18n="network.sub">
+              Vous cherchez un point de vente officiel (Fès, Meknès, Taounate, Moyen Atlas, Tadla, Souss, Tinghir), souhaitez devenir revendeur agréé ou planifier une visite nutritionniste sur votre ferme ?
+            </p>
+          </div>
+          <div class="network-callout-actions">
+            <button type="button" class="btn btn-light" id="distributorCtaBtn" data-i18n="network.distBtn">Devenir Distributeur</button>
+            <button type="button" class="btn btn-primary" id="labVisitCtaBtn" data-i18n="network.visitBtn">Visite AKSAM Lab</button>
           </div>
         </div>
       </div>
@@ -611,8 +625,12 @@
             </div>
 
             <div class="info-card">
-              <div class="info-card-label" data-i18n="contact.phoneLabel">Ligne Commerciale &amp; Identité Légale</div>
-              <div class="info-card-value ltr-isolate"><a href="tel:+212661966072">+212 661 96 60 72</a></div>
+              <div class="info-card-label" data-i18n="contact.phoneLabel">Lignes Commerciales &amp; Identité Légale</div>
+              <div class="info-card-value ltr-isolate">
+                <a href="tel:+212661966072">+212 661 96 60 72</a>
+                <span style="opacity:0.4;margin-inline:8px;">·</span>
+                <a href="tel:+212628398500">06 28 39 85 00</a>
+              </div>
               <div class="info-card-sub ltr-isolate">Alf Kessab Al Maghreb S.A.R.L. · RC 223975 · ICE 000204094000032 · ONSSA ALP.53.25.17</div>
             </div>
           </div>
@@ -624,7 +642,7 @@
               rel="noopener noreferrer"
               class="btn btn-glass"
             >
-              <span data-i18n="contact.mapsBtn">Itinéraire Google Maps</span>
+              <span data-i18n="contact.mapsBtn">Google Maps</span>
               <span class="btn-arrow" aria-hidden="true">↗</span>
             </a>
 
@@ -637,6 +655,31 @@
               <span data-i18n="contact.waBtn">WhatsApp Commercial</span>
               <span class="btn-arrow" aria-hidden="true">↗</span>
             </a>
+
+            <a
+              href="https://www.facebook.com/p/Alf-AKSAM-100057401561280/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-glass"
+            >
+              <span>Facebook</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="faq-list" aria-label="Questions fréquentes B2B">
+            <details class="faq-item">
+              <summary data-i18n="faq.q1">Où trouver un distributeur agréé AKSAM (Fès, Meknès, Moyen Atlas, Tadla...) ?</summary>
+              <p data-i18n="faq.a1">Pour acheter au tarif officiel et éviter les intermédiaires, indiquez votre ville dans le formulaire ci-contre : notre bureau commercial vous oriente vers le dépositaire agréé le plus proche ou organise votre enlèvement direct à Bir Jdid.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq.q2">Qu'en est-il des programmes de soutien / aliments subventionnés ?</summary>
+              <p data-i18n="faq.a2">Les dispositifs d'aliments subventionnés (ONICL / DPA) varient selon les campagnes et régions. Contactez notre équipe commerciale avec votre région et votre effectif pour connaître les disponibilités et offres en vigueur.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faq.q3">Proposez-vous des visites techniques AKSAM Lab sur exploitation ?</summary>
+              <p data-i18n="faq.a3">Oui. Nos conseillers techniques accompagnent les élevages bovins, laitiers et ovins pour calibrer vos rations (BOVI, VLC GHANI, V+Intaj, AKSAMIX™ CMV 40 kg). Sélectionnez « Visite Technique AKSAM Lab » dans le formulaire.</p>
+            </details>
           </div>
         </div>
 
@@ -677,10 +720,12 @@
               <div class="field">
                 <label for="fProduct" data-i18n="form.product">Gamme souhaitée</label>
                 <select id="fProduct" name="product">
-                  <option value="Gamme BOVI — Bovins Engraissement">Gamme BOVI — Bovins Engraissement</option>
+                  <option value="Gamme BOVI (V1 / V3) — Bovins Engraissement">Gamme BOVI (V1 / V3) — Bovins Engraissement</option>
                   <option value="Gamme VLC GHANI & V+Intaj — Vaches Laitières">Gamme VLC GHANI &amp; V+Intaj — Vaches Laitières</option>
-                  <option value="Gamme Agneau Aïd — Ovins">Gamme Agneau Aïd — Ovins</option>
-                  <option value="Gamme AKSAMIX™ CMV — Compléments Minéraux">Gamme AKSAMIX™ CMV — Compléments Minéraux</option>
+                  <option value="Gamme Agneau Aïd, Brebis & Chèvre (M1–M3)">Gamme Agneau Aïd, Brebis &amp; Chèvre (M1–M3)</option>
+                  <option value="Gamme AKSAMIX™ CMV (40 kg) & Blocs à Lécher">Gamme AKSAMIX™ CMV (40 kg) &amp; Blocs à Lécher</option>
+                  <option value="Visite Technique sur Ferme — AKSAM Lab">Visite Technique sur Ferme — AKSAM Lab</option>
+                  <option value="Demande d'Agrément Distributeur Régional">Demande d'Agrément Distributeur Régional</option>
                   <option value="Volailles, Équins & Négoce Céréales">Volailles, Équins &amp; Négoce Céréales</option>
                   <option value="Partenariat Export / Grands Comptes">Partenariat Export / Grands Comptes</option>
                 </select>
@@ -755,7 +800,8 @@
           <ul class="footer-links">
             <li>Km 5.3 RP 3475, Laghdira, Bir Jdid</li>
             <li>Siège : Lissasfa, Casablanca</li>
-            <li class="ltr-isolate"><a href="tel:+212661966072">+212 661 96 60 72</a></li>
+            <li class="ltr-isolate"><a href="tel:+212661966072">+212 661 96 60 72</a> · <a href="tel:+212628398500">06 28 39 85 00</a></li>
+            <li><a href="https://www.facebook.com/p/Alf-AKSAM-100057401561280/" target="_blank" rel="noopener noreferrer">Facebook : Alf AKSAM ↗</a></li>
             <li class="ltr-isolate" style="color:var(--light-45);">RC 223975 · ICE 000204094000032</li>
             <li class="ltr-isolate" style="color:var(--light-45);">ONSSA : ALP.53.25.17</li>
           </ul>

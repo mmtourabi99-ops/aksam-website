@@ -44,10 +44,10 @@
       "products.title": "Des formules complètes pour chaque filière d'élevage.",
       "products.lead": "Découvrez nos gammes phares — BOVI, VLC GHANI, V+Intaj, Agneau Aïd et les compléments minéraux AKSAMIX™ CMV — en sacs de 50 kg ou en vrac départ usine Bir Jdid.",
       "filter.all": "Toutes les gammes",
-      "filter.bovi": "Bovins · BOVI",
+      "filter.bovi": "Bovins · BOVI (V1/V3)",
       "filter.dairy": "Vaches Laitières",
-      "filter.sheep": "Ovins · Agneau Aïd",
-      "filter.cmv": "AKSAMIX™ CMV",
+      "filter.sheep": "Ovins & Caprins (M1–M3)",
+      "filter.cmv": "AKSAMIX™ CMV (40 kg)",
       "filter.cereals": "Volailles & Céréales",
       "products.disclaimer": "* Les plages nutritionnelles présentées sont des repères techniques indicatifs. Les fiches analytiques complètes AKSAM Lab et les formulations adaptées à vos fourrages sont fournies sur demande.",
       "calc.kicker": "SIMULATEUR B2B",
@@ -80,6 +80,17 @@
       "plant.p1": "~50 km Port de Casablanca",
       "plant.p2": "~60 km Port de Jorf Lasfar",
       "plant.p3": "Agrément ONSSA ALP.53.25.17",
+      "plant.p4": "Reportage TV National · RTM",
+      "network.title": "Réseau National, Distributeurs Agréés & Visites AKSAM Lab",
+      "network.sub": "Vous cherchez un point de vente officiel (Fès, Meknès, Taounate, Moyen Atlas, Tadla, Souss, Tinghir), souhaitez devenir revendeur agréé ou planifier une visite nutritionniste sur votre ferme ?",
+      "network.distBtn": "Devenir Distributeur",
+      "network.visitBtn": "Visite AKSAM Lab",
+      "faq.q1": "Où trouver un distributeur agréé AKSAM (Fès, Meknès, Moyen Atlas, Tadla...) ?",
+      "faq.a1": "Pour acheter au tarif officiel et éviter les intermédiaires, indiquez votre ville dans le formulaire ci-contre : notre bureau commercial vous oriente vers le dépositaire agréé le plus proche ou organise votre enlèvement direct à Bir Jdid.",
+      "faq.q2": "Qu'en est-il des programmes de soutien / aliments subventionnés ?",
+      "faq.a2": "Les dispositifs d'aliments subventionnés (ONICL / DPA) varient selon les campagnes et régions. Contactez notre équipe commerciale avec votre région et votre effectif pour connaître les disponibilités et offres en vigueur.",
+      "faq.q3": "Proposez-vous des visites techniques AKSAM Lab sur exploitation ?",
+      "faq.a3": "Oui. Nos conseillers techniques accompagnent les élevages bovins, laitiers et ovins pour calibrer vos rations (BOVI, VLC GHANI, V+Intaj, AKSAMIX™ CMV 40 kg). Sélectionnez « Visite Technique AKSAM Lab » dans le formulaire.",
       "plant.c1Title": "Note Google Clients",
       "plant.c1Sub": "80 % d'avis 4 et 5 étoiles saluant la qualité agro-alimentaire et la fiabilité fournisseur.",
       "plant.c2Title": "Qualité & Agrément ONSSA",
@@ -182,10 +193,10 @@
       "products.title": "التركيبة الكاملة لكل سلسلة من سلاسل تربية المواشي.",
       "products.lead": "تصفح تشكيلتنا — BOVI، VLC GHANI، V+Intaj، خروف العيد ومكملات AKSAMIX™ CMV — في أكياس 50 كلغ أو بالجملة انطلاقاً من مصنع بئر جديد.",
       "filter.all": "جميع التشكيلات",
-      "filter.bovi": "عجول التسمين · BOVI",
+      "filter.bovi": "عجول التسمين · BOVI (V1/V3)",
       "filter.dairy": "الأبقار الحلوب",
-      "filter.sheep": "الأغنام · خروف العيد",
-      "filter.cmv": "مكملات AKSAMIX™",
+      "filter.sheep": "الأغنام والماعز (M1–M3)",
+      "filter.cmv": "مكملات AKSAMIX™ (40 كلغ)",
       "filter.cereals": "الدواجن والحبوب",
       "products.disclaimer": "* القيم الغذائية المعروضة استرشادية. يتم تسليم البطاقات التحليلية الكاملة لمختبر AKSAM Lab والتركيبات الملائمة لأعلاف ضيعتكم عند الطلب.",
       "calc.kicker": "حاسبة الكميات للمهنيين",
@@ -218,6 +229,17 @@
       "plant.p1": "50 كلم عن ميناء الدار البيضاء",
       "plant.p2": "60 كلم عن ميناء الجرف الأصفر",
       "plant.p3": "الاعتماد الصحي ALP.53.25.17",
+      "plant.p4": "ربورتاج تلفزيوني وطني · RTM",
+      "network.title": "شبكة التوزيع المعتمدة والزيارات الميدانية لمختبر AKSAM Lab",
+      "network.sub": "تبحث عن موزع رسمي في جهتك (فاس، مكناس، تاونات، الأطلس المتوسط، تادلة، سوس، تنغير)، ترغب في اعتمادك كموزع معتمد أو طلب زيارة تقنية في ضيعتك؟",
+      "network.distBtn": "طلب اعتماد موزع",
+      "network.visitBtn": "زيارة ميدانية AKSAM Lab",
+      "faq.q1": "أين أجد موزعاً معتمداً لأكسام (فاس، مكناس، تاونات، الأطلس المتوسط...)؟",
+      "faq.a1": "للحصول على الثمن الرسمي وتفادي الوسطاء، اكتب مدينتك في استمارة الطلب وسيربطك فريقنا التجاري بأقرب نقطة بيع معتمدة أو ينظم لك الشحن المباشر من مصنع بئر جديد.",
+      "faq.q2": "هل تتوفر أعلاف أكسام ضمن برامج الدعم الفلاحي؟",
+      "faq.a2": "تختلف برامج الأعلاف المدعمة حسب المواسم والجهات. تواصل معنا بتحديد جهتك وعدد رؤوس قطيعك لمعرفة العروض والتركيبات المتوفرة حالياً.",
+      "faq.q3": "هل توفرون زيارات تقنية ومواكبة ميدانية من AKSAM Lab؟",
+      "faq.a3": "نعم، يواكب مستشارونا التقنيون الكسابين لضبط العليقة (BOVI، VLC GHANI، V+Intaj، ومكملات AKSAMIX™ 40 كلغ). اختر « زيارة تقنية AKSAM Lab » في الاستمارة.",
       "plant.c1Title": "تقييم الزبناء على Google",
       "plant.c1Sub": "80% من التقييمات 4 و5 نجوم تشيد بجودة الأعلاف وموثوقية المزوّد.",
       "plant.c2Title": "الجودة والاعتماد الصحي ONSSA",
@@ -320,10 +342,10 @@
       "products.title": "Complete formulations for every livestock segment.",
       "products.lead": "Explore our flagship lines—BOVI, VLC GHANI, V+Intaj, Agneau Aïd, and AKSAMIX™ CMV mineral supplements—in 50 kg sacks or bulk ex-works Bir Jdid.",
       "filter.all": "All Lines",
-      "filter.bovi": "Beef · BOVI",
+      "filter.bovi": "Beef · BOVI (V1/V3)",
       "filter.dairy": "Dairy Cows",
-      "filter.sheep": "Sheep · Agneau Aïd",
-      "filter.cmv": "AKSAMIX™ CMV",
+      "filter.sheep": "Sheep & Goats (M1–M3)",
+      "filter.cmv": "AKSAMIX™ CMV (40 kg)",
       "filter.cereals": "Poultry & Grains",
       "products.disclaimer": "* Displayed nutritional ranges are indicative reference specs. Certified AKSAM Lab analytical sheets and forage-tailored formulations are supplied upon request.",
       "calc.kicker": "B2B VOLUME ESTIMATOR",
@@ -356,6 +378,17 @@
       "plant.p1": "~50 km Casablanca Port",
       "plant.p2": "~60 km Jorf Lasfar Port",
       "plant.p3": "ONSSA Approved ALP.53.25.17",
+      "plant.p4": "Featured on RTM National TV",
+      "network.title": "Authorized Regional Network & On-Farm AKSAM Lab Visits",
+      "network.sub": "Looking for an official dealer in Fes, Meknes, Taounate, Middle Atlas, Tadla, Souss, or Tinghir—or want to become an authorized distributor or book an AKSAM Lab nutritionist visit?",
+      "network.distBtn": "Become a Distributor",
+      "network.visitBtn": "Book AKSAM Lab Visit",
+      "faq.q1": "Where can I find an authorized AKSAM dealer in my region (Fes, Meknes, Middle Atlas...)?",
+      "faq.a1": "To purchase at official factory pricing and avoid middleman markups, enter your city in the quote form—our commercial team connects you to the nearest authorized depot or arranges direct ex-works pickup in Bir Jdid.",
+      "faq.q2": "Are AKSAM feeds covered under Moroccan livestock subsidy programs?",
+      "faq.a2": "Subsidized feed allocations (ONICL / regional DPA programs) vary by season and province. Share your region and herd size with our desk for current availability and commercial offers.",
+      "faq.q3": "Does AKSAM Lab provide on-farm technical advisory visits?",
+      "faq.a3": "Yes—our field specialists visit cattle, dairy, and sheep farms to calibrate rations across BOVI, VLC GHANI, V+Intaj, and 40 kg AKSAMIX™ CMV. Select 'AKSAM Lab On-Farm Visit' in the form.",
       "plant.c1Title": "Google Client Rating",
       "plant.c1Sub": "80% 4- and 5-star reviews praising product quality and reliable B2B supply.",
       "plant.c2Title": "Quality & ONSSA Approval",
@@ -475,9 +508,9 @@
       img: "/images/dairy-farm.jpg",
       fr: {
         tag: "VLC GHANI & V+INTAJ · LA FORMULE COMPLÈTE",
-        title: "Rendement laitier soutenu & sérénité d'élevage",
-        desc: "Nos formules phares VLC GHANI et V+Intaj (V Plus Intaj) optimisent le pic de lactation, les taux protéiques et la santé du troupeau laitier.",
-        chips: ["VLC GHANI", "V+Intaj", "AKSAMIX™ Laitières"],
+        title: "Rendement laitier soutenu — « خدم وأنت مرتاح »",
+        desc: "Nos formules phares VLC GHANI et V+Intaj (V Plus Intaj) optimisent le pic de lactation, les taux protéiques et la sérénité quotidienne de l'éleveur.",
+        chips: ["VLC GHANI", "V+Intaj", "AKSAMIX™ Lait 40 kg", "Blocs à Lécher"],
       },
       ar: {
         tag: "VLC GHANI و V+Intaj · التركيبة الكاملة",
@@ -495,22 +528,22 @@
     sheep: {
       img: "/images/gallery-siam-vlc.jpg",
       fr: {
-        tag: "AGNEAU AÏD · أعلاف الأغنام الممتازة",
-        title: "Engraissement maîtrisé & finition d'exception",
-        desc: "Notre référence Agneau Aïd (خروف العيد) en sacs 50 kg allie appétence élevée, sécurité urinaire et qualité constante agréée ONSSA (ALP.53.25.17).",
-        chips: ["Agneau Aïd 50 kg", "AKSAMIX™ Ovins", "ONSSA ALP.53.25.17"],
+        tag: "OVINS & CAPRINS · AGNEAU AÏD · M1 / M2 / M3 · BREBIS & CHÈVRE",
+        title: "Engraissement maîtrisé, brebis & caprins",
+        desc: "Nos références Agneau Aïd (خروف العيد 50 kg), formules M1–M3, Brebis et Chèvre allient appétence élevée, sécurité urinaire et qualité constante agréée ONSSA (ALP.53.25.17).",
+        chips: ["Agneau Aïd 50 kg", "Codes M1 · M2 · M3", "Brebis & Chèvre"],
       },
       ar: {
-        tag: "خروف العيد · أعلاف الأغنام الممتازة",
-        title: "تسمين آمن وجودة مميزة للخرفان",
-        desc: "منتجنا الرائد خروف العيد في أكياس 50 كلغ يجمع بين الاستساغة العالية، التوازن المعدني والاعتماد الصحي ONSSA رقم ALP.53.25.17.",
-        chips: ["خروف العيد 50 كلغ", "AKSAMIX™ أغنام", "اعتماد ALP.53.25.17"],
+        tag: "الأغنام والماعز · خروف العيد · M1 / M2 / M3 · النعاج والماعز",
+        title: "تسمين آمن وجودة مميزة للأغنام والماعز",
+        desc: "تشكيلتنا الكاملة خروف العيد (50 كلغ)، تركيبات M1–M3، النعاج والماعز تجمع بين الاستساغة العالية والتوازن المعدني والاعتماد الصحي ONSSA ALP.53.25.17.",
+        chips: ["خروف العيد 50 كلغ", "تركيبات M1–M3", "النعاج والماعز"],
       },
       en: {
-        tag: "AGNEAU AÏD · PREMIUM SHEEP FEED",
-        title: "Safe lamb finishing & consistent quality",
-        desc: "Our flagship Agneau Aïd 50 kg sheep feed combines high palatability, urinary mineral safety, and ONSSA-approved consistency (ALP.53.25.17).",
-        chips: ["Agneau Aïd 50 kg", "AKSAMIX™ Sheep", "ONSSA ALP.53.25.17"],
+        tag: "SHEEP & GOATS · AGNEAU AÏD · M1–M3 · EWES & GOATS",
+        title: "Safe lamb finishing, ewe lactation & goat rations",
+        desc: "Our flagship Agneau Aïd 50 kg, M1–M3, Ewe, and Goat formulas combine high palatability, urinary mineral safety, and ONSSA-approved consistency (ALP.53.25.17).",
+        chips: ["Agneau Aïd 50 kg", "M1 · M2 · M3", "Ewes & Goats"],
       },
     },
     cmv: {
@@ -561,10 +594,10 @@
     {
       id: "bovi-start",
       cat: "bovi",
-      code: "BOVI 01",
+      code: "BOVI · V1",
       badgeStyle: "product-code--brown",
       pack: { fr: "Sacs 50 kg · Vrac", ar: "أكياس 50 كلغ · سائب", en: "50 kg Sacks · Bulk" },
-      name: { fr: "BOVI Démarrage & Croissance", ar: "BOVI بداية ونمو العجول", en: "BOVI Starter & Grower" },
+      name: { fr: "BOVI Démarrage & Croissance (V1)", ar: "BOVI بداية ونمو العجول (V1)", en: "BOVI Starter & Grower (V1)" },
       target: {
         fr: "Veaux d'engraissement en post-sevrage et démarrage intensif (120–300 kg).",
         ar: "عجول التسمين بعد الفطام ومرحلة البداية والنمو السريع (120 – 300 كلغ).",
@@ -602,15 +635,15 @@
         ar: "يُقدَّم تدريجياً مع علف خشن نظيف وماء نقي بشكل دائم. البطاقة التحليلية لمختبر AKSAM Lab متوفرة عند الطلب.",
         en: "Introduce gradually alongside clean fibrous forage and constant fresh water. Full AKSAM Lab analytical sheet available on request.",
       },
-      selectVal: "Gamme BOVI — Bovins Engraissement",
+      selectVal: "Gamme BOVI (V1 / V3) — Bovins Engraissement",
     },
     {
       id: "bovi-finish",
       cat: "bovi",
-      code: "BOVI 02",
+      code: "BOVI · V3",
       badgeStyle: "product-code--brown",
       pack: { fr: "Sacs 50 kg · Vrac", ar: "أكياس 50 كلغ · سائب", en: "50 kg Sacks · Bulk" },
-      name: { fr: "BOVI Finition Haute Énergie", ar: "BOVI إنهاء التسمين الممتاز", en: "BOVI High-Energy Finisher" },
+      name: { fr: "BOVI Finition Haute Énergie (V3)", ar: "BOVI إنهاء التسمين الممتاز (V3)", en: "BOVI High-Energy Finisher (V3)" },
       target: {
         fr: "Taurillons et bovins en finition pour un GMQ élevé et un rendement carcasse supérieur.",
         ar: "العجول في مرحلة إنهاء التسمين لرفع الوزن اليومي ومردودية اللحم.",
@@ -648,7 +681,7 @@
         ar: "الحصة التقديرية بين 5 و8 كلغ يومياً حسب الوزن الحي والأعلاف الخشنة. متكامل مع مكمل AKSAMIX™ لعجول التسمين.",
         en: "Typical intake of 5–8 kg/day depending on live weight and forage base. Pairs seamlessly with AKSAMIX™ Beef CMV.",
       },
-      selectVal: "Gamme BOVI — Bovins Engraissement",
+      selectVal: "Gamme BOVI (V1 / V3) — Bovins Engraissement",
     },
     {
       id: "dairy-vlc",
@@ -745,10 +778,10 @@
     {
       id: "ovin-aid",
       cat: "sheep",
-      code: "AGNEAU AÏD",
+      code: "AGNEAU AÏD · M1–M3",
       badgeStyle: "product-code--sage",
       pack: { fr: "Sacs 50 kg", ar: "أكياس 50 كلغ", en: "50 kg Sacks" },
-      name: { fr: "Agneau Aïd (خروف العيد)", ar: "أعلاف خروف العيد الممتازة", en: "Agneau Aïd Sheep Feed" },
+      name: { fr: "Agneau Aïd & Engraissement (M1–M3)", ar: "خروف العيد وتسمين الأغنام (M1–M3)", en: "Agneau Aïd & Lamb Finisher (M1–M3)" },
       target: {
         fr: "Agneaux d'engraissement et préparation saisonnière pour une conformation remarquable.",
         ar: "تسمين الخرفان والتحضير للمواسم بجودة مميزة واستساغة عالية.",
@@ -786,15 +819,58 @@
         ar: "يُراعى التدرج الغذائي لمدة 10 أيام عند بداية التسمين مع توفير التبن النظيف والماء بشكل مستمر.",
         en: "Apply a 10-day ration transition on feedlot entry alongside clean straw and constant fresh water.",
       },
-      selectVal: "Gamme Agneau Aïd — Ovins",
+      selectVal: "Gamme Agneau Aïd, Brebis & Chèvre (M1–M3)",
+    },
+    {
+      id: "brebis-chevre",
+      cat: "sheep",
+      code: "BREBIS & CHÈVRE",
+      badgeStyle: "product-code--sage",
+      pack: { fr: "Sacs 50 kg", ar: "أكياس 50 كلغ", en: "50 kg Sacks" },
+      name: { fr: "Gamme Brebis & Chèvre", ar: "أعلاف النعاج والماعز", en: "Ewe & Goat Nutrition Line" },
+      target: {
+        fr: "Formules équilibrées pour brebis gestantes/allaitantes et élevages caprins laitiers ou viande.",
+        ar: "تركيبات متوازنة للنعاج الحوامل والمرضعات وتربية الماعز الحلوبي واللحم.",
+        en: "Balanced compound feeds for gestating/lactating ewes and dairy or meat goat herds.",
+      },
+      m1Label: { fr: "Filières", ar: "القطيع", en: "Species" },
+      m1Val: { fr: "Ovins & Caprins", ar: "نعاج وماعز", en: "Ewes & Goats" },
+      m2Label: { fr: "Agrément", ar: "الاعتماد", en: "Approval" },
+      m2Val: "ALP.53.25.17",
+      specs: {
+        fr: [
+          ["Filières cibles", "Brebis (gestation & lactation) et Chèvres"],
+          ["Agrément sanitaire", "ONSSA n° ALP.53.25.17"],
+          ["Apports clés", "Énergie digestible, protéines équilibrées, calcium & vitamines"],
+          ["Conditionnement", "Sacs 50 kg AKSAM"],
+        ],
+        ar: [
+          ["الفئة المستهدفة", "النعاج (الحمل والإرضاع) والماعز"],
+          ["الاعتماد الصحي", "ONSSA رقم ALP.53.25.17"],
+          ["المكونات", "طاقة مهضومة، بروتين متوازن، كالسيوم وفيتامينات"],
+          ["التعبئة", "أكياس 50 كلغ أكسام"],
+        ],
+        en: [
+          ["Target segment", "Gestating/lactating ewes & dairy/meat goats"],
+          ["Sanitary approval", "ONSSA ALP.53.25.17"],
+          ["Key balance", "Digestible energy, balanced protein, calcium & vitamins"],
+          ["Packaging", "50 kg AKSAM sacks"],
+        ],
+      },
+      advice: {
+        fr: "Soutient la vitalité des agneaux et chevreaux dès la mise bas ainsi que la production laitière des mères.",
+        ar: "يدعم حيوية الخرفان والجديان عند الولادة ويعزز إدرار الحليب لدى الأمهات.",
+        en: "Supports lamb and kid vitality at birth while sustaining maternal milk yield.",
+      },
+      selectVal: "Gamme Agneau Aïd, Brebis & Chèvre (M1–M3)",
     },
     {
       id: "aksamix-cmv",
       cat: "cmv",
       code: "AKSAMIX™ CMV",
       badgeStyle: "product-code--forest",
-      pack: { fr: "4 Formules CMV", ar: "4 تركيبات CMV", en: "4 CMV Formulas" },
-      name: { fr: "AKSAMIX™ Compléments Minéraux Vitaminés", ar: "مكملات AKSAMIX™ المعدنية الفيتامينية", en: "AKSAMIX™ Mineral-Vitamin CMV" },
+      pack: { fr: "Sacs 40 kg · 4 Formules", ar: "أكياس 40 كلغ · 4 تركيبات", en: "40 kg Bags · 4 Formulas" },
+      name: { fr: "AKSAMIX™ Compléments Minéraux (40 kg)", ar: "مكملات AKSAMIX™ المعدنية (40 كلغ)", en: "AKSAMIX™ Mineral-Vitamin CMV (40 kg)" },
       target: {
         fr: "Gamme complète de CMV pour Bovins Engraissement, Vaches Laitières, Ovins et Spécialités.",
         ar: "تشكيلة متكاملة من المكملات المعدنية والفيتامينات لعجول التسمين، الأبقار الحلوب، الأغنام والتخصصات.",
@@ -832,7 +908,47 @@
         ar: "مثالي للضيعات التي تحضّر عليقتها محلياً أو ترغب في تعزيز الفيتامينات والأملاح المعدنية للقطيع.",
         en: "Ideal for farms mixing on-site rations or boosting vitamin and mineral density across herds.",
       },
-      selectVal: "Gamme AKSAMIX™ CMV — Compléments Minéraux",
+      selectVal: "Gamme AKSAMIX™ CMV (40 kg) & Blocs à Lécher",
+    },
+    {
+      id: "blocs-lecher",
+      cat: "cmv",
+      code: "BLOC MINÉRAL",
+      badgeStyle: "product-code--forest",
+      pack: { fr: "Blocs à lécher · Pro", ar: "أحجار اللحس · مهني", en: "Mineral Lick Blocks" },
+      name: { fr: "Blocs à Lécher Minéraux & Vitaminés", ar: "أحجار اللحس المعدنية والفيتامينية", en: "Mineral & Vitamin Lick Blocks" },
+      target: {
+        fr: "Complémentation en libre-service pour vaches laitières, bovins, ovins et caprins.",
+        ar: "مكملات معدنية بالخدمة الذاتية للأبقار الحلوب، عجول التسمين، الأغنام والماعز.",
+        en: "Free-choice mineral and trace-element supplementation for dairy cows, beef cattle, sheep, and goats.",
+      },
+      m1Label: { fr: "Usage", ar: "الاستعمال", en: "Usage" },
+      m1Val: { fr: "Libre-service étable", ar: "خدمة ذاتية بالإسطبل", en: "Free-choice Barn" },
+      m2Label: { fr: "Bénéfice", ar: "الفائدة", en: "Benefit" },
+      m2Val: { fr: "Appétit & Immunité", ar: "الشهية والمناعة", en: "Intake & Immunity" },
+      specs: {
+        fr: [
+          ["Filières cibles", "Vaches laitières, bovins à l'engraissement, ovins & caprins"],
+          ["Apports clés", "Sel purifié, macro-éléments, oligo-éléments & vitamines"],
+          ["Mode d'emploi", "Mettre à disposition en permanence près des abreuvoirs"],
+        ],
+        ar: [
+          ["الفئة المستهدفة", "الأبقار الحلوب، عجول التسمين، الأغنام والماعز"],
+          ["المكونات", "ملح نقي، معادن كبرى، عناصر دقيقة وفيتامينات"],
+          ["طريقة الاستعمال", "يوضع رهن إشارة المواشي بشكل دائم قرب أحواض الشرب"],
+        ],
+        en: [
+          ["Target species", "Dairy cows, beef cattle, sheep & goats"],
+          ["Key elements", "Purified salt, macro-minerals, trace elements & vitamins"],
+          ["Usage", "Place continuously accessible near clean drinking troughs"],
+        ],
+      },
+      advice: {
+        fr: "Complète idéalement les rations d'aliments composés AKSAM et stimule l'abreuvement et l'appétit du troupeau.",
+        ar: "يكمّل بشكل مثالي الأعلاف المركبة لأكسام ويحفز شهية القطيع وشرب الماء.",
+        en: "Pairs with AKSAM compound feeds to stimulate water intake, digestion, and herd resilience.",
+      },
+      selectVal: "Gamme AKSAMIX™ CMV (40 kg) & Blocs à Lécher",
     },
     {
       id: "cereals-poultry",
@@ -1041,7 +1157,7 @@
     bovi: {
       kgPerDay: 6.5,
       rec: { fr: "BOVI Croissance & Finition + AKSAMIX™", ar: "BOVI للتسمين + مكمل AKSAMIX™", en: "BOVI Grower & Finisher + AKSAMIX™" },
-      selectVal: "Gamme BOVI — Bovins Engraissement",
+      selectVal: "Gamme BOVI (V1 / V3) — Bovins Engraissement",
       defaultCount: 80,
       min: 10,
       max: 1000,
@@ -1056,8 +1172,8 @@
     },
     sheep: {
       kgPerDay: 1.1,
-      rec: { fr: "Agneau Aïd + AKSAMIX™ Ovins", ar: "خروف العيد + مكمل AKSAMIX™ أغنام", en: "Agneau Aïd + AKSAMIX™ Sheep" },
-      selectVal: "Gamme Agneau Aïd — Ovins",
+      rec: { fr: "Agneau Aïd (M1–M3) + AKSAMIX™ 40 kg", ar: "خروف العيد (M1–M3) + مكمل AKSAMIX™ 40 كلغ", en: "Agneau Aïd (M1–M3) + 40 kg AKSAMIX™" },
+      selectVal: "Gamme Agneau Aïd, Brebis & Chèvre (M1–M3)",
       defaultCount: 250,
       min: 20,
       max: 2000,
@@ -1065,7 +1181,7 @@
     reseller: {
       isWeeklySacks: true,
       rec: { fr: "Mix Revendeur (BOVI, VLC GHANI, Agneau Aïd & AKSAMIX™)", ar: "تشكيلة موزعين (BOVI، VLC GHANI، خروف العيد وAKSAMIX™)", en: "Dealer Mix (BOVI, VLC GHANI, Agneau Aïd & AKSAMIX™)" },
-      selectVal: "Gamme BOVI — Bovins Engraissement",
+      selectVal: "Gamme BOVI (V1 / V3) — Bovins Engraissement",
       defaultCount: 120,
       min: 20,
       max: 1500,
@@ -1688,6 +1804,30 @@
         "",
         "Demande Export / Grands Comptes",
         "Partenaire Export / International"
+      );
+    });
+  }
+
+  const distributorCtaBtn = document.getElementById("distributorCtaBtn");
+  if (distributorCtaBtn) {
+    distributorCtaBtn.addEventListener("click", () => {
+      prefillQuoteForm(
+        "Demande d'Agrément Distributeur Régional",
+        "",
+        "Demande de distribution agréée / point de vente officiel dans ma région",
+        "Revendeur / Distributeur"
+      );
+    });
+  }
+
+  const labVisitCtaBtn = document.getElementById("labVisitCtaBtn");
+  if (labVisitCtaBtn) {
+    labVisitCtaBtn.addEventListener("click", () => {
+      prefillQuoteForm(
+        "Visite Technique sur Ferme — AKSAM Lab",
+        "",
+        "Demande de visite technique nutritionniste AKSAM Lab sur mon exploitation",
+        "Éleveur / Exploitation agricole"
       );
     });
   }
