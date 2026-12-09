@@ -2,17 +2,32 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "aksam-website",
   "main": "src/worker.js",
-  "compatibility_date": "2026-12-08",
+  "compatibility_date": "2026-12-09",
   "observability": {
     "enabled": true,
     "traces": {
       "enabled": true
     }
   },
+  "vars": {
+    "GOOGLE_SHEET_URL": "https://docs.google.com/spreadsheets/d/1KhUx9v6UzLoMs7wfmFSEgiq2FWKiheWl2GfwdlVYZkA/edit"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "aksam-inquiries",
+      "database_id": "b7925f6e-c89f-406d-afd9-8c7fd1501427",
+      "migrations_dir": "migrations"
+    }
+  ],
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": [
+      "/api/*",
+      "/admin",
+      "/admin/*"
+    ]
   }
 }

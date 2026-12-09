@@ -1,6 +1,7 @@
 node_modules/
 .wrangler/
 .dev.vars*
+.secrets.json
 shots/
 .DS_Store
 Thumbs.db

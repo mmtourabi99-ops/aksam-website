@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>AKSAM — Espace Commercial &amp; Demandes B2B</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --forest: #157A3C;
+      --forest-dark: #0D2215;
+      --brown: #6E421B;
+      --sage: #627D32;
+      --offwhite: #FAF9F6;
+      --stone: #F2F0EE;
+      --surface: #FFFFFF;
+      --ink: #16241B;
+      --muted: #536359;
+      --border: rgba(22, 36, 27, 0.12);
+      --grad: linear-gradient(125deg, #157A3C 0%, #627D32 52%, #6E421B 100%);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--offwhite);
+      color: var(--ink);
+      font-family: 'Montserrat', system-ui, sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+
+    /* Login View */
+    .login-wrap {
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: var(--offwhite);
+    }
+    .login-card {
+      width: min(100%, 420px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 36px 32px;
+      position: relative;
+      overflow: hidden;
+    }
+    .login-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: var(--grad);
+    }
+    .login-logo {
+      height: 62px;
+      width: auto;
+      margin: 0 auto 18px;
+      display: block;
+    }
+    .login-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 32px;
+      font-weight: 700;
+      text-align: center;
+      margin: 0 0 6px;
+    }
+    .login-sub {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+    .input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--offwhite);
+      font-size: 14px;
+    }
+    .input:focus {
+      outline: none;
+      border-color: var(--forest);
+      background: #fff;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      height: 42px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-primary { background: linear-gradient(135deg, #0E5629, #157A3C, #627D32); color: #fff; }
+    .btn-brown { background: var(--brown); color: #fff; }
+    .btn-outline { background: var(--surface); border-color: var(--border); color: var(--ink); }
+    .btn-outline:hover { border-color: var(--forest); color: var(--forest); }
+    .error-msg {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(110, 66, 27, 0.1);
+      color: var(--brown);
+      font-size: 12.5px;
+      display: none;
+    }
+
+    /* Dashboard View */
+    .dash { display: none; min-height: 100dvh; }
+    .dash.is-visible { display: block; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(250, 249, 246, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px clamp(16px, 3.5vw, 44px);
+    }
+    .topbar-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .topbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .topbar-brand img { height: 36px; width: auto; }
+    .topbar-brand strong {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 24px;
+      color: var(--forest);
+      line-height: 1;
+    }
+    .topbar-brand span {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brown);
+    }
+    .topbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .main {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 28px clamp(16px, 3.5vw, 44px) 64px;
+    }
+
+    /* KPIs */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+    }
+    .kpi-card--dark {
+      background: var(--forest-dark);
+      color: var(--offwhite);
+    }
+    .kpi-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      opacity: 0.72;
+    }
+    .kpi-val {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 40px;
+      font-weight: 700;
+      line-height: 1.05;
+      margin-top: 6px;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+
+    /* Notice Banner */
+    .banner {
+      display: none;
+      margin-bottom: 20px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: rgba(110, 66, 27, 0.08);
+      border: 1px solid rgba(110, 66, 27, 0.24);
+      font-size: 13px;
+      color: var(--ink);
+    }
+    .banner.is-visible { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+
+    /* Filters */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      height: 36px;
+      padding: 0 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .pill.is-active {
+      background: var(--forest);
+      border-color: var(--forest);
+      color: #fff;
+    }
+    .search-box {
+      width: min(100%, 300px);
+    }
+
+    /* Lead Cards */
+    .leads-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .lead-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 22px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 20px;
+    }
+    .lead-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .ref-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--stone);
+      color: var(--ink);
+    }
+    .sync-tag {
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .sync-tag--ok { background: rgba(21, 122, 60, 0.12); color: var(--forest); }
+    .sync-tag--wait { background: rgba(110, 66, 27, 0.11); color: var(--brown); }
+    .lead-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      font-weight: 700;
+      margin: 0 0 4px;
+      line-height: 1.1;
+    }
+    .lead-meta {
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-bottom: 12px;
+    }
+    .lead-specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .spec-chip {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 10px;
+      background: var(--offwhite);
+      border: 1px solid var(--border);
+    }
+    .lead-msg {
+      font-size: 13px;
+      color: var(--ink);
+      background: var(--offwhite);
+      padding: 10px 13px;
+      border-radius: 12px;
+      margin: 0;
+    }
+    .lead-controls {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      border-left: 1px solid var(--border);
+      padding-left: 20px;
+    }
+    .control-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .lead-controls textarea {
+      width: 100%;
+      min-height: 66px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--offwhite);
+      font-size: 12.5px;
+      resize: vertical;
+    }
+    .empty-state {
+      text-align: center;
+      padding: 64px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      color: var(--muted);
+    }
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 60;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--forest-dark);
+      color: #fff;
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(8px);
+      transition: all 0.2s ease;
+    }
+    .toast.is-open { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 900px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .lead-card { grid-template-columns: 1fr; }
+      .lead-controls { border-left: 0; border-top: 1px solid var(--border); padding-left: 0; padding-top: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Login Screen -->
+  <section class="login-wrap" id="loginView">
+    <form class="login-card" id="loginForm">
+      <img src="/images/aksam-logo.png" alt="AKSAM — Alf Kessab Al Maghreb" class="login-logo" />
+      <h1 class="login-title">Espace Commercial</h1>
+      <p class="login-sub">Accès réservé à la gestion des demandes B2B et Export AKSAM (Cloudflare D1).</p>
+
+      <label for="adminPass" style="display:block;font-size:11.5px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:8px;">Mot de passe administrateur</label>
+      <input type="password" id="adminPass" class="input" required autocomplete="current-password" placeholder="••••••••••••" />
+
+      <button type="submit" class="btn btn-primary" id="loginBtn" style="width:100%;margin-top:16px;">Se connecter</button>
+      <div class="error-msg" id="loginError"></div>
+      <div style="text-align:center;margin-top:18px;">
+        <a href="/" style="font-size:12px;color:var(--muted);">← Retour au site aksam.ma</a>
+      </div>
+    </form>
+  </section>
+
+  <!-- Authenticated Dashboard -->
+  <div class="dash" id="dashView">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="topbar-brand">
+          <img src="/images/aksam-emblem.png" alt="AKSAM" />
+          <div>
+            <strong>AKSAM</strong>
+            <span>Demandes B2B · Cloudflare D1</span>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <a href="#" id="sheetLink" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="display:none;">Google Sheet ↗</a>
+          <button type="button" class="btn btn-outline" id="syncSheetsBtn">Sync Sheets</button>
+          <a href="/api/admin/export.csv" class="btn btn-brown">Exporter CSV</a>
+          <button type="button" class="btn btn-outline" id="logoutBtn">Déconnexion</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="kpi-grid">
+        <div class="kpi-card kpi-card--dark">
+          <div class="kpi-label">Total Demandes (D1)</div>
+          <div class="kpi-val" id="kpiTotal">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Nouvelles Demandes</div>
+          <div class="kpi-val" style="color:var(--forest);" id="kpiNew">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">En cours / Devis</div>
+          <div class="kpi-val" style="color:var(--brown);" id="kpiActive">0</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Synchronisées Sheets</div>
+          <div class="kpi-val" style="color:var(--sage);" id="kpiSynced">0</div>
+        </div>
+      </div>
+
+      <div class="banner" id="sheetsBanner">
+        <div>
+          <strong>Google Sheets Webhook en attente :</strong> toutes les demandes sont sauvegardées en toute sécurité dans <strong>Cloudflare D1</strong>. Pour activer l'ajout automatique en temps réel dans votre Google Sheet, déployez <code>scripts/google-sheets-webhook.gs</code> et configurez le secret <code>GOOGLE_SHEETS_WEBHOOK_URL</code>, puis cliquez sur <strong>Sync Sheets</strong>.
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="pills" id="statusPills">
+          <button type="button" class="pill is-active" data-status="all">Tous</button>
+          <button type="button" class="pill" data-status="new">Nouveau</button>
+          <button type="button" class="pill" data-status="contacted">Contacté</button>
+          <button type="button" class="pill" data-status="quoted">Devis envoyé</button>
+          <button type="button" class="pill" data-status="won">Gagné</button>
+          <button type="button" class="pill" data-status="archived">Archivé</button>
+        </div>
+        <input type="search" id="searchInput" class="input search-box" placeholder="Rechercher nom, tél., gamme, réf..." />
+      </div>
+
+      <div class="leads-list" id="leadsList"></div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      const loginView = document.getElementById("loginView");
+      const dashView = document.getElementById("dashView");
+      const loginForm = document.getElementById("loginForm");
+      const loginError = document.getElementById("loginError");
+      const adminPass = document.getElementById("adminPass");
+      const leadsList = document.getElementById("leadsList");
+      const searchInput = document.getElementById("searchInput");
+      const syncSheetsBtn = document.getElementById("syncSheetsBtn");
+      const sheetsBanner = document.getElementById("sheetsBanner");
+      const sheetLink = document.getElementById("sheetLink");
+      const logoutBtn = document.getElementById("logoutBtn");
+      const toastEl = document.getElementById("toast");
+
+      let statusFilter = "all";
+      let searchTimer = null;
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("is-open");
+        clearTimeout(toastEl._t);
+        toastEl._t = setTimeout(() => toastEl.classList.remove("is-open"), 3000);
+      }
+
+      function esc(str) {
+        return String(str ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function cleanPhoneForWa(phone) {
+        let digits = String(phone || "").replace(/\D/g, "");
+        if (digits.startsWith("0") && digits.length === 10) digits = "212" + digits.slice(1);
+        return digits;
+      }
+
+      function formatDate(iso) {
+        try {
+          return new Date(iso).toLocaleString("fr-FR", {
+            dateStyle: "medium",
+            timeStyle: "short",
+          });
+        } catch {
+          return iso;
+        }
+      }
+
+      async function checkSession() {
+        const res = await fetch("/api/admin/me");
+        const data = await res.json();
+        if (data.googleSheetUrl) {
+          sheetLink.href = data.googleSheetUrl;
+          sheetLink.style.display = "inline-flex";
+        }
+        if (data.authenticated) {
+          loginView.style.display = "none";
+          dashView.classList.add("is-visible");
+          sheetsBanner.classList.toggle("is-visible", !data.sheetsConfigured);
+          await loadInquiries();
+        } else {
+          loginView.style.display = "flex";
+          dashView.classList.remove("is-visible");
+        }
+      }
+
+      async function loadInquiries() {
+        const params = new URLSearchParams({
+          status: statusFilter,
+          q: searchInput.value.trim(),
+        });
+        const res = await fetch(`/api/admin/inquiries?${params}`);
+        if (res.status === 401) {
+          await checkSession();
+          return;
+        }
+        const data = await res.json();
+        if (!data.ok) return;
+
+        document.getElementById("kpiTotal").textContent = data.stats.total;
+        document.getElementById("kpiNew").textContent = data.stats.newCount;
+        document.getElementById("kpiActive").textContent = data.stats.activeCount;
+        document.getElementById("kpiSynced").textContent = `${data.stats.syncedCount} / ${data.stats.total}`;
+        sheetsBanner.classList.toggle("is-visible", !data.sheetsConfigured);
+
+        const items = data.inquiries || [];
+        if (!items.length) {
+          leadsList.innerHTML = `<div class="empty-state">Aucune demande trouvée pour ce filtre.</div>`;
+          return;
+        }
+
+        leadsList.innerHTML = items
+          .map((item) => {
+            const waNum = cleanPhoneForWa(item.phone);
+            const waReply = waNum
+              ? `https://wa.me/${waNum}?text=${encodeURIComponent(
+                  `Bonjour ${item.name}, suite à votre demande ${item.reference_id} auprès d'AKSAM (${item.product || "aliments composés"}), notre équipe commerciale revient vers vous.`
+                )}`
+              : "";
+            const isSynced = item.sheets_status === "synced";
+            return `
+            <article class="lead-card" data-id="${item.id}">
+              <div>
+                <div class="lead-head">
+                  <span class="ref-tag">${esc(item.reference_id)}</span>
+                  <span class="sync-tag ${isSynced ? "sync-tag--ok" : "sync-tag--wait"}">
+                    ${isSynced ? "Sheets ✓" : "D1 uniquement"}
+                  </span>
+                  <span style="font-size:12px;color:var(--muted);">${esc(formatDate(item.created_at))}</span>
+                </div>
+                <h2 class="lead-name">${esc(item.name)}${item.company ? ` <span style="font-size:17px;font-weight:500;color:var(--muted);">— ${esc(item.company)}</span>` : ""}</h2>
+                <div class="lead-meta">
+                  <span><strong>Tél :</strong> <a href="tel:${esc(item.phone)}" style="color:var(--forest);font-weight:600;">${esc(item.phone)}</a></span>
+                  ${item.role ? `<span><strong>Profil :</strong> ${esc(item.role)}</span>` : ""}
+                  ${item.region ? `<span><strong>Région :</strong> ${esc(item.region)}</span>` : ""}
+                  <span><strong>Langue :</strong> ${esc((item.lang || "fr").toUpperCase())}</span>
+                </div>
+                <div class="lead-specs">
+                  ${item.product ? `<span class="spec-chip">${esc(item.product)}</span>` : ""}
+                  ${item.tonnage ? `<span class="spec-chip" style="border-color:rgba(110,66,27,0.3);color:var(--brown);">${esc(item.tonnage)}</span>` : ""}
+                </div>
+                ${item.message ? `<p class="lead-msg">${esc(item.message)}</p>` : ""}
+              </div>
+
+              <div class="lead-controls">
+                <div>
+                  <label style="display:block;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted);margin-bottom:6px;">Statut &amp; Notes Commerciales</label>
+                  <div class="control-row" style="margin-bottom:8px;">
+                    <select class="input" data-status-select style="padding:8px 10px;">
+                      <option value="new" ${item.status === "new" ? "selected" : ""}>Nouveau</option>
+                      <option value="contacted" ${item.status === "contacted" ? "selected" : ""}>Contacté</option>
+                      <option value="quoted" ${item.status === "quoted" ? "selected" : ""}>Devis envoyé</option>
+                      <option value="won" ${item.status === "won" ? "selected" : ""}>Gagné</option>
+                      <option value="archived" ${item.status === "archived" ? "selected" : ""}>Archivé</option>
+                    </select>
+                  </div>
+                  <textarea data-notes-input placeholder="Notes de suivi (prix proposé, date rappel...)">${esc(item.notes || "")}</textarea>
+                </div>
+
+                <div class="control-row" style="justify-content:space-between;flex-wrap:wrap;">
+                  ${waReply ? `<a href="${waReply}" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="height:36px;padding:0 14px;">Répondre WhatsApp ↗</a>` : "<span></span>"}
+                  <button type="button" class="btn btn-primary" data-save-btn style="height:36px;padding:0 16px;">Enregistrer</button>
+                </div>
+              </div>
+            </article>`;
+          })
+          .join("");
+
+        leadsList.querySelectorAll("[data-save-btn]").forEach((btn) => {
+          btn.addEventListener("click", async () => {
+            const card = btn.closest(".lead-card");
+            const id = card.dataset.id;
+            const status = card.querySelector("[data-status-select]").value;
+            const notes = card.querySelector("[data-notes-input]").value;
+            btn.disabled = true;
+            try {
+              const r = await fetch(`/api/admin/inquiries/${id}`, {
+                method: "PATCH",
+                headers: { "content-type": "application/json" },
+                body: JSON.stringify({ status, notes }),
+              });
+              if (!r.ok) throw new Error();
+              showToast("Demande mise à jour dans Cloudflare D1.");
+              await loadInquiries();
+            } catch {
+              showToast("Erreur lors de la sauvegarde.");
+            } finally {
+              btn.disabled = false;
+            }
+          });
+        });
+      }
+
+      loginForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        loginError.style.display = "none";
+        const btn = document.getElementById("loginBtn");
+        btn.disabled = true;
+        try {
+          const res = await fetch("/api/admin/login", {
+            method: "POST",
+            headers: { "content-type": "application/json" },
+            body: JSON.stringify({ password: adminPass.value }),
+          });
+          const data = await res.json();
+          if (!res.ok || !data.ok) {
+            loginError.textContent = data.error || "Accès refusé.";
+            loginError.style.display = "block";
+            return;
+          }
+          adminPass.value = "";
+          await checkSession();
+        } catch {
+          loginError.textContent = "Erreur de connexion.";
+          loginError.style.display = "block";
+        } finally {
+          btn.disabled = false;
+        }
+      });
+
+      logoutBtn.addEventListener("click", async () => {
+        await fetch("/api/admin/logout", { method: "POST" });
+        await checkSession();
+      });
+
+      syncSheetsBtn.addEventListener("click", async () => {
+        syncSheetsBtn.disabled = true;
+        try {
+          const res = await fetch("/api/admin/sync-sheets", { method: "POST" });
+          const data = await res.json();
+          if (!res.ok || !data.ok) {
+            showToast(data.error || "Webhook Google Sheets non configuré.");
+          } else {
+            showToast(`Synchronisation terminée : ${data.synced} ligne(s) ajoutée(s) à Google Sheets.`);
+            await loadInquiries();
+          }
+        } catch {
+          showToast("Erreur lors de la synchronisation Google Sheets.");
+        } finally {
+          syncSheetsBtn.disabled = false;
+        }
+      });
+
+      document.querySelectorAll("#statusPills .pill").forEach((pill) => {
+        pill.addEventListener("click", () => {
+          statusFilter = pill.dataset.status;
+          document.querySelectorAll("#statusPills .pill").forEach((p) => p.classList.toggle("is-active", p === pill));
+          loadInquiries();
+        });
+      });
+
+      searchInput.addEventListener("input", () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(loadInquiries, 220);
+      });
+
+      checkSession();
+    })();
+  </script>
+</body>
+</html>
