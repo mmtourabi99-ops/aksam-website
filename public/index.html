@@ -17,6 +17,82 @@
   <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>html,body{background-color:#FAF9F6;color:#16241B;}</style>
   <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "LocalBusiness"],
+        "name": "AKSAM — Alf Kessab Al Maghreb",
+        "alternateName": "Alf Kessab Al Maghreb S.A.R.L.",
+        "url": "https://aksam-website.m-mtourabi99.workers.dev/",
+        "logo": "https://aksam-website.m-mtourabi99.workers.dev/images/aksam-logo.png",
+        "image": "https://aksam-website.m-mtourabi99.workers.dev/images/hero-plant.jpg",
+        "slogan": "Votre réussite, Notre objectif",
+        "telephone": ["+212661966072", "+212628398500"],
+        "foundingDate": "2009",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Km 5.3 RP 3475, Laghdira",
+          "addressLocality": "Bir Jdid",
+          "postalCode": "24150",
+          "addressRegion": "Casablanca-Settat",
+          "addressCountry": "MA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 33.2795506,
+          "longitude": -7.9816468
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "08:00",
+            "closes": "17:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/p/Alf-AKSAM-100057401561280/"
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.1",
+          "reviewCount": "25"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Où trouver un distributeur agréé AKSAM (Fès, Meknès, Moyen Atlas, Tadla...) ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Indiquez votre ville dans le formulaire de devis B2B : notre bureau commercial vous oriente vers le dépositaire agréé le plus proche ou organise votre enlèvement direct départ usine Bir Jdid."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qu'en est-il des programmes de soutien / aliments subventionnés ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Les dispositifs d'aliments subventionnés (ONICL / DPA) varient selon les campagnes et régions. Contactez notre équipe commerciale avec votre région et votre effectif pour connaître les disponibilités en vigueur."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Proposez-vous des visites techniques AKSAM Lab sur exploitation ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Nos conseillers techniques accompagnent les élevages bovins, laitiers et ovins pour calibrer vos rations (BOVI, VLC GHANI, V+Intaj, AKSAMIX CMV 40 kg)."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <!-- ===================================================================
@@ -259,6 +335,42 @@
             </div>
           </div>
         </div>
+
+        <div class="lab-services-wrap reveal">
+          <div class="lab-services-head">
+            <div>
+              <div class="section-kicker" style="color:#9CC77E;margin-bottom:8px;">
+                <span class="organic-rule" aria-hidden="true"></span>
+                <span data-i18n="lab.kicker">SERVICES TECHNIQUES · AKSAM LAB</span>
+              </div>
+              <h3 class="lab-services-title" data-i18n="lab.title">Bien plus qu'un fabricant : un accompagnement scientifique sur ferme.</h3>
+            </div>
+            <button type="button" class="btn btn-light" id="labServicesCta" data-i18n="lab.cta">Demander une Analyse / Visite</button>
+          </div>
+
+          <div class="lab-services-grid">
+            <div class="lab-service-card">
+              <span class="lab-service-tag">NIR · 01</span>
+              <h4 data-i18n="lab.s1Title">Spectroscopie Proche Infrarouge</h4>
+              <p data-i18n="lab.s1Desc">Contrôle rapide de la protéine, humidité, cellulose et énergie sur chaque lot entrant et sortant.</p>
+            </div>
+            <div class="lab-service-card">
+              <span class="lab-service-tag">CHIMIE · 02</span>
+              <h4 data-i18n="lab.s2Title">Analyses Fourrages &amp; Ensilages</h4>
+              <p data-i18n="lab.s2Desc">Évaluation de vos ensilages, foins et matières premières locales pour éviter les déséquilibres.</p>
+            </div>
+            <div class="lab-service-card">
+              <span class="lab-service-tag">RATION · 03</span>
+              <h4 data-i18n="lab.s3Title">Rationnement Sur Mesure</h4>
+              <p data-i18n="lab.s3Desc">Calibrage précis de vos courbes BOVI, VLC GHANI, V+Intaj et AKSAMIX™ 40 kg selon vos objectifs.</p>
+            </div>
+            <div class="lab-service-card">
+              <span class="lab-service-tag">TERRAIN · 04</span>
+              <h4 data-i18n="lab.s4Title">Suivi Zootechnique en Ferme</h4>
+              <p data-i18n="lab.s4Desc">Visites terrain de nos conseillers pour optimiser le GMQ, le pic laitier et la sécurité digestive.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -308,6 +420,32 @@
         </div>
 
         <div class="products-grid" id="productsGrid"></div>
+
+        <div class="programs-block reveal" id="programmes">
+          <div class="programs-head">
+            <div>
+              <div class="section-kicker" style="margin-bottom:4px;">
+                <span class="organic-rule" aria-hidden="true"></span>
+                <span data-i18n="prog.kicker">PROGRAMMES ALIMENTAIRES PAR PHASE</span>
+              </div>
+              <h3 class="programs-title" data-i18n="prog.title">Protocoles de distribution indicatifs par stade physiologique.</h3>
+            </div>
+            <div class="programs-tabs" id="programTabs" role="tablist" aria-label="Choisir une filière">
+              <button type="button" class="prog-tab is-active" data-prog="bovi" role="tab" aria-selected="true" data-i18n="prog.tabBovi">Bovins (V1 → V3)</button>
+              <button type="button" class="prog-tab" data-prog="dairy" role="tab" aria-selected="false" data-i18n="prog.tabDairy">Vaches Laitières</button>
+              <button type="button" class="prog-tab" data-prog="sheep" role="tab" aria-selected="false" data-i18n="prog.tabSheep">Ovins &amp; Caprins</button>
+            </div>
+          </div>
+
+          <div class="phases-grid" id="phasesGrid"></div>
+
+          <div class="programs-footer">
+            <p class="catalog-disclaimer" style="margin:0;max-width:680px;" data-i18n="prog.note">
+              * Dosages indicatifs à adapter à la qualité de votre fourrage de base et à l'eau disponible. Demandez votre plan de rationnement personnalisé auprès d'AKSAM Lab.
+            </p>
+            <button type="button" class="btn btn-primary" id="programQuoteBtn" data-i18n="prog.cta">Adapter ce Programme avec AKSAM Lab</button>
+          </div>
+        </div>
 
         <p class="catalog-disclaimer" data-i18n="products.disclaimer">
           * Les plages nutritionnelles présentées sont des repères techniques indicatifs. Les fiches analytiques complètes AKSAM Lab et les formulations adaptées à vos fourrages sont fournies sur demande.
@@ -544,14 +682,21 @@
           <p class="trust-desc" style="max-width:480px;" data-i18n="export.lead">
             Au-delà du marché national, AKSAM accompagne les coopératives laitières, grands ateliers d'engraissement, appels d'offres institutionnels et importateurs d'Afrique de l'Ouest grâce à une logistique portuaire réactive.
           </p>
-          <button type="button" class="btn btn-accent" id="exportCtaBtn">
-            <span data-i18n="export.cta">Contacter la Direction Export</span>
-            <span class="btn-arrow" aria-hidden="true">
-              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
-                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </span>
-          </button>
+          <div class="export-cta-row">
+            <button type="button" class="btn btn-accent" id="exportCtaBtn">
+              <span data-i18n="export.cta">Contacter la Direction Export</span>
+              <span class="btn-arrow" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </button>
+
+            <a href="/plaquette" target="_blank" rel="noopener noreferrer" class="btn btn-light">
+              <span data-i18n="export.brochure">Plaquette Corporate (PDF)</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
 
         <div class="export-list reveal">
@@ -709,6 +854,7 @@
                   <option value="Coopérative agricole" data-i18n="form.role3">Coopérative agricole</option>
                   <option value="Partenaire Export / International" data-i18n="form.role4">Partenaire Export / International</option>
                   <option value="Fournisseur Matières Premières" data-i18n="form.role5">Fournisseur Matières Premières</option>
+                  <option value="Candidature / Recrutement" data-i18n="form.role6">Candidature / Recrutement</option>
                 </select>
               </div>
 
@@ -791,6 +937,8 @@
             <li><a href="#usine" data-i18n="nav.plant">L'Usine</a></li>
             <li><a href="#galerie" data-i18n="nav.gallery">Galerie</a></li>
             <li><a href="#export" data-i18n="nav.export">Export</a></li>
+            <li><a href="/plaquette" target="_blank" rel="noopener noreferrer" data-i18n="footer.brochure">Plaquette Corporate (PDF) ↗</a></li>
+            <li><a href="#contact" id="careersFooterLink" data-i18n="footer.careers">Recrutement / Carrières</a></li>
             <li><a href="#contact" data-i18n="nav.cta">Devis B2B</a></li>
           </ul>
         </div>

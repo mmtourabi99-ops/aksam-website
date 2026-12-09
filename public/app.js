@@ -40,6 +40,24 @@
       "quality.p2Desc": "Nos laboratoires assurent l'analyse physico-chimique, la spectroscopie proche infrarouge (NIR) et les tests rapides sur chaque lot — des aliments complets VLC GHANI et BOVI jusqu'aux CMV AKSAMIX™.",
       "quality.p3Title": "Agrément Sanitaire ONSSA & Fiabilité Coface",
       "quality.p3Desc": "Production agréée ONSSA (n° ALP.53.25.17 — Cercle Bir Jdid, El Jadida), traçabilité complète des lots et solidité commerciale reconnue dans les échanges B2B (Coface Quality Label).",
+      "lab.kicker": "SERVICES TECHNIQUES · AKSAM LAB",
+      "lab.title": "Bien plus qu'un fabricant : un accompagnement scientifique sur ferme.",
+      "lab.cta": "Demander une Analyse / Visite",
+      "lab.s1Title": "Spectroscopie Proche Infrarouge",
+      "lab.s1Desc": "Contrôle rapide de la protéine, humidité, cellulose et énergie sur chaque lot entrant et sortant.",
+      "lab.s2Title": "Analyses Fourrages & Ensilages",
+      "lab.s2Desc": "Évaluation de vos ensilages, foins et matières premières locales pour éviter les déséquilibres.",
+      "lab.s3Title": "Rationnement Sur Mesure",
+      "lab.s3Desc": "Calibrage précis de vos courbes BOVI, VLC GHANI, V+Intaj et AKSAMIX™ 40 kg selon vos objectifs.",
+      "lab.s4Title": "Suivi Zootechnique en Ferme",
+      "lab.s4Desc": "Visites terrain de nos conseillers pour optimiser le GMQ, le pic laitier et la sécurité digestive.",
+      "prog.kicker": "PROGRAMMES ALIMENTAIRES PAR PHASE",
+      "prog.title": "Protocoles de distribution indicatifs par stade physiologique.",
+      "prog.tabBovi": "Bovins (V1 → V3)",
+      "prog.tabDairy": "Vaches Laitières",
+      "prog.tabSheep": "Ovins & Caprins",
+      "prog.note": "* Dosages indicatifs à adapter à la qualité de votre fourrage de base et à l'eau disponible. Demandez votre plan de rationnement personnalisé auprès d'AKSAM Lab.",
+      "prog.cta": "Adapter ce Programme avec AKSAM Lab",
       "products.kicker": "GAMMES & FICHES TECHNIQUES",
       "products.title": "Des formules complètes pour chaque filière d'élevage.",
       "products.lead": "Découvrez nos gammes phares — BOVI, VLC GHANI, V+Intaj, Agneau Aïd et les compléments minéraux AKSAMIX™ CMV — en sacs de 50 kg ou en vrac départ usine Bir Jdid.",
@@ -109,6 +127,7 @@
       "export.title": "Un partenaire industriel prêt pour les coopératives et l'export africain.",
       "export.lead": "Au-delà du marché national, AKSAM accompagne les coopératives laitières, grands ateliers d'engraissement, appels d'offres institutionnels et importateurs d'Afrique de l'Ouest grâce à une logistique portuaire réactive.",
       "export.cta": "Contacter la Direction Export",
+      "export.brochure": "Plaquette Corporate (PDF)",
       "export.i1Title": "Corridor Export Casablanca & Jorf Lasfar",
       "export.i1Desc": "Expédition facilitée par conteneurs 20' et 40' ou lots palettisés vers les marchés d'Afrique de l'Ouest et partenaires régionaux.",
       "export.i2Title": "Conditionnement Flexible & Négoce Céréales",
@@ -134,6 +153,7 @@
       "form.role3": "Coopérative agricole",
       "form.role4": "Partenaire Export / International",
       "form.role5": "Fournisseur Matières Premières",
+      "form.role6": "Candidature / Recrutement",
       "form.region": "Région / Pays",
       "form.product": "Gamme souhaitée",
       "form.tonnage": "Volume estimé (Tonnes ou Sacs 50 kg)",
@@ -143,6 +163,8 @@
       "form.waFollowup": "Ouvrir le récapitulatif sur WhatsApp",
       "footer.about": "Alf Kessab Al Maghreb S.A.R.L. — Votre réussite, Notre objectif. Fabrication d'aliments composés, compléments AKSAMIX™ et négoce de céréales depuis Bir Jdid, Maroc.",
       "footer.navHead": "Navigation",
+      "footer.brochure": "Plaquette Corporate (PDF) ↗",
+      "footer.careers": "Recrutement / Carrières",
       "footer.legalHead": "Coordonnées & Mentions",
       "footer.rights": "Votre réussite, Notre objectif · Bir Jdid, Maroc",
       "modal.quote": "Demander un Tarif Usine",
@@ -189,6 +211,24 @@
       "quality.p2Desc": "تضمن مختبراتنا التحليل الفيزيائي والكيميائي، التحليل بالأشعة تحت الحمراء (NIR) والاختبار السريع لكل دفعة — من أعلاف VLC GHANI وBOVI إلى مكملات AKSAMIX™.",
       "quality.p3Title": "الاعتماد الصحي ONSSA والموثوقية التجارية Coface",
       "quality.p3Desc": "إنتاج معتمد صحياً من طرف ONSSA (رقم ALP.53.25.17 — دائرة بئر جديد، الجديدة) مع تتبع شامل واعتراف Coface Quality Label.",
+      "lab.kicker": "الخدمات التقنية · مختبر AKSAM Lab",
+      "lab.title": "أكثر من مصنع أعلاف: مواكبة علمية وميدانية في ضيعتك.",
+      "lab.cta": "طلب تحليل أو زيارة ميدانية",
+      "lab.s1Title": "التحليل بالأشعة تحت الحمراء (NIR)",
+      "lab.s1Desc": "مراقبة سريعة ودقيقة للبروتين، الرطوبة، الألياف والطاقة في كل دفعة قبل التسليم.",
+      "lab.s2Title": "تحليل الأعلاف الخشنة والسيلاج",
+      "lab.s2Desc": "تقييم جودة السيلاج والفصة والتبن بضيعتكم لضبط التوازن الغذائي بدقة.",
+      "lab.s3Title": "برامج تغذية مضبوطة حسب القطيع",
+      "lab.s3Desc": "إعداد برامج BOVI وVLC GHANI وV+Intaj ومكملات AKSAMIX™ 40 كلغ حسب أهداف الإنتاج.",
+      "lab.s4Title": "زيارات ميدانية ومواكبة تقنية",
+      "lab.s4Desc": "زيارات مستشارينا للضيعة لرفع معدل زيادة الوزن، ذروة الحليب وحماية الجهاز الهضمي.",
+      "prog.kicker": "برامج التغذية حسب المراحل",
+      "prog.title": "بروتوكولات استرشادية لتوزيع الأعلاف حسب كل مرحلة.",
+      "prog.tabBovi": "عجول التسمين (V1 ← V3)",
+      "prog.tabDairy": "الأبقار الحلوب",
+      "prog.tabSheep": "الأغنام والماعز",
+      "prog.note": "* كميات استرشادية تُكيّف حسب نوع الأعلاف الخشنة المتوفرة. اطلب برنامجك الغذائي المخصص من فريق AKSAM Lab.",
+      "prog.cta": "تكييف هذا البرنامج مع AKSAM Lab",
       "products.kicker": "المنتجات والبطاقات التقنية",
       "products.title": "التركيبة الكاملة لكل سلسلة من سلاسل تربية المواشي.",
       "products.lead": "تصفح تشكيلتنا — BOVI، VLC GHANI، V+Intaj، خروف العيد ومكملات AKSAMIX™ CMV — في أكياس 50 كلغ أو بالجملة انطلاقاً من مصنع بئر جديد.",
@@ -258,6 +298,7 @@
       "export.title": "شريك صناعي مؤهل للتعاونيات الكبرى والتصدير نحو إفريقيا.",
       "export.lead": "ترافق أكسام التعاونيات الفلاحية، وحدات التسمين الكبرى، الصفقات المؤسساتية والمستوردين بغرب إفريقيا بفضل لوجستيك مينائي مرن وفعّال.",
       "export.cta": "تواصل مع إدارة التصدير",
+      "export.brochure": "الملف المؤسساتي (PDF)",
       "export.i1Title": "محور التصدير الدار البيضاء والجرف الأصفر",
       "export.i1Desc": "شحن ميسّر عبر حاويات 20 و40 قدماً أو منصات مجهزة نحو أسواق غرب إفريقيا والشركاء الإقليميين.",
       "export.i2Title": "تعبئة مرنة وتجارة الحبوب بالجملة",
@@ -283,6 +324,7 @@
       "form.role3": "تعاونية فلاحية",
       "form.role4": "شريك تصدير / دولي",
       "form.role5": "مزود مواد أولية",
+      "form.role6": "طلب توظيف / مسار مهني",
       "form.region": "الجهة / البلد",
       "form.product": "التشكيلة المطلوبة",
       "form.tonnage": "الكمية المقدرة (طن أو أكياس 50 كلغ)",
@@ -292,6 +334,8 @@
       "form.waFollowup": "إرسال الملخص عبر واتساب",
       "footer.about": "ألف كساب المغرب (AKSAM) — نجاحكم، هدفنا. تصنيع الأعلاف المركبة، مكملات AKSAMIX™ وتجارة الحبوب انطلاقاً من بئر جديد، المغرب.",
       "footer.navHead": "الأقسام",
+      "footer.brochure": "الملف المؤسساتي (PDF) ↗",
+      "footer.careers": "التوظيف والمسار المهني",
       "footer.legalHead": "العنوان والبيانات القانونية",
       "footer.rights": "نجاحكم، هدفنا · بئر جديد، المغرب",
       "modal.quote": "طلب سعر المصنع",
@@ -338,6 +382,24 @@
       "quality.p2Desc": "Our in-house laboratories perform physical-chemical testing, near-infrared (NIR) analysis, and rapid QA across every production run—from VLC GHANI and BOVI to AKSAMIX™ CMV.",
       "quality.p3Title": "ONSSA Sanitary Approval & Coface Reliability",
       "quality.p3Desc": "ONSSA-approved production (ALP.53.25.17 — Bir Jdid, El Jadida), full batch traceability, and recognized commercial payment reliability (Coface Quality Label).",
+      "lab.kicker": "TECHNICAL SERVICES · AKSAM LAB",
+      "lab.title": "More than a feed mill: science-backed advisory on your farm.",
+      "lab.cta": "Request Lab Analysis / Visit",
+      "lab.s1Title": "Near-Infrared (NIR) Spectroscopy",
+      "lab.s1Desc": "Rapid precision testing of protein, moisture, fiber, and energy on incoming grains and finished lots.",
+      "lab.s2Title": "Forage & Silage Analysis",
+      "lab.s2Desc": "Evaluation of on-farm corn silage, hay, and local by-products to eliminate nutritional gaps.",
+      "lab.s3Title": "Custom Ration Formulation",
+      "lab.s3Desc": "Tailored BOVI, VLC GHANI, V+Intaj, and 40 kg AKSAMIX™ programs calibrated to herd targets.",
+      "lab.s4Title": "On-Farm Zootechnical Visits",
+      "lab.s4Desc": "Field specialist visits to optimize daily gain, peak lactation, and digestive safety.",
+      "prog.kicker": "PHASE-BY-PHASE FEEDING PROGRAMS",
+      "prog.title": "Indicative feeding protocols across physiological stages.",
+      "prog.tabBovi": "Beef Cattle (V1 → V3)",
+      "prog.tabDairy": "Dairy Cows",
+      "prog.tabSheep": "Sheep & Goats",
+      "prog.note": "* Indicative allowances to calibrate against your base forage and fresh water supply. Request a custom ration sheet from AKSAM Lab.",
+      "prog.cta": "Tailor This Program with AKSAM Lab",
       "products.kicker": "PRODUCT LINES & DATASHEETS",
       "products.title": "Complete formulations for every livestock segment.",
       "products.lead": "Explore our flagship lines—BOVI, VLC GHANI, V+Intaj, Agneau Aïd, and AKSAMIX™ CMV mineral supplements—in 50 kg sacks or bulk ex-works Bir Jdid.",
@@ -407,6 +469,7 @@
       "export.title": "An industrial partner built for cooperatives and African export.",
       "export.lead": "Beyond Morocco's domestic livestock basins, AKSAM serves dairy cooperatives, commercial feedlots, institutional procurement, and West African importers with responsive port logistics.",
       "export.cta": "Contact Export Management",
+      "export.brochure": "Corporate Brochure (PDF)",
       "export.i1Title": "Casablanca & Jorf Lasfar Export Corridor",
       "export.i1Desc": "Streamlined 20' and 40' container loading and palletized shipments serving West and Sub-Saharan African buyers.",
       "export.i2Title": "Flexible Packaging & Bulk Grain Trading",
@@ -432,6 +495,7 @@
       "form.role3": "Agricultural Cooperative",
       "form.role4": "Export / International Partner",
       "form.role5": "Raw Material Supplier",
+      "form.role6": "Careers / Job Application",
       "form.region": "Region / Country",
       "form.product": "Product Line",
       "form.tonnage": "Estimated Volume (Tons or 50 kg sacks)",
@@ -441,6 +505,8 @@
       "form.waFollowup": "Send Summary via WhatsApp",
       "footer.about": "Alf Kessab Al Maghreb S.A.R.L. — Your Success, Our Objective. Compound animal feeds, AKSAMIX™ mineral supplements, and grain trading in Bir Jdid, Morocco.",
       "footer.navHead": "Navigation",
+      "footer.brochure": "Corporate Brochure (PDF) ↗",
+      "footer.careers": "Careers / Recruitment",
       "footer.legalHead": "Locations & Registry",
       "footer.rights": "Your Success, Our Objective · Bir Jdid, Morocco",
       "modal.quote": "Request Factory Pricing",
@@ -1138,10 +1204,68 @@
   ];
 
   // ------------------------------------------------------------------------
+  // 3.5 Phase-by-Phase Feeding Programs Data
+  // ------------------------------------------------------------------------
+  const FEEDING_PROGRAMS = {
+    bovi: {
+      fr: [
+        { step: "PHASE 01 · 120 – 250 KG", stage: "Démarrage & Post-Sevrage", feed: "BOVI Démarrage (V1)", ration: "~3 à 5 kg / tête / jour", notes: "Granulé 4 mm + paille ou foin propre à volonté + AKSAMIX™ Bovins 40 kg." },
+        { step: "PHASE 02 · 250 – 350 KG", stage: "Croissance Squelettique", feed: "BOVI Croissance (V1)", ration: "~5 à 7 kg / tête / jour", notes: "Transition douce pour développer la charpente musculaire, eau fraîche et bloc à lécher." },
+        { step: "PHASE 03 · > 350 KG", stage: "Finition Haute Énergie", feed: "BOVI Finition (V3)", ration: "~7 à 9 kg / tête / jour", notes: "Haute densité énergétique maïs + tampons anti-acidose pour maximiser le rendement carcasse." },
+      ],
+      ar: [
+        { step: "المرحلة 01 · 120 – 250 كلغ", stage: "البداية وما بعد الفطام", feed: "BOVI بداية (V1)", ration: "حوالي 3 إلى 5 كلغ / رأس / يوم", notes: "حبيبات 4 ملم مع تبن أو فصة نظيفة + مكمل AKSAMIX™ لعجول التسمين 40 كلغ." },
+        { step: "المرحلة 02 · 250 – 350 كلغ", stage: "النمو وبناء الهيكل", feed: "BOVI نمو (V1)", ration: "حوالي 5 إلى 7 كلغ / رأس / يوم", notes: "تدرج متوازن لتطوير الكتلة العضلية مع ماء نقي وحجر اللحس المعدني." },
+        { step: "المرحلة 03 · +350 كلغ", stage: "إنهاء التسمين الممتاز", feed: "BOVI إنهاء (V3)", ration: "حوالي 7 إلى 9 كلغ / رأس / يوم", notes: "طاقة عالية بالذرة الصفراء ومنظمات الكرش لتحقيق أفضل مردودية في اللحم." },
+      ],
+      en: [
+        { step: "PHASE 01 · 120 – 250 KG", stage: "Starter & Post-Weaning", feed: "BOVI Starter (V1)", ration: "~3 to 5 kg / head / day", notes: "4 mm pellets + clean dry forage + 40 kg AKSAMIX™ Beef CMV." },
+        { step: "PHASE 02 · 250 – 350 KG", stage: "Frame & Lean Growth", feed: "BOVI Grower (V1)", ration: "~5 to 7 kg / head / day", notes: "Smooth intake ramp for skeletal growth with constant fresh water & lick block." },
+        { step: "PHASE 03 · > 350 KG", stage: "High-Energy Finishing", feed: "BOVI Finisher (V3)", ration: "~7 to 9 kg / head / day", notes: "High corn-energy density + rumen buffers for top carcass yield and grade." },
+      ],
+    },
+    dairy: {
+      fr: [
+        { step: "PHASE 01 · TARISSEMENT", stage: "Préparation Vêlage", feed: "Ration Tarie + AKSAMIX™ Lait", ration: "~2 à 3 kg / vache / jour", notes: "Sécurise la mise bas, prépare la papille ruminale et prévient la fièvre de lait." },
+        { step: "PHASE 02 · PIC (> 25 L/J)", stage: "Début & Pic de Lactation", feed: "V+Intaj (V Plus Intaj)", ration: "~7 à 10 kg / vache / jour", notes: "Protéines protégées, énergie concentrée et levures pour soutenir le pic sans amaigrissement." },
+        { step: "PHASE 03 · PERSISTANCE", stage: "Milieu & Fin de Lactation", feed: "VLC GHANI — Formule Complète", ration: "~5 à 7 kg / vache / jour", notes: "Maintien durable des taux protéique et butyreux (« خدم وأنت مرتاح ») + bloc minéral." },
+      ],
+      ar: [
+        { step: "المرحلة 01 · فترة الجفاف", stage: "التحضير للولادة", feed: "عليقة متوازنة + AKSAMIX™ حلوب", ration: "حوالي 2 إلى 3 كلغ / بقرة / يوم", notes: "تهيئة الكرش للولادة والوقاية من نقص الكالسيوم بعد الوضع." },
+        { step: "المرحلة 02 · الذروة (+25 لتر/يوم)", stage: "بداية وذروة الإدرار", feed: "V+Intaj (V Plus Intaj)", ration: "حوالي 7 إلى 10 كلغ / بقرة / يوم", notes: "بروتينات محمية وطاقة عالية وخمائر لدعم أعلى إنتاج حليب مع الحفاظ على وزن البقرة." },
+        { step: "المرحلة 03 · الاستمرارية", stage: "منتصف ونهاية الإدرار", feed: "VLC GHANI — التركيبة الكاملة", ration: "حوالي 5 إلى 7 كلغ / بقرة / يوم", notes: "استقرار كمية وجودة الحليب (« خدم وأنت مرتاح ») مع حجر اللحس المعدني." },
+      ],
+      en: [
+        { step: "PHASE 01 · DRY PERIOD", stage: "Close-Up & Calving Prep", feed: "Transition Ration + AKSAMIX™ Dairy", ration: "~2 to 3 kg / cow / day", notes: "Primes rumen papillae for calving and supports mineral balance against milk fever." },
+        { step: "PHASE 02 · PEAK (> 25 L/DAY)", stage: "Early & Peak Lactation", feed: "V+Intaj (V Plus Intaj)", ration: "~7 to 10 kg / cow / day", notes: "Rumen-protected protein, dense energy, and yeast supporting peak yield and fertility." },
+        { step: "PHASE 03 · PERSISTENCE", stage: "Mid & Late Lactation", feed: "VLC GHANI — Complete Formula", ration: "~5 to 7 kg / cow / day", notes: "Sustains milk solids and steady herd output alongside free-choice mineral lick blocks." },
+      ],
+    },
+    sheep: {
+      fr: [
+        { step: "PHASE 01 · 15 – 25 KG", stage: "Transition & Démarrage", feed: "Formule M1", ration: "~0,4 à 0,7 kg / tête / jour", notes: "Introduction progressive sur 10 jours + foin/paille propre et eau tempérée." },
+        { step: "PHASE 02 · > 25 KG", stage: "Engraissement & Finition", feed: "Agneau Aïd (M2 / M3)", ration: "~0,8 à 1,4 kg / tête / jour", notes: "Granulé appétent à équilibre minéral anti-calculs urinaires + AKSAMIX™ Ovins 40 kg." },
+        { step: "PHASE 03 · REPRODUCTION", stage: "Brebis & Chèvres", feed: "Gamme Brebis & Chèvre", ration: "~0,6 à 1,2 kg / tête / jour", notes: "Soutient la gestation gémellaire, le colostrum et la production laitière caprine/ovine." },
+      ],
+      ar: [
+        { step: "المرحلة 01 · 15 – 25 كلغ", stage: "التدرج وبداية التسمين", feed: "تركيبة M1", ration: "حوالي 0.4 إلى 0.7 كلغ / رأس / يوم", notes: "تدرج غذائي على مدى 10 أيام مع التبن النظيف والماء الدائم." },
+        { step: "المرحلة 02 · +25 كلغ", stage: "التسمين والإنهاء", feed: "خروف العيد (M2 / M3)", ration: "حوالي 0.8 إلى 1.4 كلغ / رأس / يوم", notes: "حبيبات عالية الاستساغة ومضبوطة للوقاية من الحصى البولية + AKSAMIX™ أغنام 40 كلغ." },
+        { step: "المرحلة 03 · التوالد والحليب", stage: "النعاج والماعز", feed: "أعلاف النعاج والماعز", ration: "حوالي 0.6 إلى 1.2 كلغ / رأس / يوم", notes: "دعم الحمل التوأمي، جودة اللّبأ وإدرار الحليب للنعاج والماعز." },
+      ],
+      en: [
+        { step: "PHASE 01 · 15 – 25 KG", stage: "Transition & Starter", feed: "Formula M1", ration: "~0.4 to 0.7 kg / head / day", notes: "10-day gradual step-up paired with clean straw/hay and constant fresh water." },
+        { step: "PHASE 02 · > 25 KG", stage: "Fattening & Finishing", feed: "Agneau Aïd (M2 / M3)", ration: "~0.8 to 1.4 kg / head / day", notes: "Palatable pellets with urinary mineral safety + 40 kg AKSAMIX™ Sheep CMV." },
+        { step: "PHASE 03 · BREEDING", stage: "Ewes & Goats", feed: "Ewe & Goat Line", ration: "~0.6 to 1.2 kg / head / day", notes: "Supports late-gestation energy, strong lambs/kids, and steady dairy output." },
+      ],
+    },
+  };
+
+  // ------------------------------------------------------------------------
   // 4. State
   // ------------------------------------------------------------------------
   let currentLang = "fr";
   let currentFilter = "all";
+  let currentProgram = "bovi";
   let currentGalleryFilter = "all";
   let activeModalProduct = null;
   let visibleGalleryItems = [...GALLERY];
@@ -1481,6 +1605,80 @@
       renderProducts();
     });
   });
+
+  // ------------------------------------------------------------------------
+  // 9.5 Phase-by-Phase Feeding Programs Renderer
+  // ------------------------------------------------------------------------
+  const phasesGrid = document.getElementById("phasesGrid");
+
+  function renderPrograms() {
+    if (!phasesGrid) return;
+    const prog = FEEDING_PROGRAMS[currentProgram] || FEEDING_PROGRAMS.bovi;
+    const list = prog[currentLang] || prog.fr;
+    phasesGrid.innerHTML = list
+      .map(
+        (ph) => `
+      <div class="phase-card">
+        <div>
+          <div class="phase-step">${ph.step}</div>
+          <h4 class="phase-stage">${ph.stage}</h4>
+          <span class="phase-feed">${ph.feed}</span>
+          <div class="phase-ration">${ph.ration}</div>
+        </div>
+        <p class="phase-notes">${ph.notes}</p>
+      </div>`
+      )
+      .join("");
+  }
+
+  document.querySelectorAll("#programTabs .prog-tab").forEach((tab) => {
+    tab.addEventListener("click", () => {
+      currentProgram = tab.dataset.prog;
+      document.querySelectorAll("#programTabs .prog-tab").forEach((b) => {
+        const active = b === tab;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-selected", String(active));
+      });
+      renderPrograms();
+    });
+  });
+
+  const programQuoteBtn = document.getElementById("programQuoteBtn");
+  if (programQuoteBtn) {
+    programQuoteBtn.addEventListener("click", () => {
+      prefillQuoteForm(
+        "Visite Technique sur Ferme — AKSAM Lab",
+        "",
+        `Demande d'adaptation du programme alimentaire (${currentProgram.toUpperCase()}) avec AKSAM Lab`,
+        "Éleveur / Exploitation agricole"
+      );
+    });
+  }
+
+  const labServicesCta = document.getElementById("labServicesCta");
+  if (labServicesCta) {
+    labServicesCta.addEventListener("click", () => {
+      prefillQuoteForm(
+        "Visite Technique sur Ferme — AKSAM Lab",
+        "",
+        "Demande d'analyse fourrage NIR ou visite technique AKSAM Lab",
+        "Éleveur / Exploitation agricole"
+      );
+    });
+  }
+
+  const careersFooterLink = document.getElementById("careersFooterLink");
+  if (careersFooterLink) {
+    careersFooterLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      prefillQuoteForm(
+        "Visite Technique sur Ferme — AKSAM Lab",
+        "",
+        "Candidature spontanée — Poste souhaité et parcours :",
+        "Candidature / Recrutement"
+      );
+    });
+  }
 
   // ------------------------------------------------------------------------
   // 10. Editorial Photo Gallery & Lightbox
@@ -1950,6 +2148,7 @@
     buildManifestoSpans();
     renderSpotlight();
     renderProducts();
+    renderPrograms();
     renderGallery();
     updateCalculator();
     if (lightboxModal && lightboxModal.classList.contains("is-open")) {

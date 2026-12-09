@@ -397,8 +397,16 @@ export default {
     }
 
     // -----------------------------------------------------------------------
-    // 3. Admin Page (/admin)
+    // 3. Admin Page (/admin) & Corporate Plaquette (/plaquette)
     // -----------------------------------------------------------------------
+    if (url.pathname === "/plaquette" || url.pathname === "/plaquette/") {
+      const assetReq = new Request(new URL("/plaquette.html", request.url), {
+        method: "GET",
+        headers: request.headers,
+      });
+      return env.ASSETS.fetch(assetReq);
+    }
+
     if (url.pathname === "/admin" || url.pathname === "/admin/") {
       const assetReq = new Request(new URL("/admin.html", request.url), {
         method: "GET",

@@ -1028,6 +1028,223 @@ html[lang="ar"] .manifesto-text {
   margin: 0;
 }
 
+/* AKSAM Lab Expanded Technical Services Bar */
+.lab-services-wrap {
+  margin-top: 48px;
+  padding-top: 42px;
+  border-top: 1px solid var(--border-light);
+}
+
+.lab-services-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.lab-services-title {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 2.8vw, 38px);
+  font-weight: 600;
+  margin: 0;
+  color: var(--light);
+  line-height: 1.08;
+}
+
+.lab-services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.lab-service-card {
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(250, 249, 246, 0.04);
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.25s ease, transform 0.25s var(--ease-out);
+}
+
+.lab-service-card:hover {
+  border-color: rgba(156, 199, 126, 0.45);
+  transform: translateY(-3px);
+}
+
+.lab-service-tag {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #9CC77E;
+}
+
+.lab-service-card h4 {
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 600;
+  margin: 0;
+  color: var(--light);
+  line-height: 1.15;
+}
+
+.lab-service-card p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--light-65);
+  margin: 0;
+}
+
+/* Interactive Phase-by-Phase Feeding Programs */
+.programs-block {
+  margin-top: 56px;
+  padding: clamp(24px, 4vw, 40px);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  border: 1px solid var(--border-dark);
+}
+
+.programs-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.programs-title {
+  font-family: var(--font-display);
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 600;
+  margin: 8px 0 0;
+  line-height: 1.06;
+}
+
+.programs-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.prog-tab {
+  height: 38px;
+  padding: 0 16px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-dark);
+  background: var(--offwhite);
+  color: var(--ink-muted);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: all 0.2s ease;
+}
+
+html[lang="ar"] .prog-tab {
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 13.5px;
+}
+
+.prog-tab.is-active {
+  background: var(--forest-dark);
+  border-color: var(--forest-dark);
+  color: var(--offwhite);
+}
+
+.phases-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.phase-card {
+  position: relative;
+  padding: 22px 20px;
+  border-radius: 16px;
+  background: var(--offwhite);
+  border: 1px solid var(--border-dark);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.phase-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: 16px 16px 0 0;
+  background: var(--grad-organic);
+}
+
+.phase-step {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brown);
+}
+
+.phase-stage {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 700;
+  margin: 4px 0 6px;
+  line-height: 1.12;
+  color: var(--ink);
+}
+
+.phase-feed {
+  display: inline-flex;
+  width: fit-content;
+  padding: 4px 11px;
+  border-radius: var(--radius-pill);
+  background: rgba(21, 122, 60, 0.1);
+  color: var(--forest-deep);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.phase-ration {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 8px 0 4px;
+}
+
+.phase-notes {
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+  margin: 0;
+}
+
+.programs-footer {
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-dark);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.export-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
 /* ==========================================================================
    Section 3 — Product Catalog (Crisp Off-White Canvas)
    ========================================================================== */
@@ -2503,8 +2720,13 @@ html[lang="ar"] .field label {
     display: inline-flex;
   }
 
-  .products-grid {
+  .products-grid,
+  .lab-services-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .phases-grid {
+    grid-template-columns: 1fr;
   }
 
   .trust-panel {
@@ -2622,6 +2844,7 @@ html[lang="ar"] .field label {
   }
 
   .products-grid,
+  .lab-services-grid,
   .species-grid,
   .form-grid {
     grid-template-columns: 1fr;
