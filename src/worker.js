@@ -115,6 +115,11 @@ function csvCell(value) {
   return `"${str.replace(/"/g, '""')}"`;
 }
 
+function sheetText(value) {
+  const str = String(value ?? "");
+  return /^[=+\-@]/.test(str) ? `'${str}` : str;
+}
+
 async function pushRowsToGoogleSheets(env, rows) {
   const webhookUrl = env.GOOGLE_SHEETS_WEBHOOK_URL;
   if (!webhookUrl || !rows.length) {
@@ -125,14 +130,27 @@ async function pushRowsToGoogleSheets(env, rows) {
   let failed = 0;
   const nowIso = new Date().toISOString();
 
+  const safeRows = rows.map((r) => ({
+    ...r,
+    name: sheetText(r.name),
+    company: sheetText(r.company),
+    phone: sheetText(r.phone),
+    role: sheetText(r.role),
+    region: sheetText(r.region),
+    product: sheetText(r.product),
+    tonnage: sheetText(r.tonnage),
+    message: sheetText(r.message),
+    notes: sheetText(r.notes),
+  }));
+
   try {
     const res = await fetch(webhookUrl, {
       method: "POST",
-      headers: { "content-type": "application/json" },
+      headers: { "content-type": "application/json; charset=utf-8" },
       redirect: "follow",
       body: JSON.stringify({
         secret: env.GOOGLE_SHEETS_WEBHOOK_SECRET || "",
-        rows,
+        rows: safeRows,
       }),
     });
 

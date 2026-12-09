@@ -27,6 +27,11 @@ const STATUS_LABELS = {
   archived: "Archivé",
 };
 
+function safeCell(val) {
+  var s = String(val || "");
+  return /^[=+\-@]/.test(s) ? "'" + s : s;
+}
+
 function doPost(e) {
   try {
     const props = PropertiesService.getScriptProperties();
@@ -60,17 +65,17 @@ function doPost(e) {
       sheet.appendRow([
         ref,
         item.created_at || new Date().toISOString(),
-        item.name || "",
-        item.company || "",
-        item.phone || "",
-        item.role || "",
-        item.region || "",
-        item.product || "",
-        item.tonnage || "",
-        item.message || "",
+        safeCell(item.name),
+        safeCell(item.company),
+        safeCell(item.phone),
+        safeCell(item.role),
+        safeCell(item.region),
+        safeCell(item.product),
+        safeCell(item.tonnage),
+        safeCell(item.message),
         (item.lang || "fr").toUpperCase(),
         STATUS_LABELS[item.status] || "Nouveau",
-        item.notes || "",
+        safeCell(item.notes),
       ]);
       existingRefs.add(ref);
       appended++;
