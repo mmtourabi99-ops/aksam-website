@@ -1409,6 +1409,7 @@ select.field-input { appearance: auto; }
   text-transform: uppercase;
   color: var(--earth-300);
 }
+:lang(ar) .footer-submark { text-transform: none; font-size: 0.88rem; }
 .footer-about { margin-top: 20px; max-width: 44ch; font-size: 0.9rem; line-height: 1.68; }
 .footer-signoff { margin-top: 16px; font-weight: 600; font-size: 0.88rem; color: var(--ivory); }
 .footer-head {
