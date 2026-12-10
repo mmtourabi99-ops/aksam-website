@@ -13,6 +13,7 @@
       "nav.home": "Accueil",
       "nav.products": "Gammes",
       "nav.calc": "Calculateur",
+      "nav.opti": "OPTI-BÉTAILS",
       "nav.plant": "L’Usine",
       "nav.gallery": "Galerie",
       "nav.export": "Export",
@@ -91,6 +92,21 @@
       "calc.dailyLabel": "Repère journalier",
       "calc.disclaimer": "Simulation indicative. Tarif usine et transport établis sur devis selon volume et région.",
       "calc.applyCta": "Demander un devis pour ce volume",
+      "opti.eyebrow": "Groupe AKSAM · OPTI-BÉTAILS",
+      "opti.title": "Génisses Holstein danoises de race pure",
+      "opti.lead": "Filiale du Groupe AKSAM, OPTI-BÉTAILS sélectionne et importe du Danemark des génisses Holstein gestantes avec Pedigree individuel, accompagnées par nos programmes laitiers VLC GHANI et V+Intaj.",
+      "opti.tag": "Danemark · Holstein · Pedigree",
+      "opti.s1Label": "Origine & race",
+      "opti.s1Val": "Holstein · Danemark",
+      "opti.s2Label": "Stade de gestation",
+      "opti.s2Val": "5 à 7 mois",
+      "opti.s3Label": "Traçabilité génétique",
+      "opti.s3Val": "Pedigree individuel",
+      "opti.s4Label": "Potentiel 1re lactation*",
+      "opti.s4Val": "Jusqu’à 40 L / j",
+      "opti.note": "* Potentiel laitier atteignable dès la première lactation avec une ration équilibrée (VLC GHANI / V+Intaj) et des conditions d’élevage adaptées.",
+      "opti.cta": "Consulter les lots disponibles",
+      "opti.dairyCta": "Voir VLC GHANI & V+Intaj",
       "plant.eyebrow": "Infrastructure & fiabilité",
       "plant.title": "Ancrée entre Casablanca et Jorf Lasfar",
       "plant.desc": "Sur la RP 3475 à Laghdira, nos silos ventilés, notre laboratoire et nos quais palettisés assurent des enlèvements fluides six jours sur sept.",
@@ -170,6 +186,7 @@
       "form.phMessage": "Précisez vos besoins, votre périodicité ou vos questions techniques…",
       "form.prod1": "Gamme BOVI (V1 / V3) : Bovins engraissement",
       "form.prod2": "Gamme VLC GHANI et V+Intaj : Vaches laitières",
+      "form.prod9": "OPTI-BÉTAILS (Groupe AKSAM) : Génisses Holstein danoises (5 à 7 mois)",
       "form.prod3": "Gamme Agneau Aïd, brebis et chèvre (M1 à M3)",
       "form.prod4": "Gamme AKSAMIX™ CMV (40 kg) et blocs à lécher",
       "form.prod5": "Visite technique sur ferme : AKSAM Lab",
@@ -213,6 +230,7 @@
       "nav.home": "الرئيسية",
       "nav.products": "المنتجات",
       "nav.calc": "الحاسبة",
+      "nav.opti": "أوبتي بيتاي",
       "nav.plant": "المصنع",
       "nav.gallery": "المعرض",
       "nav.export": "التصدير",
@@ -291,6 +309,21 @@
       "calc.dailyLabel": "معدل الاستهلاك اليومي",
       "calc.disclaimer": "حساب تقديري. يتم تحديد السعر النهائي والنقل حسب الكمية ومنطقة التسليم.",
       "calc.applyCta": "اطلب عرض ثمن لهذه الكمية",
+      "opti.eyebrow": "مجموعة أكسام · أوبتي بيتاي (OPTI-BÉTAILS)",
+      "opti.title": "عجلات هولشتاين دنماركية من سلالة نقية",
+      "opti.lead": "توفر شركة أوبتي بيتاي التابعة لمجموعة أكسام عجلات هولشتاين حوامل مستوردة من الدنمارك بوثيقة نسب (Pedigree) لكل رأس، جاهزة لتطوير الضيعات الحليبية بالمغرب بمواكبة أعلاف VLC GHANI وV+Intaj.",
+      "opti.tag": "الدنمارك · هولشتاين · Pedigree",
+      "opti.s1Label": "الأصل والسلالة",
+      "opti.s1Val": "هولشتاين · الدنمارك",
+      "opti.s2Label": "مرحلة الحمل",
+      "opti.s2Val": "5 إلى 7 أشهر",
+      "opti.s3Label": "التتبع الوراثي",
+      "opti.s3Val": "وثيقة Pedigree لكل رأس",
+      "opti.s4Label": "القدرة في أول موسم حلب*",
+      "opti.s4Val": "حتى 40 لتر / يوم",
+      "opti.note": "* قدرة إنتاجية يمكن بلوغها في أول موسم حلب مع التغذية المتوازنة (VLC GHANI / V+Intaj) والعناية والظروف الملائمة بالضيعة.",
+      "opti.cta": "الاستفسار عن الدفعة المتوفرة",
+      "opti.dairyCta": "تصفح VLC GHANI وV+Intaj",
       "plant.eyebrow": "البنية الصناعية والموثوقية",
       "plant.title": "في قلب المحور بين الدار البيضاء والجرف الأصفر",
       "plant.desc": "تضم وحدتنا على الطريق الإقليمية 3475 بالغديرة صوامع مهوّاة ومختبر AKSAM Lab وأرصفة شحن ستة أيام في الأسبوع.",
@@ -370,6 +403,7 @@
       "form.phMessage": "اذكر احتياجاتك، وتيرة التموين أو أسئلتك التقنية…",
       "form.prod1": "تشكيلة BOVI (V1 / V3) : عجول التسمين",
       "form.prod2": "تشكيلة VLC GHANI وV+Intaj : الأبقار الحلوب",
+      "form.prod9": "أوبتي بيتاي (مجموعة أكسام) : عجلات هولشتاين دنماركية (حمل 5 إلى 7 أشهر)",
       "form.prod3": "تشكيلة خروف العيد والنعاج والماعز (M1 إلى M3)",
       "form.prod4": "مكملات AKSAMIX™ المعدنية (40 كلغ) وأحجار اللحس",
       "form.prod5": "زيارة تقنية للضيعة : مختبر AKSAM Lab",
@@ -413,6 +447,7 @@
       "nav.home": "Home",
       "nav.products": "Products",
       "nav.calc": "Estimator",
+      "nav.opti": "OPTI-BÉTAILS",
       "nav.plant": "The Mill",
       "nav.gallery": "Gallery",
       "nav.export": "Export",
@@ -491,6 +526,21 @@
       "calc.dailyLabel": "Daily benchmark",
       "calc.disclaimer": "Indicative estimate. Ex-works pricing and freight are quoted by volume and destination.",
       "calc.applyCta": "Request a quote for this volume",
+      "opti.eyebrow": "AKSAM Group · OPTI-BÉTAILS",
+      "opti.title": "Purebred Danish Holstein dairy heifers",
+      "opti.lead": "An AKSAM Group subsidiary, OPTI-BÉTAILS imports purebred pregnant Holstein heifers from Denmark with individual Pedigree certificates, backed by our VLC GHANI and V+Intaj dairy nutrition programs.",
+      "opti.tag": "Denmark · Holstein · Pedigree",
+      "opti.s1Label": "Origin & breed",
+      "opti.s1Val": "Holstein · Denmark",
+      "opti.s2Label": "Gestation stage",
+      "opti.s2Val": "5 to 7 months",
+      "opti.s3Label": "Genetic traceability",
+      "opti.s3Val": "Individual Pedigree",
+      "opti.s4Label": "First-lactation potential*",
+      "opti.s4Val": "Up to 40 L / day",
+      "opti.note": "* Achievable first-lactation milk yield with balanced nutrition (VLC GHANI / V+Intaj), good herd care, and suitable barn conditions.",
+      "opti.cta": "Inquire on available heifers",
+      "opti.dairyCta": "Explore VLC GHANI & V+Intaj",
       "plant.eyebrow": "Industrial Anchor & Trust",
       "plant.title": "Rooted between Casablanca and Jorf Lasfar",
       "plant.desc": "On RP 3475 in Laghdira, our ventilated silos, laboratory, and palletized bays support smooth dispatch six days a week.",
@@ -570,6 +620,7 @@
       "form.phMessage": "Share your feed needs, delivery schedule, or technical questions…",
       "form.prod1": "BOVI Range (V1 / V3): Beef cattle fattening",
       "form.prod2": "VLC GHANI & V+Intaj Range: Dairy cows",
+      "form.prod9": "OPTI-BÉTAILS (AKSAM Group): Danish Holstein pregnant heifers (5 to 7 months)",
       "form.prod3": "Agneau Aïd, Ewe & Goat Range (M1 to M3)",
       "form.prod4": "AKSAMIX™ CMV Range (40 kg) & Mineral Lick Blocks",
       "form.prod5": "On-farm technical visit: AKSAM Lab",
@@ -1454,7 +1505,7 @@
     if (window.innerWidth > 960) closeMobileDrawer();
   });
 
-  const trackedSections = ["accueil", "gammes", "calculateur", "usine", "galerie", "export"]
+  const trackedSections = ["accueil", "gammes", "calculateur", "optibetails", "usine", "galerie", "export"]
     .map((id) => document.getElementById(id))
     .filter(Boolean);
 
@@ -1985,6 +2036,28 @@
         localized(cfg.rec),
         roleVal
       );
+    });
+  }
+
+  const optiQuoteBtn = document.getElementById("optiQuoteBtn");
+  if (optiQuoteBtn) {
+    optiQuoteBtn.addEventListener("click", () => {
+      prefillQuoteForm(
+        "OPTI-BÉTAILS (Groupe AKSAM) : Génisses Holstein Danoises",
+        "",
+        "OPTI-BÉTAILS (Groupe AKSAM) — Génisses Holstein danoises gestantes (5 à 7 mois, avec Pedigree)",
+        "Éleveur / Exploitation agricole"
+      );
+    });
+  }
+
+  const optiDairyBtn = document.getElementById("optiDairyBtn");
+  if (optiDairyBtn) {
+    optiDairyBtn.addEventListener("click", () => {
+      const dairyTab = document.querySelector('#productFilters .filter-tab[data-filter="dairy"]');
+      if (dairyTab) dairyTab.click();
+      const gammesSec = document.getElementById("gammes");
+      if (gammesSec) gammesSec.scrollIntoView({ behavior: "smooth" });
     });
   }
 

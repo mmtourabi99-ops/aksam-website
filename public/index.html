@@ -41,6 +41,11 @@
         "@type": ["Organization", "LocalBusiness"],
         "name": "AKSAM, Alf Kessab Al Maghreb",
         "alternateName": "Alf Kessab Al Maghreb S.A.R.L.",
+        "subOrganization": {
+          "@type": "Organization",
+          "name": "OPTI-BÉTAILS",
+          "description": "Filiale du Groupe AKSAM spécialisée dans l'importation de génisses Holstein danoises de race pure avec Pedigree."
+        },
         "url": "https://aksam-website.m-mtourabi99.workers.dev/",
         "logo": "https://aksam-website.m-mtourabi99.workers.dev/images/aksam-logo.png",
         "image": "https://aksam-website.m-mtourabi99.workers.dev/images/og-image.jpg",
@@ -124,6 +129,7 @@
         <a href="#accueil" class="nav-link is-active" data-i18n="nav.home">Accueil</a>
         <a href="#gammes" class="nav-link" data-i18n="nav.products">Gammes</a>
         <a href="#calculateur" class="nav-link" data-i18n="nav.calc">Calculateur</a>
+        <a href="#optibetails" class="nav-link" data-i18n="nav.opti">OPTI-BÉTAILS</a>
         <a href="#usine" class="nav-link" data-i18n="nav.plant">L’Usine</a>
         <a href="#galerie" class="nav-link" data-i18n="nav.gallery">Galerie</a>
         <a href="#export" class="nav-link" data-i18n="nav.export">Export</a>
@@ -164,6 +170,7 @@
       <a href="#accueil" data-drawer-link data-i18n="nav.home">Accueil</a>
       <a href="#gammes" data-drawer-link data-i18n="nav.products">Gammes</a>
       <a href="#calculateur" data-drawer-link data-i18n="nav.calc">Calculateur</a>
+      <a href="#optibetails" data-drawer-link data-i18n="nav.opti">OPTI-BÉTAILS</a>
       <a href="#usine" data-drawer-link data-i18n="nav.plant">L’Usine</a>
       <a href="#galerie" data-drawer-link data-i18n="nav.gallery">Galerie</a>
       <a href="#export" data-drawer-link data-i18n="nav.export">Export</a>
@@ -499,8 +506,68 @@
       </div>
     </section>
 
-    <!-- Section 5: Plant Infrastructure, Trust & Distribution -->
-    <section class="section section--stone" id="usine">
+    <!-- Section 5: OPTI-BÉTAILS (Groupe AKSAM — Danish Holstein Heifers) -->
+    <section class="section section--stone" id="optibetails">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="section-head-main">
+            <p class="eyebrow" data-i18n="opti.eyebrow">Groupe AKSAM · OPTI-BÉTAILS</p>
+            <h2 class="section-title" data-i18n="opti.title">Génisses Holstein danoises de race pure</h2>
+          </div>
+          <p class="lead section-lead" data-i18n="opti.lead">
+            Filiale du Groupe AKSAM, OPTI-BÉTAILS sélectionne et importe du Danemark des génisses Holstein gestantes avec Pedigree individuel, accompagnées par nos programmes laitiers VLC GHANI et V+Intaj.
+          </p>
+        </div>
+
+        <article class="opti-panel" data-reveal>
+          <div class="opti-media">
+            <img
+              src="/images/dairy-farm.webp"
+              alt="Génisses laitières Holstein de race pure sélectionnées par OPTI-BÉTAILS, Groupe AKSAM"
+              width="1152"
+              height="864"
+              loading="lazy"
+            />
+            <span class="opti-tag" data-i18n="opti.tag">Danemark · Holstein · Pedigree</span>
+          </div>
+
+          <div class="opti-body">
+            <dl class="opti-specs">
+              <div class="opti-spec">
+                <dt data-i18n="opti.s1Label">Origine &amp; race</dt>
+                <dd data-i18n="opti.s1Val">Holstein · Danemark</dd>
+              </div>
+              <div class="opti-spec">
+                <dt data-i18n="opti.s2Label">Stade de gestation</dt>
+                <dd class="num" data-i18n="opti.s2Val">5 à 7 mois</dd>
+              </div>
+              <div class="opti-spec">
+                <dt data-i18n="opti.s3Label">Traçabilité génétique</dt>
+                <dd data-i18n="opti.s3Val">Pedigree individuel</dd>
+              </div>
+              <div class="opti-spec">
+                <dt data-i18n="opti.s4Label">Potentiel 1re lactation*</dt>
+                <dd class="num" data-i18n="opti.s4Val">Jusqu’à 40 L / j</dd>
+              </div>
+            </dl>
+
+            <div>
+              <p class="opti-note" data-i18n="opti.note">
+                * Potentiel laitier atteignable dès la première lactation avec une ration équilibrée (VLC GHANI / V+Intaj) et des conditions d’élevage adaptées.
+              </p>
+            </div>
+
+            <div class="opti-actions">
+              <button type="button" class="btn btn--primary" id="optiQuoteBtn" data-i18n="opti.cta">Consulter les lots disponibles</button>
+              <button type="button" class="btn btn--quiet" id="optiDairyBtn" data-i18n="opti.dairyCta">Voir VLC GHANI &amp; V+Intaj</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 6: Plant Infrastructure, Trust & Distribution -->
+    <section class="section section--ivory" id="usine">
       <div class="container">
         <div class="plant-grid" data-reveal>
           <div class="plant-body">
@@ -556,8 +623,8 @@
       </div>
     </section>
 
-    <!-- Section 6: Editorial Photo Gallery -->
-    <section class="section section--ivory" id="galerie">
+    <!-- Section 7: Editorial Photo Gallery -->
+    <section class="section section--stone" id="galerie">
       <div class="container">
         <div class="section-head" data-reveal>
           <div class="section-head-main">
@@ -581,8 +648,8 @@
       </div>
     </section>
 
-    <!-- Section 7: Export & B2B Quote Desk -->
-    <section class="section section--stone" id="export">
+    <!-- Section 8: Export & B2B Quote Desk -->
+    <section class="section section--ivory" id="export">
       <div class="container">
         <div class="export-grid" data-reveal>
           <div class="export-intro">
@@ -624,7 +691,7 @@
       </div>
     </section>
 
-    <section class="section section--ivory section--close" id="contact">
+    <section class="section section--stone section--close" id="contact">
       <div class="container contact-grid" data-reveal>
         <div class="contact-info">
           <p class="eyebrow" data-i18n="contact.eyebrow">Bureau commercial B2B</p>
@@ -746,6 +813,7 @@
                 <select id="fProduct" name="product" class="field-input">
                   <option value="Gamme BOVI (V1 / V3) : Bovins Engraissement" data-i18n="form.prod1">Gamme BOVI (V1 / V3) : Bovins engraissement</option>
                   <option value="Gamme VLC GHANI & V+Intaj : Vaches Laitières" data-i18n="form.prod2">Gamme VLC GHANI et V+Intaj : Vaches laitières</option>
+                  <option value="OPTI-BÉTAILS (Groupe AKSAM) : Génisses Holstein Danoises" data-i18n="form.prod9">OPTI-BÉTAILS (Groupe AKSAM) : Génisses Holstein danoises (5 à 7 mois)</option>
                   <option value="Gamme Agneau Aïd, Brebis & Chèvre (M1 à M3)" data-i18n="form.prod3">Gamme Agneau Aïd, brebis et chèvre (M1 à M3)</option>
                   <option value="Gamme AKSAMIX™ CMV (40 kg) & Blocs à Lécher" data-i18n="form.prod4">Gamme AKSAMIX™ CMV (40 kg) et blocs à lécher</option>
                   <option value="Visite Technique sur Ferme : AKSAM Lab" data-i18n="form.prod5">Visite technique sur ferme : AKSAM Lab</option>
@@ -813,6 +881,7 @@
           <ul class="footer-links">
             <li><a href="#gammes" data-i18n="nav.products">Gammes</a></li>
             <li><a href="#calculateur" data-i18n="nav.calc">Calculateur</a></li>
+            <li><a href="#optibetails" data-i18n="nav.opti">OPTI-BÉTAILS</a></li>
             <li><a href="#usine" data-i18n="nav.plant">L’Usine</a></li>
             <li><a href="#galerie" data-i18n="nav.gallery">Galerie</a></li>
             <li><a href="#export" data-i18n="nav.export">Export</a></li>

@@ -334,7 +334,7 @@ ol, ul { list-style: none; }
 }
 .site-header.is-scrolled .brand-wordmark { color: var(--forest-700); }
 
-.site-nav { display: flex; align-items: center; gap: 26px; min-width: 0; }
+.site-nav { display: flex; align-items: center; gap: clamp(14px, 1.5vw, 24px); min-width: 0; }
 .nav-link {
   position: relative;
   display: inline-flex;
@@ -1078,6 +1078,97 @@ ol, ul { list-style: none; }
 .calc-note { font-size: 0.82rem; color: rgba(250, 249, 245, 0.72); }
 .calc-output-foot .btn { width: 100%; }
 
+/* -------------------------------------------------- OPTI-BÉTAILS (Groupe AKSAM) */
+.opti-panel {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 5.4fr) minmax(0, 6.6fr);
+  background: var(--white);
+  border: 1px solid var(--rule);
+  border-top: 0;
+  overflow: hidden;
+}
+.opti-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--grad-brand);
+  z-index: 2;
+}
+.opti-media {
+  position: relative;
+  min-height: 360px;
+  background: var(--forest-950);
+  overflow: hidden;
+}
+.opti-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 45%;
+  transition: transform 600ms var(--ease);
+}
+.opti-panel:hover .opti-media img { transform: scale(1.03); }
+.opti-tag {
+  position: absolute;
+  inset-block-end: 18px;
+  inset-inline-start: 18px;
+  padding: 7px 14px;
+  background: rgba(8, 28, 17, 0.84);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(223, 192, 138, 0.35);
+  color: var(--ivory);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+:lang(ar) .opti-tag { text-transform: none; font-size: 0.84rem; }
+.opti-body {
+  padding: 40px 44px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+}
+.opti-specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 2px solid var(--forest-900);
+}
+.opti-spec {
+  padding: 18px 16px 18px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.opti-spec:nth-child(even) {
+  padding-inline-start: 20px;
+  padding-inline-end: 0;
+  border-inline-start: 1px solid var(--rule);
+}
+.opti-spec dt {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+:lang(ar) .opti-spec dt { text-transform: none; font-size: 0.86rem; }
+.opti-spec dd {
+  margin-top: 5px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1.08;
+  font-variant-numeric: lining-nums tabular-nums;
+  font-feature-settings: "lnum" 1, "tnum" 1;
+  color: var(--forest-800);
+}
+:lang(ar) .opti-spec dd { font-family: var(--font-ar-display); font-size: 1.55rem; }
+.opti-note { font-size: 0.82rem; color: var(--muted); }
+.opti-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.opti-actions .btn { padding: 0 18px; font-size: 0.78rem; }
+
 /* ------------------------------------------------------------------- plant */
 .plant-grid {
   display: grid;
@@ -1514,6 +1605,11 @@ select.field-input { appearance: auto; }
 .lightbox-counter { font-weight: 600; font-size: 0.88rem; white-space: nowrap; color: var(--earth-300); }
 
 /* -------------------------------------------------------------- responsive */
+@media (max-width: 82rem) {
+  .header-inner { gap: 16px; }
+  .site-nav { gap: 16px; }
+  .nav-link { font-size: 0.73rem; letter-spacing: 0.08em; }
+}
 @media (max-width: 75rem) {
   .lab-services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -1526,7 +1622,9 @@ select.field-input { appearance: auto; }
   .hero-fact:first-child { padding-inline-start: 16px; }
   .hero-fact:nth-child(odd) { border-inline-start: 0; padding-inline-start: 0; }
   .hero-fact:nth-child(n + 3) { border-top: 1px solid rgba(250, 249, 245, 0.14); }
-  .section-head, .calc-shell, .plant-grid, .export-grid, .contact-grid, .quality-grid { grid-template-columns: minmax(0, 1fr); }
+  .section-head, .calc-shell, .opti-panel, .plant-grid, .export-grid, .contact-grid, .quality-grid { grid-template-columns: minmax(0, 1fr); }
+  .opti-media { min-height: 260px; aspect-ratio: 16 / 10; }
+  .opti-body { padding: 28px 24px; }
   .section-head { margin-bottom: 36px; }
   .category-spotlight { grid-template-columns: minmax(0, 1fr); }
   .spotlight-body { padding: 28px 24px; }
@@ -1554,7 +1652,10 @@ select.field-input { appearance: auto; }
   }
   .product-card { padding: 22px 18px; }
   .product-actions { flex-direction: column; align-items: stretch; }
-  .calc-controls, .calc-output { padding: 24px 18px; }
+  .calc-controls, .calc-output, .opti-body { padding: 24px 18px; }
+  .opti-specs { grid-template-columns: minmax(0, 1fr); }
+  .opti-spec, .opti-spec:nth-child(even) { padding: 14px 0; border-inline-start: 0; }
+  .opti-actions .btn { width: 100%; }
   .species-grid, .form-grid, .lab-services-grid, .calc-breakdown { grid-template-columns: minmax(0, 1fr); }
   .cycle-pills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
   .cycle-pill { padding: 0 12px; }

@@ -632,7 +632,7 @@ select.input { appearance: auto; }
       function productCat(product) {
         const s = String(product || "").toLowerCase();
         if (s.includes("bovi")) return "bovi";
-        if (s.includes("vlc") || s.includes("lait") || s.includes("intaj")) return "dairy";
+        if (s.includes("vlc") || s.includes("lait") || s.includes("intaj") || s.includes("opti") || s.includes("holstein") || s.includes("génisse")) return "dairy";
         if (s.includes("agneau") || s.includes("brebis") || s.includes("ovin")) return "sheep";
         if (s.includes("aksamix") || s.includes("cmv") || s.includes("lab")) return "cmv";
         if (s.includes("céréal") || s.includes("volaille") || s.includes("export")) return "cereals";
