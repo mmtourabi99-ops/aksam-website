@@ -5,9 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AKSAM, Alf Kessab Al Maghreb : nutrition animale à Bir Jdid</title>
   <meta name="description" content="AKSAM (Alf Kessab Al Maghreb), votre réussite, notre objectif. Aliments composés BOVI, VLC GHANI, V+Intaj, Agneau Aïd, compléments minéraux AKSAMIX™ et négoce de céréales à Bir Jdid, Maroc." />
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="canonical" href="https://aksam-website.m-mtourabi99.workers.dev/" />
+  <link rel="alternate" hreflang="fr" href="https://aksam-website.m-mtourabi99.workers.dev/" />
+  <link rel="alternate" hreflang="ar" href="https://aksam-website.m-mtourabi99.workers.dev/?lang=ar" />
+  <link rel="alternate" hreflang="en" href="https://aksam-website.m-mtourabi99.workers.dev/?lang=en" />
+  <link rel="alternate" hreflang="x-default" href="https://aksam-website.m-mtourabi99.workers.dev/" />
   <meta property="og:title" content="AKSAM, Alf Kessab Al Maghreb : aliments composés formulés à Bir Jdid" />
   <meta property="og:description" content="Unité industrielle d’aliments composés, AKSAM Lab et négoce de céréales à Bir Jdid, Maroc. Agrément ONSSA ALP.53.25.17." />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="AKSAM, Alf Kessab Al Maghreb" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://aksam-website.m-mtourabi99.workers.dev/" />
+  <meta property="og:image" content="https://aksam-website.m-mtourabi99.workers.dev/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Unité industrielle AKSAM et silos ventilés à Bir Jdid, Maroc" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AKSAM, Alf Kessab Al Maghreb : aliments composés formulés à Bir Jdid" />
+  <meta name="twitter:description" content="Unité industrielle d’aliments composés, AKSAM Lab et négoce de céréales à Bir Jdid, Maroc. Agrément ONSSA ALP.53.25.17." />
+  <meta name="twitter:image" content="https://aksam-website.m-mtourabi99.workers.dev/images/og-image.jpg" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -26,7 +43,7 @@
         "alternateName": "Alf Kessab Al Maghreb S.A.R.L.",
         "url": "https://aksam-website.m-mtourabi99.workers.dev/",
         "logo": "https://aksam-website.m-mtourabi99.workers.dev/images/aksam-logo.png",
-        "image": "https://aksam-website.m-mtourabi99.workers.dev/images/hero-plant.jpg",
+        "image": "https://aksam-website.m-mtourabi99.workers.dev/images/og-image.jpg",
         "slogan": "Votre réussite, Notre objectif",
         "telephone": ["+212661966072", "+212628398500"],
         "foundingDate": "2009",
@@ -114,12 +131,12 @@
 
       <div class="header-actions">
         <div class="lang-switch" role="group" aria-label="Choisir la langue">
-          <button type="button" class="lang-btn is-active" data-lang="fr">FR</button>
-          <button type="button" class="lang-btn" data-lang="ar">عربي</button>
-          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn is-active" data-lang="fr" lang="fr" aria-pressed="true">FR</button>
+          <button type="button" class="lang-btn" data-lang="ar" lang="ar" aria-pressed="false">عربي</button>
+          <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="false">EN</button>
         </div>
 
-        <a href="#calculateur" class="btn btn--quiet header-cta" data-i18n="nav.calcCta">Estimer un tonnage</a>
+        <a href="#contact" class="btn btn--primary header-cta" data-i18n="nav.cta">Demander un devis</a>
 
         <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Ouvrir le menu" aria-expanded="false">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -147,11 +164,18 @@
       <a href="#usine" data-drawer-link data-i18n="nav.plant">L’Usine</a>
       <a href="#galerie" data-drawer-link data-i18n="nav.gallery">Galerie</a>
       <a href="#export" data-drawer-link data-i18n="nav.export">Export</a>
-      <a href="#contact" data-drawer-link data-i18n="nav.cta">Devis B2B</a>
+      <a href="#contact" data-drawer-link data-i18n="nav.cta">Demander un devis</a>
     </nav>
 
     <div class="mobile-drawer-footer">
-      <a href="tel:+212661966072" class="btn btn--quiet drawer-phone">+212 661 96 60 72</a>
+      <a href="tel:+212661966072" class="btn btn--primary drawer-phone ltr-isolate">+212 661 96 60 72</a>
+      <a
+        href="https://wa.me/212661966072?text=Bonjour%20AKSAM%2C%20je%20souhaite%20recevoir%20un%20devis%20B2B."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn--quiet drawer-phone"
+        data-i18n="contact.waBtn"
+      >WhatsApp</a>
     </div>
   </div>
 
@@ -175,7 +199,7 @@
         <figure class="hero-stage" id="heroMedia">
           <div class="hero-photo-frame">
             <img
-              src="/images/hero-plant.jpg"
+              src="/images/hero-plant.webp"
               alt="Unité industrielle et huit silos ventilés AKSAM à Bir Jdid, Maroc"
               width="1920"
               height="1080"
@@ -208,7 +232,7 @@
     <section class="section section--paper" id="gammes">
       <div class="container">
         <div class="section-head">
-          <h2 class="section-title" data-i18n="products.title">Six gammes BOVI, VLC GHANI et AKSAMIX™</h2>
+          <h2 class="section-title" data-i18n="products.title">Les gammes BOVI, VLC GHANI et AKSAMIX™</h2>
           <p class="lead section-lead" data-i18n="products.lead">
             Formules complètes en sacs de 50 kg ou en vrac départ usine, compléments minéraux en sacs de 40 kg et céréales.
           </p>
@@ -225,7 +249,7 @@
 
         <article class="category-spotlight" id="categorySpotlight">
           <div class="spotlight-media">
-            <img id="spotlightImg" src="/images/bovi-cattle.jpg" alt="Troupeau bovin nourri aux aliments composés AKSAM" width="1200" height="900" loading="lazy" />
+            <img id="spotlightImg" src="/images/bovi-cattle.webp" alt="Troupeau bovin nourri aux aliments composés AKSAM" width="1200" height="900" loading="lazy" />
           </div>
           <div class="spotlight-body">
             <h3 class="spotlight-title" id="spotlightTitle">Performance d’engraissement, lait et compléments AKSAMIX™</h3>
@@ -284,7 +308,7 @@
           <figure class="quality-figure">
             <div class="quality-photo-frame">
               <img
-                src="/images/grain-lab.jpg"
+                src="/images/grain-lab.webp"
                 alt="Contrôle des matières premières et granulés par AKSAM Lab"
                 loading="lazy"
                 width="1200"
@@ -445,20 +469,12 @@
 
             <dl class="plant-facts">
               <div class="plant-fact-row">
-                <dt data-i18n="plant.f1Label">Accès portuaire</dt>
-                <dd data-i18n="plant.f1Val">50 km du port de Casablanca, 60 km de Jorf Lasfar</dd>
+                <dt data-i18n="plant.f1Label">Port de Casablanca</dt>
+                <dd class="num" data-i18n="plant.f1Val">50 km</dd>
               </div>
               <div class="plant-fact-row">
-                <dt data-i18n="plant.f2Label">Retours clients Google</dt>
-                <dd class="num" data-i18n="plant.f2Val">4,1 / 5 (80 % d’avis 4 et 5 étoiles)</dd>
-              </div>
-              <div class="plant-fact-row">
-                <dt data-i18n="plant.f3Label">Reconnaissance et médias</dt>
-                <dd data-i18n="plant.f3Val">Coface Quality Label, reportage TV national RTM</dd>
-              </div>
-              <div class="plant-fact-row">
-                <dt data-i18n="plant.f4Label">SIAM Meknès</dt>
-                <dd data-i18n="plant.f4Val">Pôle Aliments, stand E23, rencontre directe des éleveurs</dd>
+                <dt data-i18n="plant.f2Label">Port de Jorf Lasfar</dt>
+                <dd class="num" data-i18n="plant.f2Val">60 km</dd>
               </div>
             </dl>
           </div>
@@ -624,6 +640,12 @@
 
         <div class="form-well">
           <form id="inquiryForm" novalidate>
+            <!-- Anti-spam honeypot: invisible to people, tempting to bots. Never fill, never focus. -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="fSiteUrl">Ne pas remplir</label>
+              <input type="text" id="fSiteUrl" name="hp_site" tabindex="-1" autocomplete="off" />
+            </div>
+
             <div class="form-grid">
               <div class="field">
                 <label for="fName" data-i18n="form.name">Nom complet (requis)</label>
@@ -682,6 +704,8 @@
               </div>
             </div>
 
+            <div class="turnstile-box" id="turnstileBox" hidden></div>
+
             <div class="form-submit-row">
               <p class="form-note" data-i18n="form.note">Votre demande génère une référence dédiée et un récapitulatif WhatsApp.</p>
               <button type="submit" class="btn btn--primary" id="formSubmitBtn" data-i18n="form.submit">Envoyer la demande</button>
@@ -704,7 +728,7 @@
       <p class="sticky-order-text" data-i18n="sticky.text">Tarifs départ usine, sacs ou vrac</p>
       <div class="sticky-order-actions">
         <a href="tel:+212661966072" class="sticky-phone ltr-isolate">+212 661 96 60 72</a>
-        <a href="#contact" class="btn btn--quiet sticky-cta" data-i18n="nav.cta">Devis B2B</a>
+        <a href="#contact" class="btn btn--primary sticky-cta" data-i18n="nav.cta">Demander un devis</a>
       </div>
     </div>
   </div>
@@ -731,7 +755,7 @@
             <li><a href="#export" data-i18n="nav.export">Export</a></li>
             <li><a href="/plaquette" target="_blank" rel="noopener noreferrer" data-i18n="footer.brochure">Plaquette PDF</a></li>
             <li><a href="#contact" id="careersFooterLink" data-i18n="footer.careers">Recrutement</a></li>
-            <li><a href="#contact" data-i18n="nav.cta">Devis B2B</a></li>
+            <li><a href="#contact" data-i18n="nav.cta">Demander un devis</a></li>
           </ul>
         </div>
 
@@ -786,7 +810,7 @@
   <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
     <div class="lightbox-frame">
       <div class="lightbox-stage">
-        <img id="lightboxImg" src="/images/gallery-plant-siam.jpg" width="1200" height="800" alt="Usine et silos AKSAM à Bir Jdid" />
+        <img id="lightboxImg" src="/images/gallery-plant-siam.webp" width="1200" height="800" alt="Usine et silos AKSAM à Bir Jdid" />
         <button type="button" class="lightbox-btn lightbox-close" id="lightboxClose" aria-label="Fermer la galerie">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>

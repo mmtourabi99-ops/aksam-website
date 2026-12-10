@@ -16,8 +16,7 @@
       "nav.plant": "L’Usine",
       "nav.gallery": "Galerie",
       "nav.export": "Export",
-      "nav.cta": "Devis B2B",
-      "nav.calcCta": "Estimer un tonnage",
+      "nav.cta": "Demander un devis",
       "hero.title": "Aliments composés formulés à Bir Jdid",
       "hero.sub": "BOVI, VLC GHANI, Agneau Aïd et minéraux AKSAMIX™ pour élevages marocains.",
       "hero.ctaPrimary": "Demander un devis",
@@ -52,7 +51,7 @@
       "prog.tabSheep": "Ovins et caprins",
       "prog.note": "Dosages indicatifs à ajuster selon vos fourrages et l’eau disponible. Les fiches analytiques AKSAM Lab sont remises sur demande.",
       "prog.cta": "Adapter avec AKSAM Lab",
-      "products.title": "Six gammes BOVI, VLC GHANI et AKSAMIX™",
+      "products.title": "Les gammes BOVI, VLC GHANI et AKSAMIX™",
       "products.lead": "Formules complètes en sacs de 50 kg ou en vrac départ usine, compléments minéraux en sacs de 40 kg et céréales.",
       "products.disclaimer": "* Plages nutritionnelles indicatives. Les fiches analytiques complètes AKSAM Lab sont remises sur demande.",
       "filter.all": "Toutes les gammes",
@@ -83,17 +82,13 @@
       "calc.sacksLabel": "Équivalent sacs",
       "calc.dailyLabel": "Repère journalier",
       "calc.disclaimer": "Simulation indicative. Tarif usine et transport établis sur devis selon volume et région.",
-      "calc.applyCta": "Pré-remplir le devis",
+      "calc.applyCta": "Demander un devis pour ce volume",
       "plant.title": "Ancrée entre Casablanca et Jorf Lasfar",
       "plant.desc": "Sur la RP 3475 à Laghdira, nos silos ventilés, notre laboratoire et nos quais palettisés assurent des enlèvements fluides six jours sur sept.",
-      "plant.f1Label": "Accès portuaire",
-      "plant.f1Val": "50 km du port de Casablanca, 60 km de Jorf Lasfar",
-      "plant.f2Label": "Retours clients Google",
-      "plant.f2Val": "4,1 / 5 (80 % d’avis 4 et 5 étoiles)",
-      "plant.f3Label": "Reconnaissance et médias",
-      "plant.f3Val": "Coface Quality Label, reportage TV national RTM",
-      "plant.f4Label": "SIAM Meknès",
-      "plant.f4Val": "Pôle Aliments, stand E23, rencontre directe des éleveurs",
+      "plant.f1Label": "Port de Casablanca",
+      "plant.f1Val": "50 km",
+      "plant.f2Label": "Port de Jorf Lasfar",
+      "plant.f2Val": "60 km",
       "plant.c1Title": "Avis clients Google",
       "plant.c1Sub": "80 % de notes 4 et 5 étoiles saluant la qualité agro-alimentaire et la régularité des livraisons.",
       "plant.c2Title": "Qualité et agrément ONSSA",
@@ -151,7 +146,7 @@
       "form.tonnage": "Volume estimé (tonnes ou sacs)",
       "form.message": "Précisions (livraison, enlèvement, fiche technique…)",
       "form.note": "Votre demande génère une référence dédiée et un récapitulatif WhatsApp.",
-      "form.submit": "Envoyer la demande",
+      "form.submit": "Envoyer ma demande de devis",
       "form.waFollowup": "Ouvrir sur WhatsApp",
       "sticky.text": "Tarifs départ usine, sacs ou vrac",
       "footer.about": "Votre réussite, notre objectif. Depuis 2009, l’équipe d’Alf Kessab Al Maghreb formule et livre des aliments composés et minéraux AKSAMIX™ au départ de Bir Jdid.",
@@ -161,10 +156,10 @@
       "footer.careers": "Recrutement",
       "footer.legalHead": "Coordonnées et mentions",
       "footer.rights": "Votre réussite, notre objectif.",
-      "modal.quote": "Demander un tarif usine",
+      "modal.quote": "Demander un devis",
       "modal.print": "Imprimer / PDF",
       "ui.sheetBtn": "Fiche technique",
-      "ui.quoteBtn": "Tarif B2B",
+      "ui.quoteBtn": "Demander un devis",
       "ui.sacks": "sacs",
       "ui.heads": "têtes",
       "ui.sacksPerWeek": "sacs/sem.",
@@ -173,6 +168,8 @@
       "ui.formSuccessText": "Votre demande de devis a été enregistrée. Cliquez ci-dessous pour transmettre le récapitulatif sur WhatsApp.",
       "ui.formErrRequired": "Indiquez votre nom complet et votre numéro de téléphone ou WhatsApp pour envoyer la demande.",
       "ui.formErrServer": "La demande n’a pas pu être envoyée. Joignez directement le bureau commercial au +212 661 96 60 72.",
+      "ui.formErrRate": "Trop de demandes en peu de temps. Patientez une minute ou appelez le +212 661 96 60 72.",
+      "ui.formErrCaptcha": "La vérification anti-spam n’a pas abouti. Rechargez la page, ou appelez le +212 661 96 60 72.",
     },
     ar: {
       "nav.home": "الرئيسية",
@@ -181,8 +178,7 @@
       "nav.plant": "المصنع",
       "nav.gallery": "المعرض",
       "nav.export": "التصدير",
-      "nav.cta": "طلب عرض ثمن",
-      "nav.calcCta": "احسب الكمية",
+      "nav.cta": "اطلب عرض ثمن",
       "hero.title": "أعلاف مركبة من مصنع بئر جديد",
       "hero.sub": "تشكيلة BOVI وVLC GHANI وخروف العيد ومكملات AKSAMIX™ للكساب المغربي.",
       "hero.ctaPrimary": "اطلب عرض ثمن",
@@ -217,7 +213,7 @@
       "prog.tabSheep": "الأغنام والماعز",
       "prog.note": "كميات استرشادية تُكيّف حسب الأعلاف الخشنة المتوفرة. تُسلّم البطاقات التحليلية عند الطلب.",
       "prog.cta": "تكييف البرنامج مع AKSAM Lab",
-      "products.title": "ست تشكيلات BOVI وVLC GHANI وAKSAMIX™",
+      "products.title": "تشكيلات BOVI وVLC GHANI وAKSAMIX™",
       "products.lead": "تركيبات كاملة في أكياس 50 كلغ أو بالجملة، ومكملات معدنية في أكياس 40 كلغ وحبوب.",
       "products.disclaimer": "* القيم الغذائية المعروضة استرشادية. تُسلّم البطاقات التحليلية الكاملة لمختبر AKSAM Lab عند الطلب.",
       "filter.all": "جميع التشكيلات",
@@ -248,17 +244,13 @@
       "calc.sacksLabel": "ما يعادل أكياس",
       "calc.dailyLabel": "معدل الاستهلاك اليومي",
       "calc.disclaimer": "حساب تقديري. يتم تحديد السعر النهائي والنقل حسب الكمية ومنطقة التسليم.",
-      "calc.applyCta": "تعبئة طلب عرض الثمن",
+      "calc.applyCta": "اطلب عرض ثمن لهذه الكمية",
       "plant.title": "في قلب المحور بين الدار البيضاء والجرف الأصفر",
       "plant.desc": "تضم وحدتنا على الطريق الإقليمية 3475 بالغديرة صوامع مهوّاة ومختبر AKSAM Lab وأرصفة شحن ستة أيام في الأسبوع.",
-      "plant.f1Label": "القرب من الموانئ",
-      "plant.f1Val": "50 كلم عن ميناء الدار البيضاء، 60 كلم عن الجرف الأصفر",
-      "plant.f2Label": "تقييم الزبناء على Google",
-      "plant.f2Val": "4.1 / 5 (80% تقييمات 4 و5 نجوم)",
-      "plant.f3Label": "الاعتراف والإعلام",
-      "plant.f3Val": "Coface Quality Label، ربورتاج تلفزيوني وطني RTM",
-      "plant.f4Label": "معرض SIAM مكناس",
-      "plant.f4Val": "قطب الأعلاف، جناح E23، لقاء مباشر مع الكسابين",
+      "plant.f1Label": "ميناء الدار البيضاء",
+      "plant.f1Val": "50 كلم",
+      "plant.f2Label": "ميناء الجرف الأصفر",
+      "plant.f2Val": "60 كلم",
       "plant.c1Title": "تقييم الزبناء على Google",
       "plant.c1Sub": "80% من التقييمات 4 و5 نجوم تشيد بجودة الأعلاف وموثوقية التوريد.",
       "plant.c2Title": "الجودة والاعتماد الصحي ONSSA",
@@ -316,7 +308,7 @@
       "form.tonnage": "الكمية المقدرة (طن أو أكياس)",
       "form.message": "تفاصيل إضافية (النقل، الشحن، البطاقة التقنية…)",
       "form.note": "يمنحك الطلب رقماً مرجعياً فورياً وملخصاً جاهزاً لواتساب.",
-      "form.submit": "إرسال الطلب",
+      "form.submit": "إرسال طلب عرض الثمن",
       "form.waFollowup": "إرسال عبر واتساب",
       "sticky.text": "أثمان المصنع مباشرة، أكياس أو سائب",
       "footer.about": "نجاحكم، هدفنا. منذ 2009 يقوم فريق ألف كساب المغرب بتصنيع وتوزيع الأعلاف المركبة ومكملات AKSAMIX™ انطلاقاً من بئر جديد.",
@@ -326,10 +318,10 @@
       "footer.careers": "التوظيف",
       "footer.legalHead": "العنوان والبيانات القانونية",
       "footer.rights": "نجاحكم، هدفنا.",
-      "modal.quote": "طلب سعر المصنع",
+      "modal.quote": "اطلب عرض ثمن",
       "modal.print": "طباعة / PDF",
       "ui.sheetBtn": "البطاقة التقنية",
-      "ui.quoteBtn": "طلب الثمن",
+      "ui.quoteBtn": "اطلب عرض ثمن",
       "ui.sacks": "كيس",
       "ui.heads": "رأس",
       "ui.sacksPerWeek": "كيس/أسبوع",
@@ -338,6 +330,8 @@
       "ui.formSuccessText": "تم حفظ طلب عرض الثمن برقم مرجعي خاص. اضغط أدناه لإرسال الملخص عبر واتساب.",
       "ui.formErrRequired": "يرجى إدخال الاسم الكامل ورقم الهاتف أو واتساب لإرسال الطلب.",
       "ui.formErrServer": "تعذر إرسال الطلب. يمكنكم الاتصال مباشرة بالرقم 6072 96 661 212+.",
+      "ui.formErrRate": "طلبات كثيرة في وقت قصير. انتظروا دقيقة أو اتصلوا بالرقم 6072 96 661 212+.",
+      "ui.formErrCaptcha": "تعذر التحقق من الحماية من الرسائل المزعجة. أعيدوا تحميل الصفحة أو اتصلوا بالرقم 6072 96 661 212+.",
     },
     en: {
       "nav.home": "Home",
@@ -346,8 +340,7 @@
       "nav.plant": "The Mill",
       "nav.gallery": "Gallery",
       "nav.export": "Export",
-      "nav.cta": "B2B Quote",
-      "nav.calcCta": "Estimate tonnage",
+      "nav.cta": "Request a quote",
       "hero.title": "Compound feeds milled in Bir Jdid",
       "hero.sub": "BOVI, VLC GHANI, Agneau Aïd, and AKSAMIX™ minerals for Moroccan farms.",
       "hero.ctaPrimary": "Request a quote",
@@ -382,7 +375,7 @@
       "prog.tabSheep": "Sheep and goats",
       "prog.note": "Indicative allowances to adjust against your base forage and fresh water. Full AKSAM Lab sheets are supplied on request.",
       "prog.cta": "Tailor with AKSAM Lab",
-      "products.title": "Six lines across BOVI, VLC GHANI, and AKSAMIX™",
+      "products.title": "The BOVI, VLC GHANI, and AKSAMIX™ ranges",
       "products.lead": "Complete compound feeds in 50 kg sacks or bulk ex-works, 40 kg mineral supplements, and bulk grains.",
       "products.disclaimer": "* Nutritional ranges shown are indicative reference specs. Full AKSAM Lab analytical sheets are supplied on request.",
       "filter.all": "All lines",
@@ -413,17 +406,13 @@
       "calc.sacksLabel": "Sacks equivalent",
       "calc.dailyLabel": "Daily benchmark",
       "calc.disclaimer": "Indicative estimate. Ex-works pricing and freight are quoted by volume and destination.",
-      "calc.applyCta": "Pre-fill quote form",
+      "calc.applyCta": "Request a quote for this volume",
       "plant.title": "Rooted between Casablanca and Jorf Lasfar",
       "plant.desc": "On RP 3475 in Laghdira, our ventilated silos, laboratory, and palletized bays support smooth dispatch six days a week.",
-      "plant.f1Label": "Port corridor",
-      "plant.f1Val": "50 km from Casablanca Port, 60 km from Jorf Lasfar",
-      "plant.f2Label": "Google client reviews",
-      "plant.f2Val": "4.1 / 5 (80% 4- and 5-star reviews)",
-      "plant.f3Label": "Recognition and press",
-      "plant.f3Val": "Coface Quality Label, RTM national television feature",
-      "plant.f4Label": "SIAM Meknes",
-      "plant.f4Val": "Feed Pavilion, booth E23, meeting livestock farmers directly",
+      "plant.f1Label": "Casablanca Port",
+      "plant.f1Val": "50 km",
+      "plant.f2Label": "Jorf Lasfar Port",
+      "plant.f2Val": "60 km",
       "plant.c1Title": "Google client rating",
       "plant.c1Sub": "80% 4- and 5-star reviews praising feed consistency and reliable B2B delivery.",
       "plant.c2Title": "Quality and ONSSA approval",
@@ -481,7 +470,7 @@
       "form.tonnage": "Estimated volume (tons or sacks)",
       "form.message": "Details (delivery, pickup, technical datasheet…)",
       "form.note": "Submitting logs a tracking reference and prepares a WhatsApp summary.",
-      "form.submit": "Submit inquiry",
+      "form.submit": "Send my quote request",
       "form.waFollowup": "Open on WhatsApp",
       "sticky.text": "Ex-works pricing, sacks or bulk",
       "footer.about": "Your success, our objective. Since 2009, Alf Kessab Al Maghreb has formulated compound feeds and AKSAMIX™ mineral supplements from Bir Jdid.",
@@ -491,10 +480,10 @@
       "footer.careers": "Careers",
       "footer.legalHead": "Locations and registry",
       "footer.rights": "Your success, our objective.",
-      "modal.quote": "Request factory pricing",
+      "modal.quote": "Request a quote",
       "modal.print": "Print / PDF",
       "ui.sheetBtn": "Datasheet",
-      "ui.quoteBtn": "Get price",
+      "ui.quoteBtn": "Request a quote",
       "ui.sacks": "sacks",
       "ui.heads": "heads",
       "ui.sacksPerWeek": "sacks/wk",
@@ -503,6 +492,8 @@
       "ui.formSuccessText": "Your quote request has been logged. Open the pre-filled summary on WhatsApp below if you wish.",
       "ui.formErrRequired": "Enter your full name and phone or WhatsApp number before submitting.",
       "ui.formErrServer": "The request did not go through. Call our commercial line directly at +212 661 96 60 72.",
+      "ui.formErrRate": "Too many requests in a short time. Wait a minute or call +212 661 96 60 72.",
+      "ui.formErrCaptcha": "The anti-spam check did not complete. Reload the page, or call +212 661 96 60 72.",
     },
   };
 
@@ -511,7 +502,7 @@
   // ------------------------------------------------------------------------
   const SPOTLIGHTS = {
     all: {
-      img: "/images/bovi-cattle.jpg",
+      img: "/images/bovi-cattle.webp",
       fr: {
         tag: "Ruminants et compléments minéraux",
         title: "Performance d’engraissement, lait et compléments AKSAMIX™",
@@ -532,7 +523,7 @@
       },
     },
     bovi: {
-      img: "/images/bovi-cattle.jpg",
+      img: "/images/bovi-cattle.webp",
       fr: {
         tag: "Gamme BOVI, engraissement bovin",
         title: "Croissance rapide et rendement carcasse régulier",
@@ -553,7 +544,7 @@
       },
     },
     dairy: {
-      img: "/images/dairy-farm.jpg",
+      img: "/images/dairy-farm.webp",
       fr: {
         tag: "VLC GHANI et V+Intaj, vaches laitières",
         title: "Rendement laitier soutenu, « خدم وأنت مرتاح »",
@@ -574,7 +565,7 @@
       },
     },
     sheep: {
-      img: "/images/gallery-siam-vlc.jpg",
+      img: "/images/gallery-siam-vlc.webp",
       fr: {
         tag: "Ovins et caprins, Agneau Aïd et M1 à M3",
         title: "Engraissement maîtrisé, brebis et caprins",
@@ -595,7 +586,7 @@
       },
     },
     cmv: {
-      img: "/images/gallery-siam-lab.jpg",
+      img: "/images/gallery-siam-lab.webp",
       fr: {
         tag: "AKSAMIX™, compléments minéraux vitaminés",
         title: "Quatre formules CMV ciblées pour sécuriser vos rations",
@@ -616,7 +607,7 @@
       },
     },
     cereals: {
-      img: "/images/hero-plant.jpg",
+      img: "/images/hero-plant.webp",
       fr: {
         tag: "Volailles, équins et négoce céréales",
         title: "Aliments avicoles, équins et négoce gros en céréales",
@@ -1051,7 +1042,7 @@
       id: "g-plant-siam",
       cat: "plant",
       layout: "gallery-card--lead",
-      src: "/images/gallery-plant-siam.jpg",
+      src: "/images/gallery-plant-siam.webp",
       badge: { fr: "Usine & SIAM", ar: "المصنع وSIAM", en: "Plant & SIAM" },
       title: {
         fr: "Unité Industrielle Bir Jdid & Gamme AKSAMIX™",
@@ -1068,7 +1059,7 @@
       id: "g-siam-team",
       cat: "siam",
       layout: "gallery-card--side gallery-card--portrait",
-      src: "/images/gallery-siam-team.jpg",
+      src: "/images/gallery-siam-team.webp",
       badge: { fr: "SIAM Meknès", ar: "معرض SIAM مكناس", en: "SIAM Meknes" },
       title: {
         fr: "L’Équipe AKSAM au Salon International de l’Agriculture",
@@ -1085,7 +1076,7 @@
       id: "g-siam-lab",
       cat: "lab",
       layout: "gallery-card--portrait",
-      src: "/images/gallery-siam-lab.jpg",
+      src: "/images/gallery-siam-lab.webp",
       badge: { fr: "AKSAM Lab & CMV", ar: "مختبر AKSAM Lab", en: "AKSAM Lab & CMV" },
       title: {
         fr: "Espace AKSAMIX™ CMV & Analyses Laboratoire",
@@ -1102,7 +1093,7 @@
       id: "g-siam-vlc",
       cat: "siam",
       layout: "gallery-card--portrait",
-      src: "/images/gallery-siam-vlc.jpg",
+      src: "/images/gallery-siam-vlc.webp",
       badge: { fr: "Conseil Terrain", ar: "مواكبة الكساب", en: "Field Advisory" },
       title: {
         fr: "VLC GHANI, V+Intaj & Agneau Aïd au SIAM",
@@ -1119,7 +1110,7 @@
       id: "g-siam-leaders",
       cat: "siam",
       layout: "gallery-card--portrait",
-      src: "/images/gallery-siam-leaders.jpg",
+      src: "/images/gallery-siam-leaders.webp",
       badge: { fr: "Direction & Équipe", ar: "الإدارة والفريق", en: "Leadership" },
       title: {
         fr: "Proximité Éleveurs : Votre réussite, Notre objectif",
@@ -1136,7 +1127,7 @@
       id: "g-silos-arch",
       cat: "plant",
       layout: "",
-      src: "/images/hero-plant.jpg",
+      src: "/images/hero-plant.webp",
       badge: { fr: "Silos Bir Jdid", ar: "صوامع بئر جديد", en: "Bir Jdid Silos" },
       title: {
         fr: "Batterie de Silos & Tour de Granulation",
@@ -1153,7 +1144,7 @@
       id: "g-bovi-farm",
       cat: "farms",
       layout: "",
-      src: "/images/bovi-cattle.jpg",
+      src: "/images/bovi-cattle.webp",
       badge: { fr: "Filière Bovins", ar: "عجول التسمين", en: "Beef Cattle" },
       title: {
         fr: "Ateliers d’Engraissement : Gamme BOVI",
@@ -1170,7 +1161,7 @@
       id: "g-dairy-farm",
       cat: "farms",
       layout: "",
-      src: "/images/dairy-farm.jpg",
+      src: "/images/dairy-farm.webp",
       badge: { fr: "Filière Laitière", ar: "الأبقار الحلوب", en: "Dairy Herds" },
       title: {
         fr: "Élevages Laitiers Modernes : VLC GHANI & V+Intaj",
@@ -1894,12 +1885,82 @@
   const feedbackText = document.getElementById("feedbackText");
   const feedbackWaLink = document.getElementById("feedbackWaLink");
   const formSubmitBtn = document.getElementById("formSubmitBtn");
+  const pageLoadedAt = Date.now();
+
+  // Cloudflare Turnstile is opt-in: the widget only loads when the Worker reports a site key.
+  let turnstileToken = "";
+  let turnstileWidgetId = null;
+
+  function resetTurnstile() {
+    turnstileToken = "";
+    if (turnstileWidgetId !== null && window.turnstile) {
+      try {
+        window.turnstile.reset(turnstileWidgetId);
+      } catch {
+        /* widget already gone */
+      }
+    }
+  }
+
+  function loadScript(src) {
+    return new Promise((resolve, reject) => {
+      const el = document.createElement("script");
+      el.src = src;
+      el.async = true;
+      el.onload = resolve;
+      el.onerror = reject;
+      document.head.appendChild(el);
+    });
+  }
+
+  async function initTurnstile() {
+    try {
+      const box = document.getElementById("turnstileBox");
+      if (!box) return;
+      const cfgRes = await fetch("/api/config");
+      const cfg = await cfgRes.json();
+      if (!cfg.turnstileSiteKey) return;
+      await loadScript("https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit");
+      box.hidden = false;
+      turnstileWidgetId = window.turnstile.render(box, {
+        sitekey: cfg.turnstileSiteKey,
+        language: currentLang,
+        callback: (token) => {
+          turnstileToken = token;
+        },
+        "expired-callback": () => {
+          turnstileToken = "";
+        },
+        "error-callback": () => {
+          turnstileToken = "";
+        },
+      });
+    } catch {
+      // Network or script failure: the Worker still enforces the honeypot and rate limit.
+      turnstileWidgetId = null;
+    }
+  }
+
+  if (inquiryForm && "IntersectionObserver" in window) {
+    const turnstileWatcher = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          turnstileWatcher.disconnect();
+          initTurnstile();
+        }
+      },
+      { rootMargin: "400px 0px" }
+    );
+    turnstileWatcher.observe(inquiryForm);
+  }
 
   if (inquiryForm) {
     inquiryForm.addEventListener("submit", async (e) => {
       e.preventDefault();
       const data = Object.fromEntries(new FormData(inquiryForm).entries());
       data.lang = currentLang;
+      data.elapsed = Date.now() - pageLoadedAt;
+      if (turnstileToken) data.turnstileToken = turnstileToken;
 
       const fNameEl = document.getElementById("fName");
       const fPhoneEl = document.getElementById("fPhone");
@@ -1920,6 +1981,14 @@
         return;
       }
 
+      if (turnstileWidgetId !== null && !turnstileToken) {
+        formFeedback.className = "form-feedback is-visible is-error";
+        feedbackTitle.textContent = "Info";
+        feedbackText.textContent = t("ui.formErrCaptcha");
+        feedbackWaLink.classList.remove("is-visible");
+        return;
+      }
+
       if (formSubmitBtn) {
         formSubmitBtn.disabled = true;
         formSubmitBtn.setAttribute("aria-busy", "true");
@@ -1931,8 +2000,10 @@
           headers: { "content-type": "application/json" },
           body: JSON.stringify(data),
         });
-        const payload = await res.json();
+        const payload = await res.json().catch(() => ({}));
 
+        if (res.status === 429) throw Object.assign(new Error("rate"), { kind: "rate" });
+        if (payload.code === "captcha") throw Object.assign(new Error("captcha"), { kind: "captcha" });
         if (!res.ok || !payload.ok) {
           throw new Error(payload.error || "Request failed");
         }
@@ -1945,12 +2016,15 @@
           feedbackWaLink.classList.add("is-visible");
         }
         inquiryForm.reset();
-      } catch {
+      } catch (err) {
         formFeedback.className = "form-feedback is-visible is-error";
         feedbackTitle.textContent = "Info";
-        feedbackText.textContent = t("ui.formErrServer");
+        const errKey =
+          err && err.kind === "rate" ? "ui.formErrRate" : err && err.kind === "captcha" ? "ui.formErrCaptcha" : "ui.formErrServer";
+        feedbackText.textContent = t(errKey);
         feedbackWaLink.classList.remove("is-visible");
       } finally {
+        resetTurnstile();
         if (formSubmitBtn) {
           formSubmitBtn.disabled = false;
           formSubmitBtn.removeAttribute("aria-busy");
@@ -1962,14 +2036,58 @@
   // ------------------------------------------------------------------------
   // 14. Language Switcher (FR / AR RTL / EN)
   // ------------------------------------------------------------------------
+  let headMetaPromise = null;
+
+  function loadHeadMeta() {
+    if (!headMetaPromise) {
+      headMetaPromise = fetch("/head-meta.json")
+        .then((res) => (res.ok ? res.json() : null))
+        .catch(() => null);
+    }
+    return headMetaPromise;
+  }
+
+  function setHeadContent(selector, value) {
+    const el = document.querySelector(selector);
+    if (el && value) el.setAttribute("content", value);
+  }
+
+  async function applyHeadMeta(lang) {
+    const meta = await loadHeadMeta();
+    const m = meta && meta[lang];
+    if (!m || lang !== currentLang) return;
+    document.title = m.title;
+    setHeadContent('meta[name="description"]', m.description);
+    setHeadContent('meta[property="og:title"]', m.ogTitle);
+    setHeadContent('meta[property="og:description"]', m.ogDescription);
+    setHeadContent('meta[property="og:locale"]', m.locale);
+    setHeadContent('meta[name="twitter:title"]', m.ogTitle);
+    setHeadContent('meta[name="twitter:description"]', m.ogDescription);
+  }
+
+  function syncLanguageUrl(lang) {
+    try {
+      const u = new URL(window.location.href);
+      if (lang === "fr") u.searchParams.delete("lang");
+      else u.searchParams.set("lang", lang);
+      window.history.replaceState(null, "", u.pathname + u.search + u.hash);
+    } catch {
+      /* non-critical */
+    }
+  }
+
   function applyLanguage(lang) {
-    currentLang = I18N[lang] ? lang : "fr";
+    currentLang = Object.prototype.hasOwnProperty.call(I18N, lang) ? lang : "fr";
     document.documentElement.lang = currentLang;
     document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
 
     document.querySelectorAll(".lang-btn").forEach((btn) => {
-      btn.classList.toggle("is-active", btn.dataset.lang === currentLang);
+      const active = btn.dataset.lang === currentLang;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-pressed", String(active));
     });
+
+    if (currentLang !== "fr" || headMetaPromise) applyHeadMeta(currentLang);
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.dataset.i18n;
@@ -1988,10 +2106,14 @@
   }
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
-    btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
+    btn.addEventListener("click", () => {
+      applyLanguage(btn.dataset.lang);
+      syncLanguageUrl(currentLang);
+    });
   });
 
-  // Initial mount
-  applyLanguage("fr");
+  // Initial mount: honour ?lang=ar|en so a shared link opens in the sender's language.
+  const requestedLang = new URLSearchParams(window.location.search).get("lang");
+  applyLanguage(requestedLang || "fr");
   requestAnimationFrame(updateScrollEffects);
 })();

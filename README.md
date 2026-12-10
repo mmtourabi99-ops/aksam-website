@@ -22,6 +22,23 @@ npx wrangler secret put GOOGLE_SHEETS_WEBHOOK_SECRET
 npx wrangler secret put GOOGLE_SHEETS_WEBHOOK_URL
 ```
 
+## Anti-Spam & Brute-Force Protection
+
+- **Rate limits (per client IP, 5 requests / 60 s):** `INQUIRY_LIMITER` guards `POST /api/inquiry` and `ADMIN_LIMITER` guards `POST /api/admin/login`. They are declared in `wrangler.jsonc` and activate on deploy. Without the binding (local dev) the Worker fails open.
+- **Honeypot + timing:** the quote form carries a hidden `hp_site` field and sends the time-to-submit. Bots that fill the field or submit in under 1.5 s get a fake success and nothing is stored (`b2b_inquiry_spam_blocked` in the logs). A missing timing value is accepted on purpose, so visitors holding an older cached `app.js` never lose a lead.
+- **Cloudflare Turnstile (opt-in):** create a Turnstile widget in the Cloudflare dashboard, then set the public site key and the secret. Until both exist the form works without it.
+
+```bash
+npx wrangler secret put TURNSTILE_SECRET_KEY
+# Site key is public: add it to the "vars" block of wrangler.jsonc as "TURNSTILE_SITE_KEY".
+```
+
+When the secret is set, submissions without a valid token are rejected (`403`, `code: "captcha"`). If Cloudflare's verification endpoint is unreachable the Worker fails open and logs `turnstile_verify_unavailable`.
+
+## Language-Aware Sharing
+
+`/?lang=ar` and `/?lang=en` open the site in that language. The Worker rewrites the `<title>`, description, Open Graph tags, `lang`/`dir` and canonical for those URLs so WhatsApp and search previews match the language. All per-language head text lives in `public/head-meta.json`. Canonical, `og:url` and sitemap URLs are hard-coded to the `workers.dev` host: update them when a custom domain is attached.
+
 ## Local Development & Deployment
 
 ```bash

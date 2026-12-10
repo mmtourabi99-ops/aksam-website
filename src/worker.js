@@ -20,6 +20,62 @@ function sanitizeText(value, maxLength = 300) {
   return value.replace(/\s+/g, " ").trim().slice(0, maxLength);
 }
 
+// Spam and brute-force controls ------------------------------------------------
+// Minimum time (ms) a real visitor needs to fill the form. Bots that submit
+// faster than this get a silent fake success so they learn nothing.
+const MIN_FILL_MS = 1500;
+
+function clientKey(request) {
+  return request.headers.get("cf-connecting-ip") || "unknown";
+}
+
+// Uses a Workers Rate Limiting binding when configured (see wrangler.jsonc).
+// Fails open if the binding is absent (local dev) or errors, so leads are never
+// lost because of a limiter outage.
+async function isRateLimited(limiter, request) {
+  if (!limiter || typeof limiter.limit !== "function") return false;
+  try {
+    const { success } = await limiter.limit({ key: clientKey(request) });
+    return !success;
+  } catch {
+    return false;
+  }
+}
+
+function rateLimitedResponse(message) {
+  return jsonResponse({ ok: false, error: message }, 429, { "retry-after": "60" });
+}
+
+// Cloudflare Turnstile is opt-in: enforced only when TURNSTILE_SECRET_KEY is set.
+async function verifyTurnstile(env, token, request) {
+  if (!env.TURNSTILE_SECRET_KEY) return { enforced: false, ok: true };
+  if (typeof token !== "string" || !token || token.length > 2048) {
+    return { enforced: true, ok: false };
+  }
+  try {
+    const form = new FormData();
+    form.append("secret", env.TURNSTILE_SECRET_KEY);
+    form.append("response", token);
+    const ip = request.headers.get("cf-connecting-ip");
+    if (ip) form.append("remoteip", ip);
+    const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+      method: "POST",
+      body: form,
+    });
+    const outcome = await res.json();
+    return { enforced: true, ok: outcome.success === true };
+  } catch (err) {
+    console.error(
+      JSON.stringify({
+        level: "error",
+        event: "turnstile_verify_unavailable",
+        message: err instanceof Error ? err.message : "Unknown error",
+      })
+    );
+    return { enforced: true, ok: true, unavailable: true };
+  }
+}
+
 function buildReferenceId() {
   const now = new Date();
   const y = now.getUTCFullYear();
@@ -257,6 +313,17 @@ export default {
     }
 
     // -----------------------------------------------------------------------
+    // 1b. Public front-end config (Turnstile site keys are public by design)
+    // -----------------------------------------------------------------------
+    if (url.pathname === "/api/config" && request.method === "GET") {
+      return jsonResponse(
+        { turnstileSiteKey: env.TURNSTILE_SITE_KEY || "" },
+        200,
+        { "cache-control": "public, max-age=300" }
+      );
+    }
+
+    // -----------------------------------------------------------------------
     // 2. Public B2B Inquiry Submission -> D1 + Async Google Sheets + WhatsApp
     // -----------------------------------------------------------------------
     if (url.pathname === "/api/inquiry" && request.method === "POST") {
@@ -266,7 +333,44 @@ export default {
           return jsonResponse({ ok: false, error: "Expected JSON payload." }, 400);
         }
 
+        if (await isRateLimited(env.INQUIRY_LIMITER, request)) {
+          console.warn(
+            JSON.stringify({
+              level: "warn",
+              event: "b2b_inquiry_rate_limited",
+              country: request.cf?.country || "",
+              timestamp: new Date().toISOString(),
+            })
+          );
+          return rateLimitedResponse("Too many requests. Please wait a minute.");
+        }
+
         const body = await request.json();
+
+        // Honeypot field or impossibly fast submission: pretend success, store nothing.
+        const honeypotFilled = typeof body.hp_site === "string" && body.hp_site.trim() !== "";
+        const tooFast = typeof body.elapsed === "number" && body.elapsed < MIN_FILL_MS;
+        if (honeypotFilled || tooFast) {
+          console.warn(
+            JSON.stringify({
+              level: "warn",
+              event: "b2b_inquiry_spam_blocked",
+              reason: honeypotFilled ? "honeypot" : "too_fast",
+              country: request.cf?.country || "",
+              timestamp: new Date().toISOString(),
+            })
+          );
+          return jsonResponse({ ok: true, referenceId: buildReferenceId() });
+        }
+
+        const turnstile = await verifyTurnstile(env, body.turnstileToken, request);
+        if (!turnstile.ok) {
+          return jsonResponse(
+            { ok: false, code: "captcha", error: "Anti-spam verification failed." },
+            403
+          );
+        }
+
         const name = sanitizeText(body.name, 120);
         const company = sanitizeText(body.company, 140);
         const phone = sanitizeText(body.phone, 40);
@@ -424,6 +528,17 @@ export default {
     // -----------------------------------------------------------------------
     if (url.pathname === "/api/admin/login" && request.method === "POST") {
       try {
+        if (await isRateLimited(env.ADMIN_LIMITER, request)) {
+          console.warn(
+            JSON.stringify({
+              level: "warn",
+              event: "admin_login_rate_limited",
+              country: request.cf?.country || "",
+              timestamp: new Date().toISOString(),
+            })
+          );
+          return rateLimitedResponse("Trop de tentatives. Réessayez dans une minute.");
+        }
         if (!env.ADMIN_PASSWORD) {
           return jsonResponse(
             { ok: false, error: "ADMIN_PASSWORD secret is not configured." },
@@ -666,6 +781,69 @@ export default {
 
     if (url.pathname.startsWith("/api/")) {
       return jsonResponse({ ok: false, error: "Not found" }, 404);
+    }
+
+    // -----------------------------------------------------------------------
+    // 6. Language-aware <head> for shared / crawled links (/?lang=ar, /?lang=en)
+    //    The page body is still translated client-side; this makes the title,
+    //    description, Open Graph and canonical correct before any JS runs.
+    // -----------------------------------------------------------------------
+    const requestedLang = url.searchParams.get("lang");
+    if (
+      url.pathname === "/" &&
+      (request.method === "GET" || request.method === "HEAD") &&
+      (requestedLang === "ar" || requestedLang === "en")
+    ) {
+      try {
+        const [pageRes, metaRes] = await Promise.all([
+          env.ASSETS.fetch(request),
+          env.ASSETS.fetch(new Request(new URL("/head-meta.json", url))),
+        ]);
+        const meta = metaRes.ok ? (await metaRes.json())[requestedLang] : null;
+        const contentType = pageRes.headers.get("content-type") || "";
+        if (meta && pageRes.ok && contentType.includes("text/html")) {
+          const selfUrl = `${url.origin}/?lang=${requestedLang}`;
+          const setContent = (value) => ({
+            element(el) {
+              el.setAttribute("content", value);
+            },
+          });
+          return new HTMLRewriter()
+            .on("html", {
+              element(el) {
+                el.setAttribute("lang", meta.lang);
+                el.setAttribute("dir", meta.dir);
+              },
+            })
+            .on("title", {
+              element(el) {
+                el.setInnerContent(meta.title);
+              },
+            })
+            .on('meta[name="description"]', setContent(meta.description))
+            .on('meta[property="og:title"]', setContent(meta.ogTitle))
+            .on('meta[property="og:description"]', setContent(meta.ogDescription))
+            .on('meta[property="og:locale"]', setContent(meta.locale))
+            .on('meta[property="og:url"]', setContent(selfUrl))
+            .on('meta[name="twitter:title"]', setContent(meta.ogTitle))
+            .on('meta[name="twitter:description"]', setContent(meta.ogDescription))
+            .on('link[rel="canonical"]', {
+              element(el) {
+                el.setAttribute("href", selfUrl);
+              },
+            })
+            .transform(pageRes);
+        }
+        return pageRes;
+      } catch (err) {
+        console.error(
+          JSON.stringify({
+            level: "error",
+            event: "lang_head_rewrite_failed",
+            message: err instanceof Error ? err.message : "Unknown error",
+          })
+        );
+      }
     }
 
     return env.ASSETS.fetch(request);
