@@ -17,7 +17,7 @@
       "nav.gallery": "Galerie",
       "nav.export": "Export",
       "nav.cta": "Demander un devis",
-      "hero.title": "Aliments composés formulés à Bir Jdid",
+      "hero.title": "Aliments composés, analysés lot par lot.",
       "hero.sub": "BOVI, VLC GHANI, Agneau Aïd et minéraux AKSAMIX™ pour élevages marocains.",
       "hero.ctaPrimary": "Demander un devis",
       "hero.ctaSecondary": "Voir les gammes",
@@ -26,8 +26,8 @@
       "hero.factHoursLabel": "Enlèvement usine",
       "hero.factHoursVal": "8h à 17h, 6 j / 7",
       "hero.caption": "Site Alf Kessab Al Maghreb à Bir Jdid : huit silos ventilés et unité de formulation active depuis 2009.",
-      "manifesto.text": "Chaque lot formulé à Bir\u00A0Jdid passe au contrôle AKSAM Lab avant ensachage.",
-      "manifesto.sub": "Votre réussite, notre objectif : de la sélection portuaire des grains jusqu’à l’auge, au service des exploitations et revendeurs.",
+      "manifesto.text": "Protéine, humidité, cellulose, énergie\u00a0: mesurées sur chaque lot avant ensachage.",
+      "manifesto.sub": "AKSAM Lab suit chaque lot, de la sélection portuaire des grains jusqu’à l’auge, pour les exploitations, coopératives et revendeurs.",
       "quality.caption": "AKSAM Lab : analyses physico-chimiques et spectroscopie proche infrarouge (NIR) sur chaque lot.",
       "quality.p1Title": "Approvisionnement bi-portuaire maîtrisé",
       "quality.p1Desc": "Implantée entre Casablanca et Jorf Lasfar, l’unité sécurise le maïs jaune, le tourteau de soja et l’orge stockés en silos ventilés.",
@@ -45,7 +45,7 @@
       "lab.s3Desc": "Calibrage des courbes BOVI, VLC GHANI, V+Intaj et AKSAMIX™ selon vos objectifs.",
       "lab.s4Title": "Suivi zootechnique en ferme",
       "lab.s4Desc": "Visites terrain de nos conseillers pour optimiser GMQ, pic laitier et sécurité digestive.",
-      "prog.title": "Protocoles de distribution par stade",
+      "prog.title": "Quelle ration, à quel stade",
       "prog.tabBovi": "Bovins V1 à V3",
       "prog.tabDairy": "Vaches laitières",
       "prog.tabSheep": "Ovins et caprins",
@@ -122,7 +122,7 @@
       "export.i2Desc": "Livraison en sacs, minéraux AKSAMIX™, big-bags ou vrac pour aliments composés, céréales et légumineuses.",
       "export.i3Title": "Dossiers techniques et contrats cadres",
       "export.i3Desc": "Interlocuteurs dédiés pour fournisseurs de matières premières, coopératives et approvisionnements annuels.",
-      "contact.title": "Parlez au bureau commercial d’AKSAM",
+      "contact.title": "Demandez votre devis",
       "contact.lead": "Tarif départ usine, ouverture de compte distributeur ou dossier export. Réponse rapide par téléphone et WhatsApp.",
       "contact.plantLabel": "Unité industrielle",
       "contact.hqLabel": "Siège administratif et horaires",
@@ -149,7 +149,7 @@
       "form.submit": "Envoyer ma demande de devis",
       "form.waFollowup": "Ouvrir sur WhatsApp",
       "sticky.text": "Tarifs départ usine, sacs ou vrac",
-      "footer.about": "Votre réussite, notre objectif. Depuis 2009, l’équipe d’Alf Kessab Al Maghreb formule et livre des aliments composés et minéraux AKSAMIX™ au départ de Bir Jdid.",
+      "footer.about": "Depuis 2009, l’équipe d’Alf Kessab Al Maghreb formule et livre des aliments composés et minéraux AKSAMIX™ au départ de Bir Jdid.",
       "footer.signoff": "Alf Kessab Al Maghreb S.A.R.L., Laghdira, Bir Jdid.",
       "footer.navHead": "Navigation",
       "footer.brochure": "Plaquette PDF",
@@ -179,7 +179,7 @@
       "nav.gallery": "المعرض",
       "nav.export": "التصدير",
       "nav.cta": "اطلب عرض ثمن",
-      "hero.title": "أعلاف مركبة من مصنع بئر جديد",
+      "hero.title": "أعلاف مركبة، تُحلَّل دفعةً بدفعة.",
       "hero.sub": "تشكيلة BOVI وVLC GHANI وخروف العيد ومكملات AKSAMIX™ للكساب المغربي.",
       "hero.ctaPrimary": "اطلب عرض ثمن",
       "hero.ctaSecondary": "تصفح المنتجات",
@@ -188,8 +188,8 @@
       "hero.factHoursLabel": "الشحن من المصنع",
       "hero.factHoursVal": "8:00 إلى 17:00، 6 أيام",
       "hero.caption": "وحدة ألف كساب المغرب ببئر جديد: ثمانية صوامع مهوّاة وخطوط تصنيع تعمل منذ 2009.",
-      "manifesto.text": "كل دفعة تُنتَج في بئر جديد تخضع لمراقبة مختبر AKSAM Lab قبل التعبئة.",
-      "manifesto.sub": "نجاحكم، هدفنا: من اختيار الحبوب بالميناء إلى المعلف، لخدمة الضيعات والتعاونيات والموزعين.",
+      "manifesto.text": "البروتين والرطوبة والألياف والطاقة: تُقاس في كل دفعة قبل التعبئة.",
+      "manifesto.sub": "يتابع مختبر AKSAM Lab كل دفعة، من اختيار الحبوب بالميناء إلى المعلف، لفائدة الضيعات والتعاونيات والموزعين.",
       "quality.caption": "مختبر AKSAM Lab: التحليل الفيزيائي والكيميائي والأشعة تحت الحمراء (NIR) لكل دفعة.",
       "quality.p1Title": "تموين مباشر عبر مينائي الدار البيضاء والجرف الأصفر",
       "quality.p1Desc": "موقعنا بين المينائين يضمن الذرة الصفراء وكسب الصوجا والشعير في صوامع مهوّاة.",
@@ -207,13 +207,13 @@
       "lab.s3Desc": "إعداد برامج BOVI وVLC GHANI وV+Intaj ومكملات AKSAMIX™ حسب أهداف الإنتاج.",
       "lab.s4Title": "زيارات ميدانية ومواكبة تقنية",
       "lab.s4Desc": "زيارات مستشارينا للضيعة لرفع معدل زيادة الوزن وذروة الحليب وسلامة الهضم.",
-      "prog.title": "بروتوكولات التغذية حسب المراحل",
+      "prog.title": "أي علف، في أي مرحلة",
       "prog.tabBovi": "عجول التسمين V1 إلى V3",
       "prog.tabDairy": "الأبقار الحلوب",
       "prog.tabSheep": "الأغنام والماعز",
       "prog.note": "كميات استرشادية تُكيّف حسب الأعلاف الخشنة المتوفرة. تُسلّم البطاقات التحليلية عند الطلب.",
       "prog.cta": "تكييف البرنامج مع AKSAM Lab",
-      "products.title": "تشكيلات BOVI وVLC GHANI وAKSAMIX™",
+      "products.title": "تشكيلات BOVI و VLC GHANI و AKSAMIX™",
       "products.lead": "تركيبات كاملة في أكياس 50 كلغ أو بالجملة، ومكملات معدنية في أكياس 40 كلغ وحبوب.",
       "products.disclaimer": "* القيم الغذائية المعروضة استرشادية. تُسلّم البطاقات التحليلية الكاملة لمختبر AKSAM Lab عند الطلب.",
       "filter.all": "جميع التشكيلات",
@@ -284,7 +284,7 @@
       "export.i2Desc": "توفير الأكياس ومكملات AKSAMIX™ والأكياس الكبرى أو السائب للأعلاف والحبوب.",
       "export.i3Title": "ملفات تقنية وعقود تموين سنوية",
       "export.i3Desc": "فريق مخصص للمزودين الدوليين والتعاونيات الفلاحية وعقود التوريد المستمر.",
-      "contact.title": "تواصل مع المكتب التجاري لأكسام",
+      "contact.title": "اطلبوا عرض الثمن",
       "contact.lead": "اطلب لائحة الأثمان من المصنع أو فتح حساب موزع أو ملف التصدير. استجابة سريعة عبر الهاتف وواتساب.",
       "contact.plantLabel": "الوحدة الصناعية",
       "contact.hqLabel": "المقر الإداري وأوقات العمل",
@@ -311,7 +311,7 @@
       "form.submit": "إرسال طلب عرض الثمن",
       "form.waFollowup": "إرسال عبر واتساب",
       "sticky.text": "أثمان المصنع مباشرة، أكياس أو سائب",
-      "footer.about": "نجاحكم، هدفنا. منذ 2009 يقوم فريق ألف كساب المغرب بتصنيع وتوزيع الأعلاف المركبة ومكملات AKSAMIX™ انطلاقاً من بئر جديد.",
+      "footer.about": "منذ 2009 يقوم فريق ألف كساب المغرب بتصنيع وتوزيع الأعلاف المركبة ومكملات AKSAMIX™ انطلاقاً من بئر جديد.",
       "footer.signoff": "شركة ألف كساب المغرب ش.ذ.م.م.، الغديرة، بئر جديد.",
       "footer.navHead": "الأقسام",
       "footer.brochure": "الملف المؤسساتي PDF",
@@ -341,7 +341,7 @@
       "nav.gallery": "Gallery",
       "nav.export": "Export",
       "nav.cta": "Request a quote",
-      "hero.title": "Compound feeds milled in Bir Jdid",
+      "hero.title": "Compound feed, tested batch by batch.",
       "hero.sub": "BOVI, VLC GHANI, Agneau Aïd, and AKSAMIX™ minerals for Moroccan farms.",
       "hero.ctaPrimary": "Request a quote",
       "hero.ctaSecondary": "Browse feed lines",
@@ -350,8 +350,8 @@
       "hero.factHoursLabel": "Ex-works dispatch",
       "hero.factHoursVal": "08:00 to 17:00, 6 days",
       "hero.caption": "Alf Kessab Al Maghreb site in Bir Jdid: eight ventilated silos and compound mill operating since 2009.",
-      "manifesto.text": "Every batch milled in Bir\u00A0Jdid clears AKSAM Lab testing before bagging.",
-      "manifesto.sub": "Your success, our objective: from port grain intake to the feed bunk, serving farms, cooperatives, and dealers.",
+      "manifesto.text": "Protein, moisture, fibre, energy: measured on every batch before bagging.",
+      "manifesto.sub": "AKSAM Lab follows every batch, from port grain intake to the feed bunk, for farms, cooperatives and dealers.",
       "quality.caption": "AKSAM Lab: physico-chemical and near-infrared (NIR) testing on every batch.",
       "quality.p1Title": "Dual-port grain sourcing",
       "quality.p1Desc": "Positioned between Casablanca and Jorf Lasfar ports, the mill secures yellow corn, soybean meal, and barley in ventilated silos.",
@@ -369,7 +369,7 @@
       "lab.s3Desc": "Tailored BOVI, VLC GHANI, V+Intaj, and AKSAMIX™ programs calibrated to herd targets.",
       "lab.s4Title": "On-farm zootechnical visits",
       "lab.s4Desc": "Field visits to optimize daily weight gain, peak milk yield, and digestive safety.",
-      "prog.title": "Phase-by-phase feeding protocols",
+      "prog.title": "Which feed, at which stage",
       "prog.tabBovi": "Beef V1 to V3",
       "prog.tabDairy": "Dairy cows",
       "prog.tabSheep": "Sheep and goats",
@@ -446,7 +446,7 @@
       "export.i2Desc": "Branded sacks, AKSAMIX™ mineral bags, jumbo big-bags, or bulk dispatch for compound feeds and cereals.",
       "export.i3Title": "Technical dossiers and supply contracts",
       "export.i3Desc": "Dedicated management desk for grain suppliers, cooperatives, and annual framework agreements.",
-      "contact.title": "Speak with AKSAM’s commercial desk",
+      "contact.title": "Request your quote",
       "contact.lead": "Request ex-works pricing, distributor onboarding, or an export dossier. Fast response by phone and WhatsApp.",
       "contact.plantLabel": "Industrial feed mill",
       "contact.hqLabel": "Head office and dispatch hours",
@@ -473,7 +473,7 @@
       "form.submit": "Send my quote request",
       "form.waFollowup": "Open on WhatsApp",
       "sticky.text": "Ex-works pricing, sacks or bulk",
-      "footer.about": "Your success, our objective. Since 2009, Alf Kessab Al Maghreb has formulated compound feeds and AKSAMIX™ mineral supplements from Bir Jdid.",
+      "footer.about": "Since 2009, Alf Kessab Al Maghreb has formulated compound feeds and AKSAMIX™ mineral supplements from Bir Jdid.",
       "footer.signoff": "Alf Kessab Al Maghreb S.A.R.L., Laghdira, Bir Jdid.",
       "footer.navHead": "Navigation",
       "footer.brochure": "Corporate PDF",
@@ -1385,6 +1385,8 @@
   function renderSpotlight() {
     const data = SPOTLIGHTS[currentFilter] || SPOTLIGHTS.all;
     const copy = data[currentLang] || data.fr;
+    const spotlightEl = document.getElementById("categorySpotlight");
+    if (spotlightEl) spotlightEl.dataset.cat = currentFilter;
     if (spotlightImg) {
       spotlightImg.src = data.img;
       spotlightImg.alt = copy.title;
@@ -1407,7 +1409,7 @@
     productsGrid.innerHTML = list
       .map(
         (p) => `
-      <article class="product-card">
+      <article class="product-card" data-cat="${p.cat}">
         <div>
           <h3 class="product-name">${localized(p.name)}</h3>
           <p class="product-meta">${localized(p.pack)}</p>

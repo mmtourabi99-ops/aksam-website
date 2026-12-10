@@ -1,37 +1,26 @@
 # Design: AKSAM (Alf Kessab Al Maghreb)
 
-The locked system. Every Hallmark run reads this first and pages share it. Change it on purpose; the file is the rule.
+## Scope
+- Homepage `/` uses `public/site.css` only (self-contained tokens + components).
+- `/plaquette` and `/admin` still use `public/tokens.css` + `public/base.css` (the earlier system). Restyle them separately; do not edit those files for the homepage.
 
-## System
-- Genre: editorial
-- Shape of the first page: Catalogue (draw c89867) · routes: `/` (page), `/plaquette` (page), `/admin` (app screen)
-- Theme: brand (organic Moroccan agribusiness editorial: forest green, warm chestnut, olive sage, crisp off-white paper)
-- Axes: light/high-contrast-serif/chromatic-green · posture: Restrained
+## Idea: sack and analysis tag
+The identity comes from the product, not from a template. AKSAMIX sacks carry a colour-coded side stripe per range, and every lot carries an analysis tag. The page borrows both.
+- **Sack stripe** (the one signature): five colours in a bar at the top of the header, the top of the hang tag, and the footer; as a vertical bar on the spotlight and network callout; as the left bar of every catalogue row (`data-cat`), species button (`data-species`) and filter swatch (`data-filter`).
+- **Hang tag**: the hero facts (`.hero-facts`) are set as the tag on a lot: notched corner, punched hole, dashed rules, stripe on top.
+- **Price-list rows** replace the card grid in the catalogue. Scan, compare, order.
+- **Growth scale** for the feeding programme: bars lengthen from first to last stage.
 
-## Tokens
-`public/tokens.css` is the source of truth. The roles:
-```css
-:root {
-  --color-paper: oklch(97.8% 0.006 91); --color-paper-2: oklch(95.2% 0.009 89); --color-paper-3: oklch(91.8% 0.013 91);
-  --color-ink: oklch(22.5% 0.025 155); --color-ink-2: oklch(35.8% 0.032 155); --color-muted: oklch(48.2% 0.028 155); --color-rule: oklch(83.5% 0.014 140);
-  --color-accent: oklch(51.0% 0.130 151); --color-accent-ink: oklch(97.8% 0.006 91); --color-focus: oklch(48.0% 0.180 151);
-  --color-earth: oklch(42.3% 0.081 59); --color-sage: oklch(55.2% 0.107 126); --color-canopy: oklch(20.5% 0.034 154);
-  --font-display: "Cormorant Garamond", Georgia, serif; --font-body: "Montserrat", system-ui, -apple-system, sans-serif; --font-outlier: "IBM Plex Sans Arabic", system-ui, sans-serif;
-  --radius-card: 4px; --radius-input: 4px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
-}
-```
-The spacing scale (4px steps), the fluid editorial type scale, the easings, and the durations are the scaffold’s and live in `public/tokens.css`.
+## Tokens (see `:root` in `site.css`)
+- Paper `#F2F3EE` (cool sack white, not cream), ink `#13241A`, brand green `#157A3C` (logo; actions and emphasis only).
+- Range colours, sampled from the real sacks: bovins `#BF3B30`, laitières `#1F6FAE`, ovins `#E0801F`, minéraux = brand green, Aïd `#7A2234`, céréales `#8A7A4E`. Used as bars and swatches, never as text colour.
+- Type: Archivo (variable width + weight). Headings at width 118% / weight 800; labels at width 86%. Arabic: Noto Kufi Arabic, letter-spacing and width reset, taller line-height.
+- Radius: 2px on controls, none on panels. No shadows. Structure comes from 4px ink top rules and the stripe.
 
-## Controls
-- Primary: `--color-accent` fill with `--color-accent-ink` · `4px` radius · `48px` height (`40px` height with `44px` hit target on `/admin`) · sentence case, untracked
-- Secondary: transparent with `1px solid var(--color-rule)` or hairline link · same radius and height
-
-## Motion
-- Character: calm; `transform` and `opacity` only; no hover image zoom, no animated counters, no JS-gated invisible sections; under `prefers-reduced-motion: reduce` every transition completes immediately.
-
-## Variants
-- `/plaquette`: A4 print layout (`@page`, two sheets) reusing `tokens.css` and `base.css`, responsive table stacking below `48rem`.
-- `/admin`: App screen (`--scope app`), fixed compact type scale (1.15 ratio), single-bar shell, loading/empty/error/full lead states.
-
-## Exports
-`public/tokens.css` and `public/base.css` in this project.
+## Rules
+- Sentence-case labels. No tracked caps eyebrows, no middle-dot meta strings, no arrows on buttons, no accent word in headlines.
+- One CTA wording everywhere: "Demander un devis" (AR/EN equivalents live in `app.js`).
+- Only real photos and real data. No decorative gradients or stock imagery.
+- Logical properties (`inline-start/end`) so RTL mirrors without extra rules; the hang tag notch is the one explicit RTL override.
+- Visible focus (blue ring, white on dark bands), 44px touch targets (32px on fine pointers), `prefers-reduced-motion` respected.
+- Breakpoints: 75rem (catalogue rows), 60rem (nav to drawer, single column), 40rem (mobile).
