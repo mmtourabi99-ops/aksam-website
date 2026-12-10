@@ -1,26 +1,20 @@
 # Design: AKSAM (Alf Kessab Al Maghreb)
 
 ## Scope
-- All routes (`/`, `/plaquette`, `/admin`) share the unified "sack and tag" design system (`Archivo` + `Noto Kufi Arabic`, cool sack paper `#F2F3EE`, ink `#13241A`, brand green `#157A3C`, and the 5-colour AKSAMIX™ sack stripe).
-- Homepage `/` uses `public/site.css`; `/plaquette` and `/admin` carry the same tokens inline so each standalone view remains self-contained and print-ready.
+- All routes (`/`, `/plaquette`, `/admin`) share one unified **organic agro-industrial** brand system faithful to AKSAM's official style guide.
+- Homepage `/` uses `public/site.css`; `/plaquette` and `/admin` carry matching self-contained tokens so each standalone view remains crisp and print-ready.
 
-## Idea: sack and analysis tag
-The identity comes from the product, not from a template. AKSAMIX sacks carry a colour-coded side stripe per range, and every lot carries an analysis tag. The page borrows both.
-- **Sack stripe** (the one signature): five colours in a bar at the top of the header, the top of the hang tag, and the footer; as a vertical bar on the spotlight and network callout; as the left bar of every catalogue row (`data-cat`), species button (`data-species`) and filter swatch (`data-filter`).
-- **Hang tag**: the hero facts (`.hero-facts`) are set as the tag on a lot: notched corner, punched hole, dashed rules, stripe on top.
-- **Price-list rows** replace the card grid in the catalogue. Scan, compare, order.
-- **Growth scale** for the feeding programme: bars lengthen from first to last stage.
+## Direction: Organic Industrial Prestige
+- **Cinematic full-bleed hero**: Screen 1 opens edge-to-edge on the Bir Jdid ventilated silo complex (`hero-plant.webp`) with a sculpted deep-forest directional scrim, oversized classic serif display typography, a floating transparent-to-ivory header, and an anchored 4-metric telemetry rail.
+- **Tonal gradients from the emblem**: Smooth, restrained transitions between deep forest green (`#0E2C1B` / `#156936`), olive sage (`#5D7430`), and warm chestnut brown (`#855324`) paired with generous crisp off-white negative space (`#FAF9F5`, `#F1EFE8`).
+- **Editorial pacing**: Crisp off-white chapters alternate with warm alabaster stone and the deep forest-earth AKSAM Lab canopy chapter. Product families use subtle muted range accents (`3px–4px` top/left bars and small color dots) rather than heavy banners or drop shadows.
 
-## Tokens (see `:root` in `site.css`)
-- Paper `#F2F3EE` (cool sack white, not cream), ink `#13241A`, brand green `#157A3C` (logo; actions and emphasis only).
-- Range colours, sampled from the real sacks: bovins `#BF3B30`, laitières `#1F6FAE`, ovins `#E0801F`, minéraux = brand green, Aïd `#7A2234`, céréales `#8A7A4E`. Used as bars and swatches, never as text colour.
-- Type: Archivo (variable width + weight). Headings at width 118% / weight 800; labels at width 86%. Arabic: Noto Kufi Arabic, letter-spacing and width reset, taller line-height.
-- Radius: 2px on controls, none on panels. No shadows. Structure comes from 4px ink top rules and the stripe.
+## Typography
+- **Latin display**: `Cormorant Garamond` (`500–700`, classic flared serif) for headlines, section titles, product names, and large numerical proofs.
+- **Latin UI & subheadings**: `Montserrat` (`400–700`) with wide-tracked uppercase `.eyebrow` labels (`0.16em–0.2em`).
+- **Arabic RTL**: `Amiri` for prestigious editorial display headings paired with `Cairo` for crisp UI/body readability (zero artificial letter-spacing, taller line-height).
 
 ## Rules
-- Sentence-case labels. No tracked caps eyebrows, no middle-dot meta strings, no arrows on buttons, no accent word in headlines.
-- One CTA wording everywhere: "Demander un devis" (AR/EN equivalents live in `app.js`).
-- Only real photos and real data. No decorative gradients or stock imagery.
-- Logical properties (`inline-start/end`) so RTL mirrors without extra rules; the hang tag notch is the one explicit RTL override.
-- Visible focus (blue ring, white on dark bands), 44px touch targets (32px on fine pointers), `prefers-reduced-motion` respected.
-- Breakpoints: 75rem (catalogue rows), 60rem (nav to drawer, single column), 40rem (mobile).
+- No neon colors, heavy drop shadows, or distressed grunge textures; vector-sharp hairlines and `3px` control radius.
+- Real AKSAM photography framed to exact natural aspect ratios (zero cropped faces, logos, or poster copy).
+- Logical properties (`inline-start/end`), full trilingual FR/AR/EN support with bidi isolation, `>= 44px` mobile touch targets, and `prefers-reduced-motion` respected.

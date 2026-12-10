@@ -17,15 +17,19 @@
       "nav.gallery": "Galerie",
       "nav.export": "Export",
       "nav.cta": "Demander un devis",
+      "hero.eyebrow": "Bir Jdid, Maroc · Depuis 2009 · ONSSA ALP.53.25.17",
       "hero.title": "Aliments composés, analysés lot par lot.",
       "hero.sub": "BOVI, VLC GHANI, Agneau Aïd et minéraux AKSAMIX™ pour élevages marocains.",
       "hero.ctaPrimary": "Demander un devis",
       "hero.ctaSecondary": "Voir les gammes",
       "hero.factSiteLabel": "Usine de Bir Jdid",
       "hero.factOnssaLabel": "Agrément ONSSA",
+      "hero.factPortsLabel": "Corridor portuaire",
+      "hero.factPortsVal": "50 / 60 km",
       "hero.factHoursLabel": "Enlèvement usine",
       "hero.factHoursVal": "8h à 17h, 6 j / 7",
       "hero.caption": "Site Alf Kessab Al Maghreb à Bir Jdid : huit silos ventilés et unité de formulation active depuis 2009.",
+      "manifesto.eyebrow": "AKSAM Lab · Contrôle analytique",
       "manifesto.text": "Protéine, humidité, cellulose, énergie\u00a0: mesurées sur chaque lot avant ensachage.",
       "manifesto.sub": "AKSAM Lab suit chaque lot, de la sélection portuaire des grains jusqu’à l’auge, pour les exploitations, coopératives et revendeurs.",
       "quality.caption": "AKSAM Lab : analyses physico-chimiques et spectroscopie proche infrarouge (NIR) sur chaque lot.",
@@ -35,6 +39,7 @@
       "quality.p2Desc": "Analyses rapides de la protéine, de l’humidité, de la cellulose et de l’énergie sur les matières entrantes et les aliments finis.",
       "quality.p3Title": "Traçabilité ONSSA et fiabilité Coface",
       "quality.p3Desc": "Suivi complet par numéro de lot agréé et solidité commerciale reconnue par le Coface Quality Label.",
+      "lab.eyebrow": "Conseil zootechnique",
       "lab.title": "Accompagnement scientifique en ferme",
       "lab.cta": "Demander une analyse",
       "lab.s1Title": "Spectroscopie proche infrarouge",
@@ -45,12 +50,14 @@
       "lab.s3Desc": "Calibrage des courbes BOVI, VLC GHANI, V+Intaj et AKSAMIX™ selon vos objectifs.",
       "lab.s4Title": "Suivi zootechnique en ferme",
       "lab.s4Desc": "Visites terrain de nos conseillers pour optimiser GMQ, pic laitier et sécurité digestive.",
+      "prog.eyebrow": "Conduite alimentaire",
       "prog.title": "Quelle ration, à quel stade",
       "prog.tabBovi": "Bovins V1 à V3",
       "prog.tabDairy": "Vaches laitières",
       "prog.tabSheep": "Ovins et caprins",
       "prog.note": "Dosages indicatifs à ajuster selon vos fourrages et l’eau disponible. Les fiches analytiques AKSAM Lab sont remises sur demande.",
       "prog.cta": "Adapter avec AKSAM Lab",
+      "products.eyebrow": "Nutrition animale formulée",
       "products.title": "Les gammes BOVI, VLC GHANI et AKSAMIX™",
       "products.lead": "Formules complètes en sacs de 50 kg ou en vrac départ usine, compléments minéraux en sacs de 40 kg et céréales.",
       "products.disclaimer": "* Plages nutritionnelles indicatives. Les fiches analytiques complètes AKSAM Lab sont remises sur demande.",
@@ -60,6 +67,7 @@
       "filter.sheep": "Ovins et caprins",
       "filter.cmv": "Minéraux AKSAMIX™",
       "filter.cereals": "Volailles et céréales",
+      "calc.eyebrow": "Simulateur B2B départ usine",
       "calc.title": "Estimez votre tonnage départ Bir\u00A0Jdid",
       "calc.lead": "Dimensionnez vos besoins mensuels ou saisonniers, puis transférez le récapitulatif au bureau commercial.",
       "calc.step1": "Type d’élevage ou profil acheteur",
@@ -83,6 +91,7 @@
       "calc.dailyLabel": "Repère journalier",
       "calc.disclaimer": "Simulation indicative. Tarif usine et transport établis sur devis selon volume et région.",
       "calc.applyCta": "Demander un devis pour ce volume",
+      "plant.eyebrow": "Infrastructure & fiabilité",
       "plant.title": "Ancrée entre Casablanca et Jorf Lasfar",
       "plant.desc": "Sur la RP 3475 à Laghdira, nos silos ventilés, notre laboratoire et nos quais palettisés assurent des enlèvements fluides six jours sur sept.",
       "plant.f1Label": "Port de Casablanca",
@@ -106,6 +115,7 @@
       "faq.a2": "Les dispositifs ONICL et DPA varient selon les campagnes et régions. Contactez-nous avec votre région et votre effectif pour connaître les disponibilités en vigueur.",
       "faq.q3": "Réalisez-vous des visites techniques AKSAM Lab sur ferme ?",
       "faq.a3": "Oui. Nos conseillers accompagnent les élevages bovins, laitiers et ovins pour calibrer vos rations BOVI, VLC GHANI, V+Intaj et AKSAMIX™.",
+      "gallery.eyebrow": "Vie industrielle & terrain",
       "gallery.title": "Nos silos, le laboratoire et le SIAM Meknès",
       "gallery.lead": "Installations de Bir Jdid, gammes AKSAMIX™ et VLC GHANI, analyses qualité et équipes sur le terrain.",
       "gfilter.all": "Tout voir",
@@ -113,6 +123,7 @@
       "gfilter.siam": "SIAM Meknès",
       "gfilter.lab": "AKSAM Lab",
       "gfilter.farms": "Élevages",
+      "export.eyebrow": "Grands comptes & international",
       "export.title": "Coopératives et export africain",
       "export.lead": "Logistique portuaire réactive pour coopératives laitières, appels d’offres institutionnels et importateurs d’Afrique de l’Ouest.",
       "export.cta": "Contacter l’export",
@@ -123,6 +134,7 @@
       "export.i2Desc": "Livraison en sacs, minéraux AKSAMIX™, big-bags ou vrac pour aliments composés, céréales et légumineuses.",
       "export.i3Title": "Dossiers techniques et contrats cadres",
       "export.i3Desc": "Interlocuteurs dédiés pour fournisseurs de matières premières, coopératives et approvisionnements annuels.",
+      "contact.eyebrow": "Bureau commercial B2B",
       "contact.title": "Demandez votre devis",
       "contact.lead": "Tarif départ usine, ouverture de compte distributeur ou dossier export. Réponse rapide par téléphone et WhatsApp.",
       "contact.plantLabel": "Unité industrielle",
@@ -204,15 +216,19 @@
       "nav.gallery": "المعرض",
       "nav.export": "التصدير",
       "nav.cta": "اطلب عرض ثمن",
+      "hero.eyebrow": "بئر جديد، المغرب · منذ 2009 · اعتماد ONSSA ALP.53.25.17",
       "hero.title": "أعلاف مركبة، تُحلَّل دفعةً بدفعة.",
       "hero.sub": "تشكيلة BOVI وVLC GHANI وخروف العيد ومكملات AKSAMIX™ للكساب المغربي.",
       "hero.ctaPrimary": "اطلب عرض ثمن",
       "hero.ctaSecondary": "تصفح المنتجات",
       "hero.factSiteLabel": "مصنع بئر جديد",
       "hero.factOnssaLabel": "الاعتماد الصحي ONSSA",
+      "hero.factPortsLabel": "المحور المينائي",
+      "hero.factPortsVal": "50 / 60 كلم",
       "hero.factHoursLabel": "الشحن من المصنع",
       "hero.factHoursVal": "8:00 إلى 17:00، 6 أيام",
       "hero.caption": "وحدة ألف كساب المغرب ببئر جديد: ثمانية صوامع مهوّاة وخطوط تصنيع تعمل منذ 2009.",
+      "manifesto.eyebrow": "مختبر AKSAM Lab · المراقبة التحليلية",
       "manifesto.text": "البروتين والرطوبة والألياف والطاقة: تُقاس في كل دفعة قبل التعبئة.",
       "manifesto.sub": "يتابع مختبر AKSAM Lab كل دفعة، من اختيار الحبوب بالميناء إلى المعلف، لفائدة الضيعات والتعاونيات والموزعين.",
       "quality.caption": "مختبر AKSAM Lab: التحليل الفيزيائي والكيميائي والأشعة تحت الحمراء (NIR) لكل دفعة.",
@@ -222,6 +238,7 @@
       "quality.p2Desc": "فحوصات سريعة للبروتين والرطوبة والألياف والطاقة على المواد الأولية والأعلاف الجاهزة.",
       "quality.p3Title": "تتبع ONSSA والموثوقية التجارية Coface",
       "quality.p3Desc": "تتبع كامل لكل دفعة معتمدة واعتراف Coface Quality Label في المعاملات المهنية.",
+      "lab.eyebrow": "الإرشاد التقني الميداني",
       "lab.title": "مواكبة علمية وميدانية في ضيعتك",
       "lab.cta": "طلب تحليل أو زيارة",
       "lab.s1Title": "التحليل بالأشعة تحت الحمراء (NIR)",
@@ -232,12 +249,14 @@
       "lab.s3Desc": "إعداد برامج BOVI وVLC GHANI وV+Intaj ومكملات AKSAMIX™ حسب أهداف الإنتاج.",
       "lab.s4Title": "زيارات ميدانية ومواكبة تقنية",
       "lab.s4Desc": "زيارات مستشارينا للضيعة لرفع معدل زيادة الوزن وذروة الحليب وسلامة الهضم.",
+      "prog.eyebrow": "برامج التغذية حسب المرحلة",
       "prog.title": "أي علف، في أي مرحلة",
       "prog.tabBovi": "عجول التسمين V1 إلى V3",
       "prog.tabDairy": "الأبقار الحلوب",
       "prog.tabSheep": "الأغنام والماعز",
       "prog.note": "كميات استرشادية تُكيّف حسب الأعلاف الخشنة المتوفرة. تُسلّم البطاقات التحليلية عند الطلب.",
       "prog.cta": "تكييف البرنامج مع AKSAM Lab",
+      "products.eyebrow": "تغذية حيوانية متوازنة",
       "products.title": "تشكيلات BOVI و VLC GHANI و AKSAMIX™",
       "products.lead": "تركيبات كاملة في أكياس 50 كلغ أو بالجملة، ومكملات معدنية في أكياس 40 كلغ وحبوب.",
       "products.disclaimer": "* القيم الغذائية المعروضة استرشادية. تُسلّم البطاقات التحليلية الكاملة لمختبر AKSAM Lab عند الطلب.",
@@ -247,6 +266,7 @@
       "filter.sheep": "الأغنام والماعز",
       "filter.cmv": "مكملات AKSAMIX™",
       "filter.cereals": "الدواجن والحبوب",
+      "calc.eyebrow": "حاسبة التموين من المصنع",
       "calc.title": "احسب حاجتك بالطن انطلاقاً من بئر جديد",
       "calc.lead": "قدّر حجم استهلاكك الشهري أو الموسمي ثم أرسل الملخص مباشرة للفريق التجاري.",
       "calc.step1": "نوع القطيع أو صفة المشتري",
@@ -270,6 +290,7 @@
       "calc.dailyLabel": "معدل الاستهلاك اليومي",
       "calc.disclaimer": "حساب تقديري. يتم تحديد السعر النهائي والنقل حسب الكمية ومنطقة التسليم.",
       "calc.applyCta": "اطلب عرض ثمن لهذه الكمية",
+      "plant.eyebrow": "البنية الصناعية والموثوقية",
       "plant.title": "في قلب المحور بين الدار البيضاء والجرف الأصفر",
       "plant.desc": "تضم وحدتنا على الطريق الإقليمية 3475 بالغديرة صوامع مهوّاة ومختبر AKSAM Lab وأرصفة شحن ستة أيام في الأسبوع.",
       "plant.f1Label": "ميناء الدار البيضاء",
@@ -293,6 +314,7 @@
       "faq.a2": "تختلف برامج الدعم حسب المواسم والجهات. تواصل معنا بجهتك وعدد رؤوس قطيعك لمعرفة العروض المتوفرة حالياً.",
       "faq.q3": "هل توفرون زيارات تقنية ومواكبة ميدانية من \u2066AKSAM Lab\u2069؟",
       "faq.a3": "نعم، يواكب مستشارونا الكسابين لضبط العليقة في تشكيلات BOVI وVLC GHANI وV+Intaj ومكملات AKSAMIX™.",
+      "gallery.eyebrow": "الحضور الصناعي والميداني",
       "gallery.title": "صوامعنا، المختبر ومعرض SIAM مكناس",
       "gallery.lead": "منشآتنا ببئر جديد، تشكيلة AKSAMIX™ وVLC GHANI، تحاليل الجودة وفرقنا الميدانية.",
       "gfilter.all": "الكل",
@@ -300,6 +322,7 @@
       "gfilter.siam": "معرض SIAM مكناس",
       "gfilter.lab": "مختبر AKSAM Lab",
       "gfilter.farms": "الضيعات",
+      "export.eyebrow": "التعاونيات والأسواق الإفريقية",
       "export.title": "التعاونيات الكبرى والتصدير نحو إفريقيا",
       "export.lead": "لوجستيك مينائي مرن للتعاونيات الفلاحية والصفقات المؤسساتية والمستوردين بغرب إفريقيا.",
       "export.cta": "تواصل مع التصدير",
@@ -310,6 +333,7 @@
       "export.i2Desc": "توفير الأكياس ومكملات AKSAMIX™ والأكياس الكبرى أو السائب للأعلاف والحبوب.",
       "export.i3Title": "ملفات تقنية وعقود تموين سنوية",
       "export.i3Desc": "فريق مخصص للمزودين الدوليين والتعاونيات الفلاحية وعقود التوريد المستمر.",
+      "contact.eyebrow": "المكتب التجاري المباشر",
       "contact.title": "اطلبوا عرض الثمن",
       "contact.lead": "اطلب لائحة الأثمان من المصنع أو فتح حساب موزع أو ملف التصدير. استجابة سريعة عبر الهاتف وواتساب.",
       "contact.plantLabel": "الوحدة الصناعية",
@@ -391,15 +415,19 @@
       "nav.gallery": "Gallery",
       "nav.export": "Export",
       "nav.cta": "Request a quote",
+      "hero.eyebrow": "Bir Jdid, Morocco · Since 2009 · ONSSA ALP.53.25.17",
       "hero.title": "Compound feed, tested batch by batch.",
       "hero.sub": "BOVI, VLC GHANI, Agneau Aïd, and AKSAMIX™ minerals for Moroccan farms.",
       "hero.ctaPrimary": "Request a quote",
       "hero.ctaSecondary": "Browse feed lines",
       "hero.factSiteLabel": "Bir Jdid plant",
       "hero.factOnssaLabel": "ONSSA approval",
+      "hero.factPortsLabel": "Port corridor",
+      "hero.factPortsVal": "50 / 60 km",
       "hero.factHoursLabel": "Ex-works dispatch",
       "hero.factHoursVal": "08:00 to 17:00, 6 days",
       "hero.caption": "Alf Kessab Al Maghreb site in Bir Jdid: eight ventilated silos and compound mill operating since 2009.",
+      "manifesto.eyebrow": "AKSAM Lab · Analytical Control",
       "manifesto.text": "Protein, moisture, fibre, energy: measured on every batch before bagging.",
       "manifesto.sub": "AKSAM Lab follows every batch, from port grain intake to the feed bunk, for farms, cooperatives and dealers.",
       "quality.caption": "AKSAM Lab: physico-chemical and near-infrared (NIR) testing on every batch.",
@@ -409,6 +437,7 @@
       "quality.p2Desc": "Rapid checks for protein, moisture, fiber, and energy on incoming grains and finished compound feeds.",
       "quality.p3Title": "ONSSA traceability and Coface reliability",
       "quality.p3Desc": "Full batch tracking under sanitary approval and commercial reliability backed by the Coface Quality Label.",
+      "lab.eyebrow": "Zootechnical Advisory",
       "lab.title": "On-farm technical advisory",
       "lab.cta": "Request an analysis",
       "lab.s1Title": "Near-infrared (NIR) spectroscopy",
@@ -419,12 +448,14 @@
       "lab.s3Desc": "Tailored BOVI, VLC GHANI, V+Intaj, and AKSAMIX™ programs calibrated to herd targets.",
       "lab.s4Title": "On-farm zootechnical visits",
       "lab.s4Desc": "Field visits to optimize daily weight gain, peak milk yield, and digestive safety.",
+      "prog.eyebrow": "Stage Feeding Protocols",
       "prog.title": "Which feed, at which stage",
       "prog.tabBovi": "Beef V1 to V3",
       "prog.tabDairy": "Dairy cows",
       "prog.tabSheep": "Sheep and goats",
       "prog.note": "Indicative allowances to adjust against your base forage and fresh water. Full AKSAM Lab sheets are supplied on request.",
       "prog.cta": "Tailor with AKSAM Lab",
+      "products.eyebrow": "Formulated Animal Nutrition",
       "products.title": "The BOVI, VLC GHANI, and AKSAMIX™ ranges",
       "products.lead": "Complete compound feeds in 50 kg sacks or bulk ex-works, 40 kg mineral supplements, and bulk grains.",
       "products.disclaimer": "* Nutritional ranges shown are indicative reference specs. Full AKSAM Lab analytical sheets are supplied on request.",
@@ -434,6 +465,7 @@
       "filter.sheep": "Sheep and goats",
       "filter.cmv": "AKSAMIX™ minerals",
       "filter.cereals": "Poultry and grains",
+      "calc.eyebrow": "Ex-Works B2B Estimator",
       "calc.title": "Estimate your tonnage ex-works Bir\u00A0Jdid",
       "calc.lead": "Size monthly or seasonal feed volume, then send the summary straight to the commercial desk.",
       "calc.step1": "Livestock type or buyer profile",
@@ -457,6 +489,7 @@
       "calc.dailyLabel": "Daily benchmark",
       "calc.disclaimer": "Indicative estimate. Ex-works pricing and freight are quoted by volume and destination.",
       "calc.applyCta": "Request a quote for this volume",
+      "plant.eyebrow": "Industrial Anchor & Trust",
       "plant.title": "Rooted between Casablanca and Jorf Lasfar",
       "plant.desc": "On RP 3475 in Laghdira, our ventilated silos, laboratory, and palletized bays support smooth dispatch six days a week.",
       "plant.f1Label": "Casablanca Port",
@@ -480,6 +513,7 @@
       "faq.a2": "ONICL and regional DPA allocations vary by campaign and province. Share your region and herd size for current availability.",
       "faq.q3": "Does AKSAM Lab provide on-farm technical advisory visits?",
       "faq.a3": "Yes. Our advisors visit cattle, dairy, and sheep farms to calibrate BOVI, VLC GHANI, V+Intaj, and AKSAMIX™ rations.",
+      "gallery.eyebrow": "Mill, Lab & Field Presence",
       "gallery.title": "Our silos, laboratory, and SIAM Meknes",
       "gallery.lead": "Bir Jdid installations, AKSAMIX™ and VLC GHANI lines, quality testing, and field advisory teams.",
       "gfilter.all": "All photos",
@@ -487,6 +521,7 @@
       "gfilter.siam": "SIAM Meknes",
       "gfilter.lab": "AKSAM Lab",
       "gfilter.farms": "Livestock farms",
+      "export.eyebrow": "Institutional & Export Desk",
       "export.title": "Cooperatives and African export",
       "export.lead": "Responsive Atlantic port logistics for dairy cooperatives, institutional tenders, and West African importers.",
       "export.cta": "Contact export desk",
@@ -497,6 +532,7 @@
       "export.i2Desc": "Branded sacks, AKSAMIX™ mineral bags, jumbo big-bags, or bulk dispatch for compound feeds and cereals.",
       "export.i3Title": "Technical dossiers and supply contracts",
       "export.i3Desc": "Dedicated management desk for grain suppliers, cooperatives, and annual framework agreements.",
+      "contact.eyebrow": "B2B Commercial Desk",
       "contact.title": "Request your quote",
       "contact.lead": "Request ex-works pricing, distributor onboarding, or an export dossier. Fast response by phone and WhatsApp.",
       "contact.plantLabel": "Industrial feed mill",
@@ -1396,6 +1432,7 @@
   // ------------------------------------------------------------------------
   // 5. Scroll Spy & Sticky B2B Order Bar
   // ------------------------------------------------------------------------
+  const siteHeader = document.getElementById("siteHeader");
   const desktopNav = document.getElementById("desktopNav");
   const navLinks = desktopNav ? Array.from(desktopNav.querySelectorAll(".nav-link")) : [];
   const stickyOrderBar = document.getElementById("stickyOrderBar");
@@ -1420,6 +1457,9 @@
 
   function updateScrollEffects() {
     const sy = window.scrollY;
+    if (siteHeader) {
+      siteHeader.classList.toggle("is-scrolled", sy > 48);
+    }
 
     let activeId = "accueil";
     const probe = sy + window.innerHeight * 0.35;
@@ -1510,8 +1550,11 @@
         (p) => `
       <article class="product-card" data-cat="${p.cat}">
         <div>
+          <div class="product-top">
+            <span class="product-badge">${localized(p.code)}</span>
+            <span class="product-meta">${localized(p.pack)}</span>
+          </div>
           <h3 class="product-name">${localized(p.name)}</h3>
-          <p class="product-meta">${localized(p.pack)}</p>
           <p class="product-target">${localized(p.target)}</p>
         </div>
 
@@ -1570,11 +1613,12 @@
     const list = prog[currentLang] || prog.fr;
     phasesGrid.innerHTML = list
       .map(
-        (ph) => `
+        (ph, idx) => `
       <li class="phase-item">
         <div>
-          <h4 class="phase-stage">${ph.stage}</h4>
+          <span class="phase-step num" aria-hidden="true">0${idx + 1}</span>
           <p class="phase-threshold num">${ph.threshold}</p>
+          <h4 class="phase-stage">${ph.stage}</h4>
           <span class="phase-feed">${ph.feed}</span>
           <div class="phase-ration num">${ph.ration}</div>
         </div>
@@ -2218,6 +2262,25 @@
       syncLanguageUrl(currentLang);
     });
   });
+
+  // Scroll-triggered editorial reveals (graceful fallback if unsupported)
+  const revealNodes = document.querySelectorAll("[data-reveal]");
+  if ("IntersectionObserver" in window && revealNodes.length) {
+    const revealObs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-revealed");
+            revealObs.unobserve(entry.target);
+          }
+        });
+      },
+      { rootMargin: "0px 0px -48px 0px", threshold: 0.05 }
+    );
+    revealNodes.forEach((el) => revealObs.observe(el));
+  } else {
+    revealNodes.forEach((el) => el.classList.add("is-revealed"));
+  }
 
   // Initial mount: honour ?lang=ar|en so a shared link opens in the sender's language.
   const requestedLang = new URLSearchParams(window.location.search).get("lang");
