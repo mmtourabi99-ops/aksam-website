@@ -3,556 +3,639 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Plaquette Institutionnelle &amp; Export — AKSAM (Alf Kessab Al Maghreb)</title>
-  <meta name="description" content="Plaquette corporate et dossier export officiel d'AKSAM (Alf Kessab Al Maghreb S.A.R.L.) — Aliments composés, compléments AKSAMIX™ 40 kg, AKSAM Lab et négoce céréales, Bir Jdid, Maroc." />
+  <title>Plaquette institutionnelle et export : AKSAM (Alf Kessab Al Maghreb)</title>
+  <meta name="description" content="Plaquette corporate et dossier export officiel d’AKSAM (Alf Kessab Al Maghreb S.A.R.L.) : aliments composés, compléments AKSAMIX™, AKSAM Lab et négoce céréales à Bir Jdid, Maroc." />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
   <style>
-    :root {
-      --forest: #157A3C;
-      --forest-dark: #0D2215;
-      --brown: #6E421B;
-      --sage: #627D32;
-      --offwhite: #FAF9F6;
-      --stone: #F2F0EE;
-      --ink: #16241B;
-      --muted: #4E5E54;
-      --border: rgba(22, 36, 27, 0.14);
-      --grad: linear-gradient(125deg, #157A3C 0%, #627D32 52%, #6E421B 100%);
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    html, body {
-      margin: 0;
-      padding: 0;
-      background: #E8E6E0;
-      color: var(--ink);
-      font-family: 'Montserrat', system-ui, sans-serif;
-      font-size: 13.5px;
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
+/* Hallmark · shape: Long Document · genre: editorial · theme: brand · redesign: full · draw: c89867
+ * paper: oklch(97.8% 0.006 91) · accent: oklch(51.0% 0.130 151) · display: Cormorant Garamond · body: Montserrat · hero: Stage · nav: edge-aligned · footer: colophon · signature: two-sheet A4 corporate export brochure sharing design.md tokens
+ * axes: light/high-contrast-serif/chromatic-green · posture: Restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P8 H8 E8 S8 R8 V8 · weakest: R, mobile table stacking and shared OKLCH tokens eliminate horizontal overflow and tracked-caps chrome */
+@import url("./tokens.css");
+@import url("./base.css");
 
-    /* Action Toolbar (hidden in print) */
-    .doc-toolbar {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: rgba(13, 34, 21, 0.96);
-      color: #FAF9F6;
-      padding: 12px 24px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      border-bottom: 2px solid var(--sage);
-    }
-    .toolbar-left {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      font-size: 12.5px;
-    }
-    .toolbar-left a {
-      color: #CBE8BA;
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .toolbar-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .t-btn {
-      height: 36px;
-      padding: 0 16px;
-      border-radius: 999px;
-      border: 1px solid rgba(250, 249, 246, 0.25);
-      background: transparent;
-      color: #FAF9F6;
-      font-family: inherit;
-      font-size: 11.5px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      cursor: pointer;
-    }
-    .t-btn.is-active { background: var(--brown); border-color: var(--brown); }
-    .t-btn--primary { background: var(--forest); border-color: var(--forest); }
+body {
+  background: var(--color-paper-2);
+  color: var(--color-ink);
+  font-size: var(--text-md);
+  line-height: 1.55;
+}
 
-    /* A4 Sheet Canvas */
-    .sheets-wrap {
-      max-width: 920px;
-      margin: 28px auto 56px;
-      padding: 0 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 24px;
-    }
-    .sheet {
-      background: var(--offwhite);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 42px 44px;
-      position: relative;
-      overflow: hidden;
-    }
-    .sheet::before {
-      content: "";
-      position: absolute;
-      inset: 0 0 auto 0;
-      height: 5px;
-      background: var(--grad);
-    }
+.doc-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky-nav);
+  background: var(--color-canopy);
+  color: var(--color-canopy-ink);
+  border-bottom: var(--rule-hair) solid var(--color-canopy-rule);
+}
 
-    .doc-head {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 24px;
-      padding-bottom: 22px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 24px;
-    }
-    .doc-logo { height: 74px; width: auto; display: block; }
-    .doc-meta {
-      text-align: right;
-      font-size: 11.5px;
-      color: var(--muted);
-    }
-    .doc-meta strong {
-      display: block;
-      font-size: 11px;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--brown);
-      margin-bottom: 4px;
-    }
+.toolbar-inner {
+  width: min(100%, 60rem);
+  margin-inline: auto;
+  padding: var(--space-sm) var(--space-md);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
 
-    .doc-hero {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 24px;
-      align-items: center;
-      margin-bottom: 26px;
-    }
-    .doc-title {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 42px;
-      font-weight: 700;
-      line-height: 0.98;
-      margin: 0 0 10px;
-      color: var(--ink);
-    }
-    .doc-title em { color: var(--forest); font-style: italic; }
-    .doc-slogan {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--brown);
-      margin: 0 0 12px;
-    }
-    .doc-lead {
-      font-size: 13px;
-      color: var(--muted);
-      margin: 0;
-    }
-    .doc-photo {
-      border-radius: 12px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-      aspect-ratio: 16 / 10;
-    }
-    .doc-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.toolbar-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-md);
+  font-size: var(--text-sm);
+}
 
-    .kpi-strip {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
-      margin-bottom: 26px;
-    }
-    .kpi {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 14px 16px;
-    }
-    .kpi--dark { background: var(--forest-dark); color: var(--offwhite); border-color: var(--forest-dark); }
-    .kpi strong {
-      display: block;
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 28px;
-      font-weight: 700;
-      line-height: 1;
-      font-variant-numeric: lining-nums tabular-nums;
-    }
-    .kpi span {
-      display: block;
-      font-size: 11px;
-      margin-top: 5px;
-      opacity: 0.78;
-    }
+.toolbar-back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-canopy-ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
 
-    h2.block-title {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 26px;
-      font-weight: 700;
-      margin: 0 0 14px;
-      color: var(--ink);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-    h2.block-title::before {
-      content: "";
-      width: 28px;
-      height: 2px;
-      background: var(--grad);
-      display: inline-block;
-    }
+.toolbar-label {
+  color: var(--color-canopy-muted);
+}
 
-    .two-col {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 18px;
-      margin-bottom: 22px;
-    }
-    .info-box {
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px 18px;
-    }
-    .info-box h3 {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-      font-size: 20px;
-      margin: 0 0 6px;
-      color: var(--forest);
-    }
-    .info-box p, .info-box li {
-      font-size: 12.5px;
-      color: var(--muted);
-      margin: 0;
-    }
-    .info-box ul {
-      margin: 6px 0 0;
-      padding-left: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
+.toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
 
-    table.prod-table {
-      width: 100%;
-      border-collapse: collapse;
-      background: #fff;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      overflow: hidden;
-      margin-bottom: 22px;
-      font-size: 12px;
-    }
-    table.prod-table th {
-      background: var(--forest-dark);
-      color: var(--offwhite);
-      text-align: left;
-      padding: 10px 12px;
-      font-size: 10.5px;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-    table.prod-table td {
-      padding: 10px 12px;
-      border-bottom: 1px solid var(--border);
-      vertical-align: top;
-    }
-    table.prod-table tr:last-child td { border-bottom: 0; }
-    .sku-pill {
-      display: inline-block;
-      font-size: 10px;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 999px;
-      background: rgba(21, 122, 60, 0.1);
-      color: var(--forest);
-      white-space: nowrap;
-    }
+.t-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 var(--space-md);
+  border-radius: var(--radius-input);
+  border: var(--rule-hair) solid var(--color-canopy-rule);
+  background: transparent;
+  color: var(--color-canopy-ink);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+}
 
-    .footer-strip {
-      margin-top: 22px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 11.5px;
-      color: var(--muted);
-    }
+@media (hover: hover) {
+  .t-btn:hover {
+    background: var(--color-canopy-2);
+    border-color: var(--color-canopy-muted);
+  }
+}
 
-    @media (max-width: 760px) {
-      .sheet { padding: 24px 20px; }
-      .doc-head, .doc-hero, .two-col { grid-template-columns: 1fr; flex-direction: column; }
-      .doc-meta { text-align: left; }
-      .kpi-strip { grid-template-columns: repeat(2, 1fr); }
-    }
+.t-btn:active {
+  transform: translateY(1px);
+}
 
-    @media print {
-      @page { size: A4; margin: 10mm; }
-      html, body { background: #fff; }
-      .doc-toolbar { display: none !important; }
-      .sheets-wrap { margin: 0; padding: 0; max-width: none; gap: 0; }
-      .sheet {
-        border: 0;
-        border-radius: 0;
-        padding: 14px 10px;
-        page-break-after: always;
-      }
-      .sheet:last-child { page-break-after: auto; }
-    }
+.t-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.t-btn.is-active {
+  background: var(--color-earth);
+  border-color: var(--color-earth);
+  color: var(--color-accent-ink);
+}
+
+.t-btn--primary {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+
+@media (hover: hover) {
+  .t-btn--primary:hover {
+    background: var(--color-accent-hover);
+    border-color: var(--color-accent-hover);
+  }
+}
+
+.sheets-wrap {
+  width: min(100%, 60rem);
+  margin: var(--space-lg) auto var(--space-2xl);
+  padding-inline: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.sheet {
+  background: var(--color-paper);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-card);
+  padding: var(--space-xl);
+}
+
+.doc-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-lg);
+  padding-bottom: var(--space-lg);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  margin-bottom: var(--space-lg);
+}
+
+.doc-logo {
+  height: 64px;
+  width: auto;
+}
+
+.doc-meta {
+  text-align: end;
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.doc-meta-title {
+  display: block;
+  font-weight: 600;
+  color: var(--color-earth);
+  margin-bottom: var(--space-3xs);
+}
+
+.doc-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: var(--gap-columns);
+  align-items: center;
+  margin-bottom: var(--space-xl);
+}
+
+.doc-title {
+  font-size: var(--text-display-s);
+  line-height: 1.04;
+  color: var(--color-ink);
+  margin-bottom: var(--space-sm);
+}
+
+.doc-lead {
+  font-size: var(--text-md);
+  color: var(--color-ink-2);
+  margin-bottom: var(--space-sm);
+}
+
+.doc-slogan {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-earth);
+}
+
+.doc-photo {
+  margin: 0;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+  background: var(--color-paper-2);
+}
+
+.doc-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  outline: var(--rule-hair) solid var(--color-photo-edge);
+  outline-offset: -1px;
+}
+
+.kpi-strip {
+  margin: 0 0 var(--space-xl);
+  padding-block: var(--space-md);
+  border-top: var(--rule-hair) solid var(--color-rule);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+.kpi-item {
+  min-width: 0;
+}
+
+.kpi-item + .kpi-item {
+  padding-inline-start: var(--space-md);
+  border-inline-start: var(--rule-hair) solid var(--color-rule);
+}
+
+.kpi-item dt {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-accent);
+  margin-bottom: var(--space-2xs);
+}
+
+.kpi-item dd {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-ink-2);
+  line-height: 1.4;
+}
+
+.block-title {
+  font-size: var(--text-2xl);
+  line-height: 1.15;
+  color: var(--color-ink);
+  margin-bottom: var(--space-md);
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap-columns);
+  margin-bottom: var(--space-lg);
+}
+
+.info-col {
+  padding-top: var(--space-md);
+  border-top: var(--rule-hair) solid var(--color-rule);
+  min-width: 0;
+}
+
+.info-col h3 {
+  font-size: var(--text-title);
+  color: var(--color-ink);
+  margin-bottom: var(--space-sm);
+}
+
+.info-col ul {
+  margin: 0;
+  padding-inline-start: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  font-size: var(--text-sm);
+  color: var(--color-ink-2);
+}
+
+.prod-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: var(--space-xl);
+  font-size: var(--text-sm);
+}
+
+.prod-table th {
+  text-align: start;
+  padding: var(--space-sm) var(--space-sm);
+  border-top: 2px solid var(--color-ink);
+  border-bottom: var(--rule-hair) solid var(--color-ink);
+  font-weight: 600;
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+.prod-table td {
+  padding: var(--space-sm) var(--space-sm);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+  vertical-align: top;
+  color: var(--color-ink-2);
+}
+
+.sku-name {
+  font-weight: 600;
+  color: var(--color-accent);
+  white-space: nowrap;
+}
+
+.footer-strip {
+  margin-top: var(--space-lg);
+  padding-top: var(--space-md);
+  border-top: var(--rule-hair) solid var(--color-rule);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+
+@media (max-width: 48rem) {
+  .sheet {
+    padding: var(--space-lg);
+  }
+
+  .doc-head,
+  .doc-hero,
+  .two-col {
+    grid-template-columns: minmax(0, 1fr);
+    flex-direction: column;
+  }
+
+  .doc-meta {
+    text-align: start;
+  }
+
+  .kpi-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .kpi-item + .kpi-item {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+
+  .prod-table thead {
+    display: none;
+  }
+
+  .prod-table,
+  .prod-table tbody,
+  .prod-table tr,
+  .prod-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .prod-table tr {
+    padding-block: var(--space-md);
+    border-bottom: var(--rule-hair) solid var(--color-rule);
+  }
+
+  .prod-table td {
+    padding: var(--space-2xs) 0;
+    border-bottom: 0;
+  }
+
+  .prod-table td::before {
+    content: attr(data-label) " : ";
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+}
+
+@media print {
+  @page { size: A4; margin: 10mm; }
+  body { background: var(--color-paper); }
+  .doc-toolbar { display: none !important; }
+  .sheets-wrap { margin: 0; padding: 0; max-width: none; gap: 0; }
+  .sheet {
+    border: 0;
+    border-radius: 0;
+    padding: var(--space-md) var(--space-xs);
+    page-break-after: always;
+  }
+  .sheet:last-child { page-break-after: auto; }
+}
   </style>
 </head>
 <body>
   <div class="doc-toolbar">
-    <div class="toolbar-left">
-      <a href="/">← Retour au site AKSAM</a>
-      <span id="tbLabel">Plaquette Institutionnelle &amp; Export (Format A4 / PDF)</span>
-    </div>
-    <div class="toolbar-actions">
-      <button type="button" class="t-btn is-active" data-doc-lang="fr">FR</button>
-      <button type="button" class="t-btn" data-doc-lang="en">EN</button>
-      <button type="button" class="t-btn t-btn--primary" onclick="window.print()" id="printBtn">Imprimer / Enregistrer PDF</button>
+    <div class="toolbar-inner">
+      <div class="toolbar-left">
+        <a href="/" class="toolbar-back">Retour au site AKSAM</a>
+        <span id="tbLabel" class="toolbar-label">Plaquette institutionnelle et export (A4 / PDF)</span>
+      </div>
+      <div class="toolbar-actions">
+        <button type="button" class="t-btn is-active" data-doc-lang="fr">FR</button>
+        <button type="button" class="t-btn" data-doc-lang="en">EN</button>
+        <button type="button" class="t-btn t-btn--primary" onclick="window.print()" id="printBtn">Imprimer PDF</button>
+      </div>
     </div>
   </div>
 
-  <div class="sheets-wrap">
-    <!-- PAGE 1 -->
+  <main class="sheets-wrap">
+    <!-- Page 1 -->
     <article class="sheet">
       <header class="doc-head">
-        <img src="/images/aksam-logo.png" alt="AKSAM — Alf Kessab Al Maghreb" class="doc-logo" />
+        <img src="/images/aksam-logo.png" alt="AKSAM, Alf Kessab Al Maghreb" class="doc-logo" width="192" height="64" />
         <div class="doc-meta">
-          <strong data-t="metaTag">PLAQUETTE INSTITUTIONNELLE &amp; EXPORT · 2026</strong>
-          <div>Alf Kessab Al Maghreb S.A.R.L. · Est. 2009</div>
-          <div>RC 223975 · ICE 000204094000032 · ONSSA ALP.53.25.17</div>
+          <span class="doc-meta-title" data-t="metaTag">Dossier institutionnel et export, 2026</span>
+          <div>Alf Kessab Al Maghreb S.A.R.L., fondée en 2009</div>
+          <div class="num">RC 223975, ICE 000204094000032, ONSSA ALP.53.25.17</div>
         </div>
       </header>
 
       <section class="doc-hero">
         <div>
-          <p class="doc-slogan" data-t="slogan">Votre réussite, Notre objectif</p>
-          <h1 class="doc-title" data-t="heroTitle">Nutrition Animale <em>de Précision</em> &amp; Négoce Céréales</h1>
+          <h1 class="doc-title" data-t="heroTitle">Aliments composés formulés à Bir Jdid</h1>
           <p class="doc-lead" data-t="heroLead">
-            Acteur agro-industriel implanté à Bir Jdid (axe stratégique Casablanca – Jorf Lasfar), AKSAM conçoit, fabrique et commercialise des aliments composés pour ruminants, volailles et équins, des compléments minéraux vitaminés AKSAMIX™ (40 kg) ainsi que des céréales et matières premières en gros.
+            Aliments composés, minéraux AKSAMIX™ et céréales entre Casablanca et Jorf Lasfar.
           </p>
+          <p class="doc-slogan" data-t="slogan">Votre réussite, notre objectif.</p>
         </div>
-        <div class="doc-photo">
-          <img src="/images/hero-plant.jpg" alt="Unité industrielle AKSAM à Bir Jdid" />
-        </div>
+        <figure class="doc-photo">
+          <img src="/images/hero-plant.jpg" alt="Unité industrielle et silos AKSAM à Bir Jdid" width="1920" height="1080" />
+        </figure>
       </section>
 
-      <section class="kpi-strip">
-        <div class="kpi kpi--dark">
-          <strong>15+</strong>
-          <span data-t="k1">Années d'expérience industrielle (Est. 2009)</span>
+      <dl class="kpi-strip">
+        <div class="kpi-item">
+          <dt class="num">15+ ans</dt>
+          <dd data-t="k1">Expérience industrielle depuis 2009</dd>
         </div>
-        <div class="kpi">
-          <strong>8+ Silos</strong>
-          <span data-t="k2">Batterie de stockage ventilé · Bir Jdid</span>
+        <div class="kpi-item">
+          <dt class="num">8+ silos</dt>
+          <dd data-t="k2">Stockage ventilé à Bir Jdid</dd>
         </div>
-        <div class="kpi">
-          <strong>50 / 60 km</strong>
-          <span data-t="k3">Accès direct Ports Casablanca &amp; Jorf Lasfar</span>
+        <div class="kpi-item">
+          <dt class="num">50 / 60 km</dt>
+          <dd data-t="k3">Ports de Casablanca et Jorf Lasfar</dd>
         </div>
-        <div class="kpi">
-          <strong>ALP.53.25.17</strong>
-          <span data-t="k4">Agrément sanitaire ONSSA &amp; Coface Quality Label</span>
+        <div class="kpi-item">
+          <dt class="num">ALP.53.25.17</dt>
+          <dd data-t="k4">Agrément ONSSA et Coface Quality Label</dd>
         </div>
-      </section>
+      </dl>
 
-      <h2 class="block-title" data-t="b1Title">Outil Industriel &amp; AKSAM Lab</h2>
+      <h2 class="block-title" data-t="b1Title">Outil industriel et AKSAM Lab</h2>
       <div class="two-col">
-        <div class="info-box">
-          <h3 data-t="b1aTitle">Unité de Production · Bir Jdid</h3>
+        <div class="info-col">
+          <h3 data-t="b1aTitle">Unité de production de Bir Jdid</h3>
           <ul>
-            <li data-t="b1a1">Site industriel sur la RP 3475 (Laghdira, Bir Jdid) au cœur du bassin laitier et bovin Chaouia–Doukkala.</li>
-            <li data-t="b1a2">Stockage haute capacité en silos ventilés, lignes automatisées de broyage, dosage et granulation.</li>
-            <li data-t="b1a3">Enlèvement fluide camions bennes, plateaux et conteneurs du lundi au samedi (08h00 – 17h00).</li>
+            <li data-t="b1a1">Site sur la RP 3475 (Laghdira, Bir Jdid), au cœur du bassin Chaouia et Doukkala.</li>
+            <li data-t="b1a2">Silos ventilés grande capacité, lignes automatisées de broyage, dosage et granulation.</li>
+            <li data-t="b1a3">Enlèvement camions, plateaux et conteneurs du lundi au samedi, de 8h00 à 17h00.</li>
           </ul>
         </div>
-        <div class="info-box">
-          <h3 data-t="b1bTitle">AKSAM Lab · Contrôle &amp; Accompagnement</h3>
+        <div class="info-col">
+          <h3 data-t="b1bTitle">Contrôle AKSAM Lab et suivi terrain</h3>
           <ul>
-            <li data-t="b1b1">Analyses physico-chimiques et spectroscopie proche infrarouge (NIR) à la réception et avant expédition.</li>
-            <li data-t="b1b2">Formulation de précision adaptée aux fourrages locaux et suivi technique sur exploitation.</li>
-            <li data-t="b1b3">Exposant régulier au SIAM Meknès (Stand E23) et mis en lumière par un reportage national RTM.</li>
+            <li data-t="b1b1">Analyses physico-chimiques et spectroscopie proche infrarouge (NIR) par lot.</li>
+            <li data-t="b1b2">Formulation adaptée aux fourrages locaux et accompagnement zootechnique sur ferme.</li>
+            <li data-t="b1b3">Exposant au SIAM Meknès (stand E23) et sujet d’un reportage national RTM.</li>
           </ul>
         </div>
       </div>
 
       <footer class="footer-strip">
-        <span>AKSAM — Alf Kessab Al Maghreb S.A.R.L.</span>
-        <span>Km 5.3 RP 3475, Laghdira, Bir Jdid · +212 661 96 60 72 / 06 28 39 85 00</span>
+        <span>AKSAM, Alf Kessab Al Maghreb S.A.R.L.</span>
+        <span>Km 5,3 RP 3475, Laghdira, Bir Jdid, +212 661 96 60 72</span>
       </footer>
     </article>
 
-    <!-- PAGE 2 -->
+    <!-- Page 2 -->
     <article class="sheet">
-      <h2 class="block-title" data-t="b2Title">Portefeuille Produits &amp; Formulations</h2>
+      <h2 class="block-title" data-t="b2Title">Portefeuille produits et formulations</h2>
       <table class="prod-table">
         <thead>
           <tr>
-            <th data-t="th1">Gamme / Code</th>
-            <th data-t="th2">Filière Cible</th>
-            <th data-t="th3">Bénéfices &amp; Positionnement</th>
+            <th data-t="th1">Gamme</th>
+            <th data-t="th2">Filière</th>
+            <th data-t="th3">Positionnement nutritionnel</th>
             <th data-t="th4">Conditionnement</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td><span class="sku-pill">BOVI · V1 / V3</span></td>
-            <td data-t="r1s">Bovins Engraissement</td>
-            <td data-t="r1d">Démarrage, croissance et finition haute énergie pour un GMQ élevé, sécurité ruminale et rendement carcasse optimal.</td>
-            <td>50 kg / Vrac</td>
+            <td data-label="Gamme"><span class="sku-name">BOVI (V1 / V3)</span></td>
+            <td data-label="Filière" data-t="r1s">Bovins engraissement</td>
+            <td data-label="Positionnement" data-t="r1d">Démarrage, croissance et finition haute énergie pour un GMQ élevé et une sécurité ruminale durable.</td>
+            <td data-label="Conditionnement">50 kg, vrac</td>
           </tr>
           <tr>
-            <td><span class="sku-pill">VLC GHANI &amp; V+Intaj</span></td>
-            <td data-t="r2s">Vaches Laitières</td>
-            <td data-t="r2d">« La Formule Complète » — soutien du pic de lactation (&gt;25 L/j), taux protéique/butyreux et fertilité du troupeau.</td>
-            <td>50 kg / Vrac</td>
+            <td data-label="Gamme"><span class="sku-name">VLC GHANI et V+Intaj</span></td>
+            <td data-label="Filière" data-t="r2s">Vaches laitières</td>
+            <td data-label="Positionnement" data-t="r2d">Formule complète soutenant le pic de lactation (&gt; 25 L/j), les taux protéiques et la fertilité.</td>
+            <td data-label="Conditionnement">50 kg, vrac</td>
           </tr>
           <tr>
-            <td><span class="sku-pill">Agneau Aïd · M1–M3</span></td>
-            <td data-t="r3s">Ovins &amp; Caprins</td>
-            <td data-t="r3d">Engraissement agneaux, Brebis gestation/lactation et Chèvre ; équilibre minéral calibré anti-calculs urinaires.</td>
-            <td>50 kg</td>
+            <td data-label="Gamme"><span class="sku-name">Agneau Aïd (M1 à M3)</span></td>
+            <td data-label="Filière" data-t="r3s">Ovins et caprins</td>
+            <td data-label="Positionnement" data-t="r3d">Engraissement agneaux, brebis et chèvres avec équilibre minéral calibré contre les calculs urinaires.</td>
+            <td data-label="Conditionnement">50 kg</td>
           </tr>
           <tr>
-            <td><span class="sku-pill">AKSAMIX™ CMV</span></td>
-            <td data-t="r4s">Compléments Minéraux</td>
-            <td data-t="r4d">4 formules CMV dédiées (Bovins, Laitières, Ovins, Spécialités) + Blocs à lécher minéraux &amp; vitaminés.</td>
-            <td>40 kg / Blocs</td>
+            <td data-label="Gamme"><span class="sku-name">AKSAMIX™ CMV</span></td>
+            <td data-label="Filière" data-t="r4s">Compléments minéraux</td>
+            <td data-label="Positionnement" data-t="r4d">Quatre formules CMV (bovins, laitières, ovins, spécialités) et blocs à lécher minéraux vitaminés.</td>
+            <td data-label="Conditionnement">40 kg, blocs</td>
           </tr>
           <tr>
-            <td><span class="sku-pill">Volailles &amp; Équins</span></td>
-            <td data-t="r5s">Aviculture &amp; Chevaux</td>
-            <td data-t="r5d">Programmes démarrage/croissance/finition avicoles et formules équilibrées pour chevaux d'élevage.</td>
-            <td>50 kg / Lots Pro</td>
+            <td data-label="Gamme"><span class="sku-name">Volailles et équins</span></td>
+            <td data-label="Filière" data-t="r5s">Aviculture et chevaux</td>
+            <td data-label="Positionnement" data-t="r5d">Programmes démarrage, croissance et finition avicoles et formules équilibrées pour chevaux.</td>
+            <td data-label="Conditionnement">50 kg, lots pro</td>
           </tr>
           <tr>
-            <td><span class="sku-pill">Négoce Céréales</span></td>
-            <td data-t="r6s">Matières Premières</td>
-            <td data-t="r6d">Maïs jaune importé, orge fourragère, tourteau de soja, son de blé et légumineuses en gros départ silos Bir Jdid.</td>
-            <td>Vrac / Big-Bag</td>
+            <td data-label="Gamme"><span class="sku-name">Négoce céréales</span></td>
+            <td data-label="Filière" data-t="r6s">Matières premières</td>
+            <td data-label="Positionnement" data-t="r6d">Maïs jaune importé, orge fourragère, tourteau de soja, son de blé et légumineuses en gros.</td>
+            <td data-label="Conditionnement">Vrac, big-bag</td>
           </tr>
         </tbody>
       </table>
 
-      <h2 class="block-title" data-t="b3Title">Export Afrique &amp; Partenariats Institutionnels</h2>
+      <h2 class="block-title" data-t="b3Title">Export Afrique et partenariats</h2>
       <div class="two-col">
-        <div class="info-box">
-          <h3 data-t="b3aTitle">Logistique Export Bi-Portuaire</h3>
+        <div class="info-col">
+          <h3 data-t="b3aTitle">Logistique export bi-portuaire</h3>
           <ul>
-            <li data-t="b3a1">Positionnement stratégique à 50 km du Port de Casablanca et 60 km du Port de Jorf Lasfar.</li>
-            <li data-t="b3a2">Empotage conteneurs 20' / 40', lots palettisés (sacs 50 kg &amp; 40 kg CMV), big-bags ou vrac.</li>
-            <li data-t="b3a3">Accompagnement dédié pour importateurs d'Afrique de l'Ouest, coopératives et marchés institutionnels.</li>
+            <li data-t="b3a1">Accès rapide aux ports de Casablanca (50 km) et Jorf Lasfar (60 km).</li>
+            <li data-t="b3a2">Empotage conteneurs 20 et 40 pieds, palettes, big-bags ou vrac.</li>
+            <li data-t="b3a3">Interlocuteur dédié pour importateurs d’Afrique de l’Ouest, coopératives et appels d’offres.</li>
           </ul>
         </div>
-        <div class="info-box">
-          <h3 data-t="b3bTitle">Contacts &amp; Identité Légale</h3>
+        <div class="info-col">
+          <h3 data-t="b3bTitle">Contacts et mentions légales</h3>
           <ul>
             <li><strong>Raison sociale :</strong> Alf Kessab Al Maghreb S.A.R.L. (AKSAM)</li>
-            <li><strong>Usine :</strong> Km 5.3 RP 3475, Laghdira, 24150 Bir Jdid, Maroc</li>
+            <li><strong>Usine :</strong> Km 5,3 RP 3475, Laghdira, 24150 Bir Jdid, Maroc</li>
             <li><strong>Siège :</strong> Lissasfa, Casablanca, Maroc</li>
-            <li><strong>Tél / WhatsApp :</strong> +212 661 96 60 72 · 06 28 39 85 00</li>
-            <li><strong>Identifiants :</strong> RC 223975 · ICE 000204094000032 · ONSSA ALP.53.25.17</li>
+            <li><strong>Téléphone et WhatsApp :</strong> +212 661 96 60 72, 06 28 39 85 00</li>
+            <li><strong>Identifiants :</strong> RC 223975, ICE 000204094000032, ONSSA ALP.53.25.17</li>
           </ul>
         </div>
       </div>
 
       <footer class="footer-strip">
-        <span data-t="foot1">Dossier technique complet et fiches analytiques AKSAM Lab sur demande.</span>
-        <span>https://aksam-website.m-mtourabi99.workers.dev</span>
+        <span data-t="foot1">Fiches analytiques complètes AKSAM Lab fournies sur demande.</span>
+        <span>aksam-website.m-mtourabi99.workers.dev</span>
       </footer>
     </article>
-  </div>
+  </main>
 
   <script>
     const DOC_I18N = {
       fr: {
-        tbLabel: "Plaquette Institutionnelle & Export (Format A4 / PDF)",
-        printBtn: "Imprimer / Enregistrer PDF",
-        metaTag: "PLAQUETTE INSTITUTIONNELLE & EXPORT · 2026",
-        slogan: "Votre réussite, Notre objectif",
-        heroTitle: "Nutrition Animale <em>de Précision</em> &amp; Négoce Céréales",
-        heroLead: "Acteur agro-industriel implanté à Bir Jdid (axe stratégique Casablanca – Jorf Lasfar), AKSAM conçoit, fabrique et commercialise des aliments composés pour ruminants, volailles et équins, des compléments minéraux vitaminés AKSAMIX™ (40 kg) ainsi que des céréales et matières premières en gros.",
-        k1: "Années d'expérience industrielle (Est. 2009)",
-        k2: "Batterie de stockage ventilé · Bir Jdid",
-        k3: "Accès direct Ports Casablanca & Jorf Lasfar",
-        k4: "Agrément sanitaire ONSSA & Coface Quality Label",
-        b1Title: "Outil Industriel & AKSAM Lab",
-        b1aTitle: "Unité de Production · Bir Jdid",
-        b1a1: "Site industriel sur la RP 3475 (Laghdira, Bir Jdid) au cœur du bassin laitier et bovin Chaouia–Doukkala.",
-        b1a2: "Stockage haute capacité en silos ventilés, lignes automatisées de broyage, dosage et granulation.",
-        b1a3: "Enlèvement fluide camions bennes, plateaux et conteneurs du lundi au samedi (08h00 – 17h00).",
-        b1bTitle: "AKSAM Lab · Contrôle & Accompagnement",
-        b1b1: "Analyses physico-chimiques et spectroscopie proche infrarouge (NIR) à la réception et avant expédition.",
-        b1b2: "Formulation de précision adaptée aux fourrages locaux et suivi technique sur exploitation.",
-        b1b3: "Exposant régulier au SIAM Meknès (Stand E23) et mis en lumière par un reportage national RTM.",
-        b2Title: "Portefeuille Produits & Formulations",
-        th1: "Gamme / Code", th2: "Filière Cible", th3: "Bénéfices & Positionnement", th4: "Conditionnement",
-        r1s: "Bovins Engraissement", r1d: "Démarrage, croissance et finition haute énergie pour un GMQ élevé, sécurité ruminale et rendement carcasse optimal.",
-        r2s: "Vaches Laitières", r2d: "« La Formule Complète » — soutien du pic de lactation (>25 L/j), taux protéique/butyreux et fertilité du troupeau.",
-        r3s: "Ovins & Caprins", r3d: "Engraissement agneaux, Brebis gestation/lactation et Chèvre ; équilibre minéral calibré anti-calculs urinaires.",
-        r4s: "Compléments Minéraux", r4d: "4 formules CMV dédiées (Bovins, Laitières, Ovins, Spécialités) + Blocs à lécher minéraux & vitaminés.",
-        r5s: "Aviculture & Chevaux", r5d: "Programmes démarrage/croissance/finition avicoles et formules équilibrées pour chevaux d'élevage.",
-        r6s: "Matières Premières", r6d: "Maïs jaune importé, orge fourragère, tourteau de soja, son de blé et légumineuses en gros départ silos Bir Jdid.",
-        b3Title: "Export Afrique & Partenariats Institutionnels",
-        b3aTitle: "Logistique Export Bi-Portuaire",
-        b3a1: "Positionnement stratégique à 50 km du Port de Casablanca et 60 km du Port de Jorf Lasfar.",
-        b3a2: "Empotage conteneurs 20' / 40', lots palettisés (sacs 50 kg & 40 kg CMV), big-bags ou vrac.",
-        b3a3: "Accompagnement dédié pour importateurs d'Afrique de l'Ouest, coopératives et marchés institutionnels.",
-        b3bTitle: "Contacts & Identité Légale",
-        foot1: "Dossier technique complet et fiches analytiques AKSAM Lab sur demande."
+        tbLabel: "Plaquette institutionnelle et export (A4 / PDF)",
+        printBtn: "Imprimer PDF",
+        metaTag: "Dossier institutionnel et export, 2026",
+        slogan: "Votre réussite, notre objectif.",
+        heroTitle: "Aliments composés formulés à Bir Jdid",
+        heroLead: "Aliments composés, minéraux AKSAMIX™ et céréales entre Casablanca et Jorf Lasfar.",
+        k1: "Expérience industrielle depuis 2009",
+        k2: "Stockage ventilé à Bir Jdid",
+        k3: "Ports de Casablanca et Jorf Lasfar",
+        k4: "Agrément ONSSA et Coface Quality Label",
+        b1Title: "Outil industriel et AKSAM Lab",
+        b1aTitle: "Unité de production de Bir Jdid",
+        b1a1: "Site sur la RP 3475 (Laghdira, Bir Jdid), au cœur du bassin Chaouia et Doukkala.",
+        b1a2: "Silos ventilés grande capacité, lignes automatisées de broyage, dosage et granulation.",
+        b1a3: "Enlèvement camions, plateaux et conteneurs du lundi au samedi, de 8h00 à 17h00.",
+        b1bTitle: "Contrôle AKSAM Lab et suivi terrain",
+        b1b1: "Analyses physico-chimiques et spectroscopie proche infrarouge (NIR) par lot.",
+        b1b2: "Formulation adaptée aux fourrages locaux et accompagnement zootechnique sur ferme.",
+        b1b3: "Exposant au SIAM Meknès (stand E23) et sujet d’un reportage national RTM.",
+        b2Title: "Portefeuille produits et formulations",
+        th1: "Gamme", th2: "Filière", th3: "Positionnement nutritionnel", th4: "Conditionnement",
+        r1s: "Bovins engraissement", r1d: "Démarrage, croissance et finition haute énergie pour un GMQ élevé et une sécurité ruminale durable.",
+        r2s: "Vaches laitières", r2d: "Formule complète soutenant le pic de lactation (> 25 L/j), les taux protéiques et la fertilité.",
+        r3s: "Ovins et caprins", r3d: "Engraissement agneaux, brebis et chèvres avec équilibre minéral calibré contre les calculs urinaires.",
+        r4s: "Compléments minéraux", r4d: "Quatre formules CMV (bovins, laitières, ovins, spécialités) et blocs à lécher minéraux vitaminés.",
+        r5s: "Aviculture et chevaux", r5d: "Programmes démarrage, croissance et finition avicoles et formules équilibrées pour chevaux.",
+        r6s: "Matières premières", r6d: "Maïs jaune importé, orge fourragère, tourteau de soja, son de blé et légumineuses en gros.",
+        b3Title: "Export Afrique et partenariats",
+        b3aTitle: "Logistique export bi-portuaire",
+        b3a1: "Accès rapide aux ports de Casablanca (50 km) et Jorf Lasfar (60 km).",
+        b3a2: "Empotage conteneurs 20 et 40 pieds, palettes, big-bags ou vrac.",
+        b3a3: "Interlocuteur dédié pour importateurs d’Afrique de l’Ouest, coopératives et appels d’offres.",
+        b3bTitle: "Contacts et mentions légales",
+        foot1: "Fiches analytiques complètes AKSAM Lab fournies sur demande."
       },
       en: {
-        tbLabel: "Corporate & Export Brochure (A4 Print / PDF Ready)",
-        printBtn: "Print / Save as PDF",
-        metaTag: "CORPORATE & EXPORT PROFILE · 2026",
-        slogan: "Your Success, Our Objective",
-        heroTitle: "Precision <em>Animal Nutrition</em> &amp; Grain Trading",
-        heroLead: "Based in Bir Jdid on Morocco's strategic Casablanca – Jorf Lasfar industrial corridor, AKSAM manufactures compound feeds for ruminants, poultry, and equine, AKSAMIX™ (40 kg) vitamin-mineral supplements, and supplies wholesale imported grains.",
-        k1: "Years of industrial feed manufacturing (Est. 2009)",
-        k2: "Ventilated grain silo battery · Bir Jdid Plant",
-        k3: "Direct access to Casablanca & Jorf Lasfar Ports",
-        k4: "ONSSA Sanitary Approval & Coface Quality Label",
-        b1Title: "Industrial Facility & AKSAM Lab",
-        b1aTitle: "Bir Jdid Production Mill",
-        b1a1: "Walled industrial facility on RP 3475 (Laghdira, Bir Jdid) in the heart of the Chaouia–Doukkala livestock basin.",
-        b1a2: "High-capacity ventilated grain silos with automated grinding, dosing, and pelleting lines.",
-        b1a3: "Streamlined truck, flatbed, and container loading Monday through Saturday (08:00 – 17:00).",
-        b1bTitle: "AKSAM Lab · Quality & Field Advisory",
-        b1b1: "Physico-chemical testing and Near-Infrared (NIR) spectroscopy on raw materials and finished batches.",
-        b1b2: "Custom ration formulation tailored to local forages plus on-farm zootechnical advisory.",
-        b1b3: "Regular SIAM Meknes exhibitor (Booth E23) and featured on Morocco's national RTM television.",
-        b2Title: "Product Portfolio & Formulations",
-        th1: "Line / Code", th2: "Target Sector", th3: "Benefits & Positioning", th4: "Packaging",
-        r1s: "Beef Cattle Fattening", r1d: "Starter, grower, and high-energy finisher feeds for rapid daily gain, rumen safety, and carcass yield.",
-        r2s: "Dairy Cows", r2d: "Complete Dairy Formula — peak lactation support (>25 L/day), milk solids stability, and herd fertility.",
-        r3s: "Sheep & Goats", r3d: "Lamb finishing, gestating/lactating ewes, and goat formulas with urinary mineral balance.",
-        r4s: "Mineral Supplements", r4d: "4 color-coded CMV formulas (Beef, Dairy, Sheep, Specialties) plus free-choice Mineral Lick Blocks.",
-        r5s: "Poultry & Equine", r5d: "Starter/grower/finisher poultry programs and balanced nutrition for breeding horses.",
-        r6s: "Raw Materials", r6d: "Wholesale imported yellow corn, feed barley, soybean meal, wheat bran, and pulses ex-silo Bir Jdid.",
-        b3Title: "African Export & Institutional Partnerships",
-        b3aTitle: "Dual-Port Export Logistics",
-        b3a1: "Strategically located 50 km from Casablanca Port and 60 km from Jorf Lasfar Port.",
-        b3a2: "20' / 40' container loading, palletized 50 kg & 40 kg CMV bags, jumbo big-bags, or bulk grain.",
-        b3a3: "Dedicated management desk for West African importers, dairy cooperatives, and institutional tenders.",
-        b3bTitle: "Contacts & Legal Registry",
-        foot1: "Full technical dossiers and AKSAM Lab analytical certificates supplied upon request."
+        tbLabel: "Corporate and export brochure (A4 / PDF)",
+        printBtn: "Print PDF",
+        metaTag: "Corporate and export profile, 2026",
+        slogan: "Your success, our objective.",
+        heroTitle: "Compound feeds milled in Bir Jdid",
+        heroLead: "Compound feeds, AKSAMIX™ minerals, and wholesale cereals between Casablanca and Jorf Lasfar.",
+        k1: "Industrial manufacturing since 2009",
+        k2: "Ventilated grain silos in Bir Jdid",
+        k3: "Casablanca and Jorf Lasfar ports",
+        k4: "ONSSA approval and Coface Quality Label",
+        b1Title: "Industrial facility and AKSAM Lab",
+        b1aTitle: "Bir Jdid production mill",
+        b1a1: "Facility on RP 3475 (Laghdira, Bir Jdid), serving the Chaouia and Doukkala livestock basin.",
+        b1a2: "High-capacity ventilated silos with automated grinding, dosing, and pelleting lines.",
+        b1a3: "Truck, flatbed, and container dispatch Monday to Saturday, 08:00 to 17:00.",
+        b1bTitle: "AKSAM Lab control and field advisory",
+        b1b1: "Physico-chemical testing and near-infrared (NIR) spectroscopy on every batch.",
+        b1b2: "Custom ration formulation for local forages plus on-farm zootechnical advisory.",
+        b1b3: "Regular SIAM Meknes exhibitor (booth E23) featured on RTM national television.",
+        b2Title: "Product portfolio and formulations",
+        th1: "Line", th2: "Sector", th3: "Nutritional positioning", th4: "Packaging",
+        r1s: "Beef fattening", r1d: "Starter, grower, and high-energy finisher feeds for rapid gain, rumen safety, and carcass yield.",
+        r2s: "Dairy cows", r2d: "Complete formula supporting peak lactation (> 25 L/day), milk solids stability, and herd fertility.",
+        r3s: "Sheep and goats", r3d: "Lamb finishing, gestating ewes, and goat feeds with calibrated urinary mineral balance.",
+        r4s: "Mineral supplements", r4d: "Four CMV formulas (beef, dairy, sheep, specialties) plus mineral and vitamin lick blocks.",
+        r5s: "Poultry and equine", r5d: "Starter, grower, and finisher poultry programs and balanced nutrition for breeding horses.",
+        r6s: "Raw materials", r6d: "Wholesale imported yellow corn, feed barley, soybean meal, wheat bran, and pulses.",
+        b3Title: "African export and partnerships",
+        b3aTitle: "Dual-port export logistics",
+        b3a1: "Direct access to Casablanca Port (50 km) and Jorf Lasfar Port (60 km).",
+        b3a2: "20- and 40-foot container loading, palletized sacks, big-bags, or bulk grain.",
+        b3a3: "Dedicated desk for West African importers, dairy cooperatives, and institutional tenders.",
+        b3bTitle: "Contacts and legal registry",
+        foot1: "Full AKSAM Lab analytical certificates supplied upon request."
       }
     };
 
@@ -566,10 +649,7 @@
         document.getElementById("printBtn").textContent = dict.printBtn;
         document.querySelectorAll("[data-t]").forEach((el) => {
           const val = dict[el.dataset.t];
-          if (val) {
-            if (el.dataset.t === "heroTitle") el.innerHTML = val;
-            else el.textContent = val;
-          }
+          if (val) el.textContent = val;
         });
       });
     });

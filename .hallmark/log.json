@@ -1,0 +1,31 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Catalogue",
+  "theme": "brand",
+  "axes": "light/high-contrast-serif/chromatic-green",
+  "hero": "Stage",
+  "nav": "masthead",
+  "footer": "letter close",
+  "imagery": "photographs, user 9, natural",
+  "photos": [],
+  "entry": "Hero Stage -> Catalogue Grid + Switcher",
+  "fingerprint": "Left-aligned|Asymmetric spans|Hairline|Solid|Tightly cropped|None",
+  "sections": [
+   "Hero (Stage)",
+   "Catalogue (Grid + Switcher)",
+   "AKSAM Lab (Canopy Band + Split + Rows)",
+   "Ration Calculator (Working Control)",
+   "Plant Infrastructure (Split + Proof Ledger)",
+   "Field Gallery (Grid + Lightbox)",
+   "Export & B2B Quote Desk (Rows + Form + FAQ)",
+   "Footer (letter close)"
+  ],
+  "signature": "Bir Jdid grain silos stage into interactive feed catalogue",
+  "waived": [],
+  "prompt": "Moroccan industrial animal feed mill B2B catalogue, ration calculator, brochure, and leads CRM",
+  "date": "2026-12-10"
+ }
+]

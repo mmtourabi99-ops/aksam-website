@@ -1,0 +1,12 @@
+{
+  "scanned": "2026-12-10",
+  "findings": {
+    "fonts": "Cormorant Garamond + Montserrat + Amiri / IBM Plex Sans Arabic (public/index.html:26-29, public/styles.css:50-51)",
+    "palette": "Brand custom properties (#157A3C, #6E421B, #627D32, #FAF9F6, #16241B) in public/styles.css:16-47",
+    "motion": "Custom CSS transitions + IntersectionObserver reveals (public/styles.css:54-55, public/app.js:1439)",
+    "spacing": "Un-tokenized raw px/clamp values across 3 files",
+    "framework": "Static HTML/CSS/JS on Cloudflare Workers Assets + D1 (src/worker.js, wrangler.jsonc)"
+  },
+  "preserve": ["brand palette (#157A3C, #6E421B, #627D32, #FAF9F6)", "Cormorant Garamond + Montserrat + Arabic fonts", "official AKSAM logo & favicon", "all links, forms, calculator logic, trilingual i18n, D1 + Sheets wiring"],
+  "introduce": ["public/tokens.css", "public/base.css", "design.md", "Hallmark editorial Catalogue architecture, gates, and hero discipline"]
+}
