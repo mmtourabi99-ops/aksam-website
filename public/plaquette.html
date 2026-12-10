@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Plaquette institutionnelle et export : AKSAM (Alf Kessab Al Maghreb)</title>
   <meta name="description" content="Plaquette corporate et dossier export officiel d’AKSAM (Alf Kessab Al Maghreb S.A.R.L.) : aliments composés, compléments AKSAMIX™, AKSAM Lab et négoce céréales à Bir Jdid, Maroc." />
+  <meta name="theme-color" content="#F2F3EE" />
   <link rel="canonical" href="https://aksam-website.m-mtourabi99.workers.dev/plaquette" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="AKSAM, Alf Kessab Al Maghreb" />
@@ -21,390 +22,462 @@
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet" />
   <style>
-/* Hallmark · shape: Long Document · genre: editorial · theme: brand · redesign: full · draw: c89867
- * paper: oklch(97.8% 0.006 91) · accent: oklch(51.0% 0.130 151) · display: Cormorant Garamond · body: Montserrat · hero: Stage · nav: edge-aligned · footer: colophon · signature: two-sheet A4 corporate export brochure sharing design.md tokens
- * axes: light/high-contrast-serif/chromatic-green · posture: Restrained · contrast: pass · fold: pass · v2.0.0 */
-/* Hallmark · pre-emit critique: P8 H8 E8 S8 R8 V8 · weakest: R, mobile table stacking and shared OKLCH tokens eliminate horizontal overflow and tracked-caps chrome */
-@import url("./tokens.css");
-@import url("./base.css");
+/* AKSAM /plaquette — unified "sack and tag" system (matches public/site.css) */
+:root {
+  --paper: #f2f3ee;
+  --white: #ffffff;
+  --ink: #13241a;
+  --ink-2: #364339;
+  --muted: #55635a;
+  --line: #cfd4cb;
+  --line-strong: #7b877f;
 
-body {
-  background: var(--color-paper-2);
-  color: var(--color-ink);
-  font-size: var(--text-md);
-  line-height: 1.55;
+  --green: #157a3c;
+  --green-deep: #0f5c2d;
+  --green-soft: #e2eee5;
+
+  --c-bovi: #bf3b30;
+  --c-dairy: #1f6fae;
+  --c-sheep: #e0801f;
+  --c-cmv: #157a3c;
+  --c-aid: #7a2234;
+  --c-grain: #8a7a4e;
+  --stripe: linear-gradient(90deg, var(--c-bovi) 0 20%, var(--c-dairy) 20% 40%, var(--c-sheep) 40% 60%, var(--c-cmv) 60% 80%, var(--c-aid) 80% 100%);
+
+  --focus: #0b4fc2;
+  --font: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius: 2px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+html, body { overflow-x: clip; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1rem;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p, dl, dd, ul { margin: 0; }
+button { font: inherit; color: inherit; cursor: pointer; }
+a { color: inherit; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+::selection { background: var(--green); color: #fff; }
+.num { font-variant-numeric: lining-nums tabular-nums; }
+
+/* ---------------------------------------------------------------- toolbar */
 .doc-toolbar {
   position: sticky;
   top: 0;
-  z-index: var(--z-sticky-nav);
-  background: var(--color-canopy);
-  color: var(--color-canopy-ink);
-  border-bottom: var(--rule-hair) solid var(--color-canopy-rule);
+  z-index: 300;
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
 }
-
+.doc-toolbar::before {
+  content: "";
+  display: block;
+  height: 5px;
+  background: var(--stripe);
+}
 .toolbar-inner {
-  width: min(100%, 60rem);
+  width: min(100%, 960px);
   margin-inline: auto;
-  padding: var(--space-sm) var(--space-md);
+  padding: 10px 24px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-sm);
+  gap: 12px 20px;
 }
-
 .toolbar-left {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-md);
-  font-size: var(--text-sm);
+  gap: 8px 18px;
+  font-size: 0.9rem;
 }
-
 .toolbar-back {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  color: var(--color-canopy-ink);
-  font-weight: 600;
+  font-weight: 700;
+  color: var(--ink);
   text-decoration: underline;
-  text-underline-offset: 0.2em;
 }
-
 .toolbar-label {
-  color: var(--color-canopy-muted);
+  font-stretch: 86%;
+  font-weight: 600;
+  color: var(--muted);
 }
-
 .toolbar-actions {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-xs);
+  gap: 10px;
 }
-
+.lang-group {
+  display: inline-flex;
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
 .t-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  min-width: 44px;
   min-height: 44px;
-  padding: 0 var(--space-md);
-  border-radius: var(--radius-input);
-  border: var(--rule-hair) solid var(--color-canopy-rule);
+  padding: 0 14px;
+  border: 0;
   background: transparent;
-  color: var(--color-canopy-ink);
-  font-size: var(--text-sm);
+  color: var(--ink);
+  font-size: 0.88rem;
   font-weight: 600;
   white-space: nowrap;
-  cursor: pointer;
-  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out);
 }
-
+.lang-group .t-btn + .t-btn {
+  border-inline-start: 1.5px solid var(--ink);
+}
+.t-btn.is-active {
+  background: var(--ink);
+  color: #fff;
+}
 @media (hover: hover) {
-  .t-btn:hover {
-    background: var(--color-canopy-2);
-    border-color: var(--color-canopy-muted);
+  .lang-group .t-btn:not(.is-active):hover {
+    background: var(--green-soft);
   }
 }
-
-.t-btn:active {
-  transform: translateY(1px);
-}
-
-.t-btn:disabled {
-  opacity: 0.55;
-  cursor: not-allowed;
-  transform: none;
-}
-
-.t-btn.is-active {
-  background: var(--color-earth);
-  border-color: var(--color-earth);
-  color: var(--color-accent-ink);
-}
-
 .t-btn--primary {
-  background: var(--color-accent);
-  border-color: var(--color-accent);
-  color: var(--color-accent-ink);
+  padding: 0 18px;
+  border: 1.5px solid var(--green);
+  border-radius: var(--radius);
+  background: var(--green);
+  color: #fff;
+  transition: background-color 120ms var(--ease), border-color 120ms var(--ease);
 }
-
 @media (hover: hover) {
   .t-btn--primary:hover {
-    background: var(--color-accent-hover);
-    border-color: var(--color-accent-hover);
+    background: var(--green-deep);
+    border-color: var(--green-deep);
   }
 }
 
+/* ----------------------------------------------------------------- sheets */
 .sheets-wrap {
-  width: min(100%, 60rem);
-  margin: var(--space-lg) auto var(--space-2xl);
-  padding-inline: var(--space-md);
+  width: min(100%, 960px);
+  margin: 28px auto 56px;
+  padding-inline: 24px;
   display: flex;
   flex-direction: column;
-  gap: var(--space-lg);
+  gap: 28px;
 }
-
 .sheet {
-  background: var(--color-paper);
-  border: var(--rule-hair) solid var(--color-rule);
-  border-radius: var(--radius-card);
-  padding: var(--space-xl);
+  position: relative;
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 40px 44px;
+}
+.sheet--first {
+  border-top: 0;
+  padding-top: 46px;
+}
+.sheet--first::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background: var(--stripe);
+}
+.sheet--second {
+  border-top: 4px solid var(--ink);
 }
 
+/* Header */
 .doc-head {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
   justify-content: space-between;
-  gap: var(--space-lg);
-  padding-bottom: var(--space-lg);
-  border-bottom: var(--rule-hair) solid var(--color-rule);
-  margin-bottom: var(--space-lg);
+  gap: 20px;
+  padding-bottom: 24px;
+  border-bottom: 4px solid var(--ink);
+  margin-bottom: 28px;
 }
-
-.doc-logo {
-  height: 64px;
-  width: auto;
+.doc-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
 }
-
+.doc-emblem {
+  width: 40px;
+  height: 42px;
+  flex-shrink: 0;
+}
+.doc-brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.doc-wordmark {
+  font-weight: 800;
+  font-stretch: 118%;
+  font-size: 1.75rem;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--green);
+}
+.doc-submark {
+  font-stretch: 86%;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
 .doc-meta {
   text-align: end;
-  font-size: var(--text-sm);
-  color: var(--color-muted);
+  font-size: 0.88rem;
+  color: var(--muted);
   line-height: 1.5;
 }
-
 .doc-meta-title {
   display: block;
-  font-weight: 600;
-  color: var(--color-earth);
-  margin-bottom: var(--space-3xs);
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 2px;
 }
 
+/* Hero */
 .doc-hero {
   display: grid;
   grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
-  gap: var(--gap-columns);
+  gap: 32px;
   align-items: center;
-  margin-bottom: var(--space-xl);
+  margin-bottom: 32px;
 }
-
 .doc-title {
-  font-size: var(--text-display-s);
-  line-height: 1.04;
-  color: var(--color-ink);
-  margin-bottom: var(--space-sm);
+  font-weight: 800;
+  font-stretch: 118%;
+  letter-spacing: -0.018em;
+  line-height: 1.03;
+  font-size: clamp(1.9rem, 2.4vw + 0.9rem, 2.75rem);
+  color: var(--ink);
+  margin-bottom: 14px;
 }
-
 .doc-lead {
-  font-size: var(--text-md);
-  color: var(--color-ink-2);
-  margin-bottom: var(--space-sm);
+  font-size: 1.05rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+  margin-bottom: 12px;
 }
-
 .doc-slogan {
-  font-size: var(--text-sm);
-  font-weight: 600;
-  color: var(--color-earth);
+  font-stretch: 86%;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--green-deep);
 }
-
 .doc-photo {
   margin: 0;
-  border-radius: var(--radius-card);
   overflow: hidden;
   aspect-ratio: 16 / 10;
-  background: var(--color-paper-2);
+  background: var(--ink);
 }
-
 .doc-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  outline: var(--rule-hair) solid var(--color-photo-edge);
-  outline-offset: -1px;
+  object-position: 60% 50%;
 }
 
+/* Analysis-tag KPI strip */
 .kpi-strip {
-  margin: 0 0 var(--space-xl);
-  padding-block: var(--space-md);
-  border-top: var(--rule-hair) solid var(--color-rule);
-  border-bottom: var(--rule-hair) solid var(--color-rule);
+  margin-bottom: 36px;
+  padding-block: 18px;
+  border-top: 4px solid var(--ink);
+  border-bottom: 1px dashed var(--line-strong);
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: var(--space-md);
+  gap: 18px;
 }
-
-.kpi-item {
-  min-width: 0;
-}
-
+.kpi-item { min-width: 0; }
 .kpi-item + .kpi-item {
-  padding-inline-start: var(--space-md);
-  border-inline-start: var(--rule-hair) solid var(--color-rule);
+  padding-inline-start: 18px;
+  border-inline-start: 1px dashed var(--line-strong);
 }
-
 .kpi-item dt {
-  font-family: var(--font-body);
-  font-size: var(--text-lg);
-  font-weight: 700;
-  line-height: 1.15;
-  color: var(--color-accent);
-  margin-bottom: var(--space-2xs);
+  font-weight: 800;
+  font-stretch: 114%;
+  letter-spacing: -0.015em;
+  font-size: 1.25rem;
+  line-height: 1.1;
+  color: var(--green);
+  margin-bottom: 4px;
 }
-
 .kpi-item dd {
-  margin: 0;
-  font-size: var(--text-sm);
-  color: var(--color-ink-2);
+  font-size: 0.86rem;
+  color: var(--ink-2);
   line-height: 1.4;
 }
 
+/* Sections */
 .block-title {
-  font-size: var(--text-2xl);
-  line-height: 1.15;
-  color: var(--color-ink);
-  margin-bottom: var(--space-md);
+  font-weight: 800;
+  font-stretch: 116%;
+  letter-spacing: -0.015em;
+  line-height: 1.08;
+  font-size: clamp(1.35rem, 1.2vw + 0.9rem, 1.75rem);
+  color: var(--ink);
+  margin-bottom: 18px;
 }
-
 .two-col {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--gap-columns);
-  margin-bottom: var(--space-lg);
+  gap: 28px;
+  margin-bottom: 24px;
 }
-
 .info-col {
-  padding-top: var(--space-md);
-  border-top: var(--rule-hair) solid var(--color-rule);
+  padding-top: 14px;
+  border-top: 4px solid var(--ink);
   min-width: 0;
 }
-
 .info-col h3 {
-  font-size: var(--text-title);
-  color: var(--color-ink);
-  margin-bottom: var(--space-sm);
+  font-weight: 700;
+  font-stretch: 108%;
+  font-size: 1.05rem;
+  color: var(--ink);
+  margin-bottom: 10px;
 }
-
 .info-col ul {
-  margin: 0;
-  padding-inline-start: var(--space-md);
+  padding-inline-start: 18px;
   display: flex;
   flex-direction: column;
-  gap: var(--space-xs);
-  font-size: var(--text-sm);
-  color: var(--color-ink-2);
+  gap: 8px;
+  font-size: 0.92rem;
+  color: var(--ink-2);
 }
 
+/* Price-list product table with sack colour stripes */
 .prod-table {
   width: 100%;
   border-collapse: collapse;
-  margin-bottom: var(--space-xl);
-  font-size: var(--text-sm);
+  margin-bottom: 36px;
+  font-size: 0.92rem;
+  border-top: 4px solid var(--ink);
 }
-
 .prod-table th {
   text-align: start;
-  padding: var(--space-sm) var(--space-sm);
-  border-top: 2px solid var(--color-ink);
-  border-bottom: var(--rule-hair) solid var(--color-ink);
-  font-weight: 600;
-  color: var(--color-ink);
+  padding: 12px 12px;
+  border-bottom: 2px solid var(--ink);
+  font-stretch: 86%;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--muted);
   white-space: nowrap;
 }
-
-.prod-table td {
-  padding: var(--space-sm) var(--space-sm);
-  border-bottom: var(--rule-hair) solid var(--color-rule);
-  vertical-align: top;
-  color: var(--color-ink-2);
+.prod-table tbody tr {
+  border-bottom: 1px solid var(--line);
 }
-
+.prod-table td {
+  padding: 12px 12px;
+  vertical-align: top;
+  color: var(--ink-2);
+}
+.prod-table tbody tr td:first-child {
+  border-inline-start: 8px solid var(--c, var(--ink));
+  padding-inline-start: 14px;
+}
+.prod-table tr[data-cat="bovi"] { --c: var(--c-bovi); }
+.prod-table tr[data-cat="dairy"] { --c: var(--c-dairy); }
+.prod-table tr[data-cat="sheep"] { --c: var(--c-sheep); }
+.prod-table tr[data-cat="cmv"] { --c: var(--c-cmv); }
+.prod-table tr[data-cat="cereals"] { --c: var(--c-grain); }
 .sku-name {
-  font-weight: 600;
-  color: var(--color-accent);
+  font-weight: 700;
+  font-stretch: 108%;
+  color: var(--ink);
   white-space: nowrap;
 }
 
 .footer-strip {
-  margin-top: var(--space-lg);
-  padding-top: var(--space-md);
-  border-top: var(--rule-hair) solid var(--color-rule);
+  margin-top: 24px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--line-strong);
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: var(--space-sm);
-  font-size: var(--text-sm);
-  color: var(--color-muted);
+  gap: 8px 16px;
+  font-size: 0.85rem;
+  color: var(--muted);
 }
 
+/* ------------------------------------------------------------- responsive */
 @media (max-width: 48rem) {
-  .sheet {
-    padding: var(--space-lg);
-  }
+  .toolbar-inner { padding: 10px 16px; }
+  .sheets-wrap { margin: 16px auto 40px; padding-inline: 16px; gap: 20px; }
+  .sheet { padding: 24px 18px; }
+  .sheet--first { padding-top: 30px; }
 
-  .doc-head,
-  .doc-hero,
-  .two-col {
+  .doc-head, .doc-hero, .two-col {
     grid-template-columns: minmax(0, 1fr);
     flex-direction: column;
   }
+  .doc-meta { text-align: start; }
 
-  .doc-meta {
-    text-align: start;
-  }
-
-  .kpi-strip {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
+  .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .kpi-item + .kpi-item {
     padding-inline-start: 0;
     border-inline-start: 0;
   }
 
-  .prod-table thead {
-    display: none;
-  }
-
-  .prod-table,
-  .prod-table tbody,
-  .prod-table tr,
-  .prod-table td {
+  .prod-table thead { display: none; }
+  .prod-table, .prod-table tbody, .prod-table tr, .prod-table td {
     display: block;
     width: 100%;
   }
-
-  .prod-table tr {
-    padding-block: var(--space-md);
-    border-bottom: var(--rule-hair) solid var(--color-rule);
+  .prod-table tbody tr {
+    padding: 14px 12px 14px 14px;
+    border-inline-start: 8px solid var(--c, var(--ink));
   }
-
+  .prod-table tbody tr td:first-child {
+    border-inline-start: 0;
+    padding-inline-start: 0;
+  }
   .prod-table td {
-    padding: var(--space-2xs) 0;
+    padding: 4px 0;
     border-bottom: 0;
   }
-
+  .sku-name { white-space: normal; }
   .prod-table td::before {
     content: attr(data-label) " : ";
-    font-weight: 600;
-    color: var(--color-ink);
+    font-stretch: 86%;
+    font-weight: 700;
+    color: var(--muted);
   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
 
 @media print {
   @page { size: A4; margin: 10mm; }
-  body { background: var(--color-paper); }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { background: var(--white); }
   .doc-toolbar { display: none !important; }
   .sheets-wrap { margin: 0; padding: 0; max-width: none; gap: 0; }
   .sheet {
     border: 0;
-    border-radius: 0;
-    padding: var(--space-md) var(--space-xs);
+    padding: 18px 8px;
     page-break-after: always;
   }
+  .sheet--first { padding-top: 22px; }
+  .sheet--second { border-top: 4px solid var(--ink); }
   .sheet:last-child { page-break-after: auto; }
 }
   </style>
@@ -413,12 +486,14 @@ body {
   <div class="doc-toolbar">
     <div class="toolbar-inner">
       <div class="toolbar-left">
-        <a href="/" class="toolbar-back">Retour au site AKSAM</a>
+        <a href="/" class="toolbar-back" data-t="backLink">Retour au site AKSAM</a>
         <span id="tbLabel" class="toolbar-label">Plaquette institutionnelle et export (A4 / PDF)</span>
       </div>
       <div class="toolbar-actions">
-        <button type="button" class="t-btn is-active" data-doc-lang="fr">FR</button>
-        <button type="button" class="t-btn" data-doc-lang="en">EN</button>
+        <div class="lang-group" role="group" aria-label="Langue du document">
+          <button type="button" class="t-btn is-active" data-doc-lang="fr" lang="fr" aria-pressed="true">FR</button>
+          <button type="button" class="t-btn" data-doc-lang="en" lang="en" aria-pressed="false">EN</button>
+        </div>
         <button type="button" class="t-btn t-btn--primary" onclick="window.print()" id="printBtn">Imprimer PDF</button>
       </div>
     </div>
@@ -426,12 +501,18 @@ body {
 
   <main class="sheets-wrap">
     <!-- Page 1 -->
-    <article class="sheet">
+    <article class="sheet sheet--first">
       <header class="doc-head">
-        <img src="/images/aksam-logo.png" alt="AKSAM, Alf Kessab Al Maghreb" class="doc-logo" width="192" height="64" />
+        <div class="doc-brand">
+          <img src="/images/aksam-emblem.png" alt="" class="doc-emblem" width="40" height="42" />
+          <div class="doc-brand-text">
+            <span class="doc-wordmark">AKSAM</span>
+            <span class="doc-submark">Alf Kessab Al Maghreb</span>
+          </div>
+        </div>
         <div class="doc-meta">
           <span class="doc-meta-title" data-t="metaTag">Dossier institutionnel et export, 2026</span>
-          <div>Alf Kessab Al Maghreb S.A.R.L., fondée en 2009</div>
+          <div data-t="metaLegal">Alf Kessab Al Maghreb S.A.R.L., fondée en 2009</div>
           <div class="num">RC 223975, ICE 000204094000032, ONSSA ALP.53.25.17</div>
         </div>
       </header>
@@ -445,13 +526,13 @@ body {
           <p class="doc-slogan" data-t="slogan">Votre réussite, notre objectif.</p>
         </div>
         <figure class="doc-photo">
-          <img src="/images/hero-plant.webp" alt="Unité industrielle et silos AKSAM à Bir Jdid" width="1920" height="1080" />
+          <img src="/images/hero-plant.webp" alt="Unité industrielle et silos AKSAM à Bir Jdid" width="1344" height="756" />
         </figure>
       </section>
 
       <dl class="kpi-strip">
         <div class="kpi-item">
-          <dt class="num">15+ ans</dt>
+          <dt class="num" data-t="k1Val">15+ ans</dt>
           <dd data-t="k1">Expérience industrielle depuis 2009</dd>
         </div>
         <div class="kpi-item">
@@ -490,12 +571,12 @@ body {
 
       <footer class="footer-strip">
         <span>AKSAM, Alf Kessab Al Maghreb S.A.R.L.</span>
-        <span>Km 5,3 RP 3475, Laghdira, Bir Jdid, +212 661 96 60 72</span>
+        <span class="num">Km 5,3 RP 3475, Laghdira, Bir Jdid · +212 661 96 60 72</span>
       </footer>
     </article>
 
     <!-- Page 2 -->
-    <article class="sheet">
+    <article class="sheet sheet--second">
       <h2 class="block-title" data-t="b2Title">Portefeuille produits et formulations</h2>
       <table class="prod-table">
         <thead>
@@ -507,41 +588,41 @@ body {
           </tr>
         </thead>
         <tbody>
-          <tr>
-            <td data-label="Gamme"><span class="sku-name">BOVI (V1 / V3)</span></td>
-            <td data-label="Filière" data-t="r1s">Bovins engraissement</td>
-            <td data-label="Positionnement" data-t="r1d">Démarrage, croissance et finition haute énergie pour un GMQ élevé et une sécurité ruminale durable.</td>
-            <td data-label="Conditionnement">50 kg, vrac</td>
+          <tr data-cat="bovi">
+            <td data-label="Gamme" data-label-key="th1"><span class="sku-name">BOVI (V1 / V3)</span></td>
+            <td data-label="Filière" data-label-key="th2" data-t="r1s">Bovins engraissement</td>
+            <td data-label="Positionnement" data-label-key="th3" data-t="r1d">Démarrage, croissance et finition haute énergie pour un GMQ élevé et une sécurité ruminale durable.</td>
+            <td data-label="Conditionnement" data-label-key="th4" data-t="r1p">50 kg, vrac</td>
           </tr>
-          <tr>
-            <td data-label="Gamme"><span class="sku-name">VLC GHANI et V+Intaj</span></td>
-            <td data-label="Filière" data-t="r2s">Vaches laitières</td>
-            <td data-label="Positionnement" data-t="r2d">Formule complète soutenant le pic de lactation (&gt; 25 L/j), les taux protéiques et la fertilité.</td>
-            <td data-label="Conditionnement">50 kg, vrac</td>
+          <tr data-cat="dairy">
+            <td data-label="Gamme" data-label-key="th1"><span class="sku-name" data-t="r2n">VLC GHANI et V+Intaj</span></td>
+            <td data-label="Filière" data-label-key="th2" data-t="r2s">Vaches laitières</td>
+            <td data-label="Positionnement" data-label-key="th3" data-t="r2d">Formule complète soutenant le pic de lactation (&gt; 25 L/j), les taux protéiques et la fertilité.</td>
+            <td data-label="Conditionnement" data-label-key="th4" data-t="r2p">50 kg, vrac</td>
           </tr>
-          <tr>
-            <td data-label="Gamme"><span class="sku-name">Agneau Aïd (M1 à M3)</span></td>
-            <td data-label="Filière" data-t="r3s">Ovins et caprins</td>
-            <td data-label="Positionnement" data-t="r3d">Engraissement agneaux, brebis et chèvres avec équilibre minéral calibré contre les calculs urinaires.</td>
-            <td data-label="Conditionnement">50 kg</td>
+          <tr data-cat="sheep">
+            <td data-label="Gamme" data-label-key="th1"><span class="sku-name" data-t="r3n">Agneau Aïd (M1 à M3)</span></td>
+            <td data-label="Filière" data-label-key="th2" data-t="r3s">Ovins et caprins</td>
+            <td data-label="Positionnement" data-label-key="th3" data-t="r3d">Engraissement agneaux, brebis et chèvres avec équilibre minéral calibré contre les calculs urinaires.</td>
+            <td data-label="Conditionnement" data-label-key="th4">50 kg</td>
           </tr>
-          <tr>
-            <td data-label="Gamme"><span class="sku-name">AKSAMIX™ CMV</span></td>
-            <td data-label="Filière" data-t="r4s">Compléments minéraux</td>
-            <td data-label="Positionnement" data-t="r4d">Quatre formules CMV (bovins, laitières, ovins, spécialités) et blocs à lécher minéraux vitaminés.</td>
-            <td data-label="Conditionnement">40 kg, blocs</td>
+          <tr data-cat="cmv">
+            <td data-label="Gamme" data-label-key="th1"><span class="sku-name">AKSAMIX™ CMV</span></td>
+            <td data-label="Filière" data-label-key="th2" data-t="r4s">Compléments minéraux</td>
+            <td data-label="Positionnement" data-label-key="th3" data-t="r4d">Quatre formules CMV (bovins, laitières, ovins, spécialités) et blocs à lécher minéraux vitaminés.</td>
+            <td data-label="Conditionnement" data-label-key="th4" data-t="r4p">40 kg, blocs</td>
           </tr>
-          <tr>
-            <td data-label="Gamme"><span class="sku-name">Volailles et équins</span></td>
-            <td data-label="Filière" data-t="r5s">Aviculture et chevaux</td>
-            <td data-label="Positionnement" data-t="r5d">Programmes démarrage, croissance et finition avicoles et formules équilibrées pour chevaux.</td>
-            <td data-label="Conditionnement">50 kg, lots pro</td>
+          <tr data-cat="cereals">
+            <td data-label="Gamme" data-label-key="th1"><span class="sku-name" data-t="r5n">Volailles et équins</span></td>
+            <td data-label="Filière" data-label-key="th2" data-t="r5s">Aviculture et chevaux</td>
+            <td data-label="Positionnement" data-label-key="th3" data-t="r5d">Programmes démarrage, croissance et finition avicoles et formules équilibrées pour chevaux.</td>
+            <td data-label="Conditionnement" data-label-key="th4" data-t="r5p">50 kg, lots pro</td>
           </tr>
-          <tr>
-            <td data-label="Gamme"><span class="sku-name">Négoce céréales</span></td>
-            <td data-label="Filière" data-t="r6s">Matières premières</td>
-            <td data-label="Positionnement" data-t="r6d">Maïs jaune importé, orge fourragère, tourteau de soja, son de blé et légumineuses en gros.</td>
-            <td data-label="Conditionnement">Vrac, big-bag</td>
+          <tr data-cat="cereals">
+            <td data-label="Gamme" data-label-key="th1"><span class="sku-name" data-t="r6n">Négoce céréales</span></td>
+            <td data-label="Filière" data-label-key="th2" data-t="r6s">Matières premières</td>
+            <td data-label="Positionnement" data-label-key="th3" data-t="r6d">Maïs jaune importé, orge fourragère, tourteau de soja, son de blé et légumineuses en gros.</td>
+            <td data-label="Conditionnement" data-label-key="th4" data-t="r6p">Vrac, big-bag</td>
           </tr>
         </tbody>
       </table>
@@ -559,11 +640,11 @@ body {
         <div class="info-col">
           <h3 data-t="b3bTitle">Contacts et mentions légales</h3>
           <ul>
-            <li><strong>Raison sociale :</strong> Alf Kessab Al Maghreb S.A.R.L. (AKSAM)</li>
-            <li><strong>Usine :</strong> Km 5,3 RP 3475, Laghdira, 24150 Bir Jdid, Maroc</li>
-            <li><strong>Siège :</strong> Lissasfa, Casablanca, Maroc</li>
-            <li><strong>Téléphone et WhatsApp :</strong> +212 661 96 60 72, 06 28 39 85 00</li>
-            <li><strong>Identifiants :</strong> RC 223975, ICE 000204094000032, ONSSA ALP.53.25.17</li>
+            <li><strong data-t="c1k">Raison sociale :</strong> Alf Kessab Al Maghreb S.A.R.L. (AKSAM)</li>
+            <li><strong data-t="c2k">Usine :</strong> Km 5,3 RP 3475, Laghdira, 24150 Bir Jdid, Maroc</li>
+            <li><strong data-t="c3k">Siège :</strong> Lissasfa, Casablanca, Maroc</li>
+            <li><strong data-t="c4k">Téléphone et WhatsApp :</strong> <span class="num">+212 661 96 60 72, 06 28 39 85 00</span></li>
+            <li><strong data-t="c5k">Identifiants :</strong> <span class="num">RC 223975, ICE 000204094000032, ONSSA ALP.53.25.17</span></li>
           </ul>
         </div>
       </div>
@@ -578,12 +659,15 @@ body {
   <script>
     const DOC_I18N = {
       fr: {
+        backLink: "Retour au site AKSAM",
         tbLabel: "Plaquette institutionnelle et export (A4 / PDF)",
         printBtn: "Imprimer PDF",
         metaTag: "Dossier institutionnel et export, 2026",
+        metaLegal: "Alf Kessab Al Maghreb S.A.R.L., fondée en 2009",
         slogan: "Votre réussite, notre objectif.",
         heroTitle: "Aliments composés formulés à Bir Jdid",
         heroLead: "Aliments composés, minéraux AKSAMIX™ et céréales entre Casablanca et Jorf Lasfar.",
+        k1Val: "15+ ans",
         k1: "Expérience industrielle depuis 2009",
         k2: "Stockage ventilé à Bir Jdid",
         k3: "Ports de Casablanca et Jorf Lasfar",
@@ -599,27 +683,31 @@ body {
         b1b3: "Exposant au SIAM Meknès (stand E23) et sujet d’un reportage national RTM.",
         b2Title: "Portefeuille produits et formulations",
         th1: "Gamme", th2: "Filière", th3: "Positionnement nutritionnel", th4: "Conditionnement",
-        r1s: "Bovins engraissement", r1d: "Démarrage, croissance et finition haute énergie pour un GMQ élevé et une sécurité ruminale durable.",
-        r2s: "Vaches laitières", r2d: "Formule complète soutenant le pic de lactation (> 25 L/j), les taux protéiques et la fertilité.",
-        r3s: "Ovins et caprins", r3d: "Engraissement agneaux, brebis et chèvres avec équilibre minéral calibré contre les calculs urinaires.",
-        r4s: "Compléments minéraux", r4d: "Quatre formules CMV (bovins, laitières, ovins, spécialités) et blocs à lécher minéraux vitaminés.",
-        r5s: "Aviculture et chevaux", r5d: "Programmes démarrage, croissance et finition avicoles et formules équilibrées pour chevaux.",
-        r6s: "Matières premières", r6d: "Maïs jaune importé, orge fourragère, tourteau de soja, son de blé et légumineuses en gros.",
+        r1s: "Bovins engraissement", r1d: "Démarrage, croissance et finition haute énergie pour un GMQ élevé et une sécurité ruminale durable.", r1p: "50 kg, vrac",
+        r2n: "VLC GHANI et V+Intaj", r2s: "Vaches laitières", r2d: "Formule complète soutenant le pic de lactation (> 25 L/j), les taux protéiques et la fertilité.", r2p: "50 kg, vrac",
+        r3n: "Agneau Aïd (M1 à M3)", r3s: "Ovins et caprins", r3d: "Engraissement agneaux, brebis et chèvres avec équilibre minéral calibré contre les calculs urinaires.",
+        r4s: "Compléments minéraux", r4d: "Quatre formules CMV (bovins, laitières, ovins, spécialités) et blocs à lécher minéraux vitaminés.", r4p: "40 kg, blocs",
+        r5n: "Volailles et équins", r5s: "Aviculture et chevaux", r5d: "Programmes démarrage, croissance et finition avicoles et formules équilibrées pour chevaux.", r5p: "50 kg, lots pro",
+        r6n: "Négoce céréales", r6s: "Matières premières", r6d: "Maïs jaune importé, orge fourragère, tourteau de soja, son de blé et légumineuses en gros.", r6p: "Vrac, big-bag",
         b3Title: "Export Afrique et partenariats",
         b3aTitle: "Logistique export bi-portuaire",
         b3a1: "Accès rapide aux ports de Casablanca (50 km) et Jorf Lasfar (60 km).",
         b3a2: "Empotage conteneurs 20 et 40 pieds, palettes, big-bags ou vrac.",
         b3a3: "Interlocuteur dédié pour importateurs d’Afrique de l’Ouest, coopératives et appels d’offres.",
         b3bTitle: "Contacts et mentions légales",
+        c1k: "Raison sociale :", c2k: "Usine :", c3k: "Siège :", c4k: "Téléphone et WhatsApp :", c5k: "Identifiants :",
         foot1: "Fiches analytiques complètes AKSAM Lab fournies sur demande."
       },
       en: {
+        backLink: "Back to AKSAM website",
         tbLabel: "Corporate and export brochure (A4 / PDF)",
         printBtn: "Print PDF",
         metaTag: "Corporate and export profile, 2026",
+        metaLegal: "Alf Kessab Al Maghreb S.A.R.L., founded in 2009",
         slogan: "Your success, our objective.",
         heroTitle: "Compound feeds milled in Bir Jdid",
         heroLead: "Compound feeds, AKSAMIX™ minerals, and wholesale cereals between Casablanca and Jorf Lasfar.",
+        k1Val: "15+ years",
         k1: "Industrial manufacturing since 2009",
         k2: "Ventilated grain silos in Bir Jdid",
         k3: "Casablanca and Jorf Lasfar ports",
@@ -635,18 +723,19 @@ body {
         b1b3: "Regular SIAM Meknes exhibitor (booth E23) featured on RTM national television.",
         b2Title: "Product portfolio and formulations",
         th1: "Line", th2: "Sector", th3: "Nutritional positioning", th4: "Packaging",
-        r1s: "Beef fattening", r1d: "Starter, grower, and high-energy finisher feeds for rapid gain, rumen safety, and carcass yield.",
-        r2s: "Dairy cows", r2d: "Complete formula supporting peak lactation (> 25 L/day), milk solids stability, and herd fertility.",
-        r3s: "Sheep and goats", r3d: "Lamb finishing, gestating ewes, and goat feeds with calibrated urinary mineral balance.",
-        r4s: "Mineral supplements", r4d: "Four CMV formulas (beef, dairy, sheep, specialties) plus mineral and vitamin lick blocks.",
-        r5s: "Poultry and equine", r5d: "Starter, grower, and finisher poultry programs and balanced nutrition for breeding horses.",
-        r6s: "Raw materials", r6d: "Wholesale imported yellow corn, feed barley, soybean meal, wheat bran, and pulses.",
+        r1s: "Beef fattening", r1d: "Starter, grower, and high-energy finisher feeds for rapid gain, rumen safety, and carcass yield.", r1p: "50 kg, bulk",
+        r2n: "VLC GHANI & V+Intaj", r2s: "Dairy cows", r2d: "Complete formula supporting peak lactation (> 25 L/day), milk solids stability, and herd fertility.", r2p: "50 kg, bulk",
+        r3n: "Agneau Aïd (M1 to M3)", r3s: "Sheep and goats", r3d: "Lamb finishing, gestating ewes, and goat feeds with calibrated urinary mineral balance.",
+        r4s: "Mineral supplements", r4d: "Four CMV formulas (beef, dairy, sheep, specialties) plus mineral and vitamin lick blocks.", r4p: "40 kg, blocks",
+        r5n: "Poultry and equine", r5s: "Poultry and horses", r5d: "Starter, grower, and finisher poultry programs and balanced nutrition for breeding horses.", r5p: "50 kg, bulk lots",
+        r6n: "Grain trading", r6s: "Raw materials", r6d: "Wholesale imported yellow corn, feed barley, soybean meal, wheat bran, and pulses.", r6p: "Bulk, big-bag",
         b3Title: "African export and partnerships",
         b3aTitle: "Dual-port export logistics",
         b3a1: "Direct access to Casablanca Port (50 km) and Jorf Lasfar Port (60 km).",
         b3a2: "20- and 40-foot container loading, palletized sacks, big-bags, or bulk grain.",
         b3a3: "Dedicated desk for West African importers, dairy cooperatives, and institutional tenders.",
         b3bTitle: "Contacts and legal registry",
+        c1k: "Legal entity:", c2k: "Feed mill:", c3k: "Head office:", c4k: "Phone and WhatsApp:", c5k: "Registry:",
         foot1: "Full AKSAM Lab analytical certificates supplied upon request."
       }
     };
@@ -655,13 +744,21 @@ body {
       btn.addEventListener("click", () => {
         const lang = btn.dataset.docLang;
         document.documentElement.lang = lang;
-        document.querySelectorAll("[data-doc-lang]").forEach((b) => b.classList.toggle("is-active", b === btn));
+        document.querySelectorAll("[data-doc-lang]").forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle("is-active", active);
+          b.setAttribute("aria-pressed", String(active));
+        });
         const dict = DOC_I18N[lang];
         document.getElementById("tbLabel").textContent = dict.tbLabel;
         document.getElementById("printBtn").textContent = dict.printBtn;
         document.querySelectorAll("[data-t]").forEach((el) => {
           const val = dict[el.dataset.t];
           if (val) el.textContent = val;
+        });
+        document.querySelectorAll("[data-label-key]").forEach((el) => {
+          const val = dict[el.dataset.labelKey];
+          if (val) el.setAttribute("data-label", val);
         });
       });
     });

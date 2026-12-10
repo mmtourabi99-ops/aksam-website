@@ -1,8 +1,8 @@
 # Design: AKSAM (Alf Kessab Al Maghreb)
 
 ## Scope
-- Homepage `/` uses `public/site.css` only (self-contained tokens + components).
-- `/plaquette` and `/admin` still use `public/tokens.css` + `public/base.css` (the earlier system). Restyle them separately; do not edit those files for the homepage.
+- All routes (`/`, `/plaquette`, `/admin`) share the unified "sack and tag" design system (`Archivo` + `Noto Kufi Arabic`, cool sack paper `#F2F3EE`, ink `#13241A`, brand green `#157A3C`, and the 5-colour AKSAMIX™ sack stripe).
+- Homepage `/` uses `public/site.css`; `/plaquette` and `/admin` carry the same tokens inline so each standalone view remains self-contained and print-ready.
 
 ## Idea: sack and analysis tag
 The identity comes from the product, not from a template. AKSAMIX sacks carry a colour-coded side stripe per range, and every lot carries an analysis tag. The page borrows both.

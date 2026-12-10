@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AKSAM, Alf Kessab Al Maghreb : nutrition animale à Bir Jdid</title>
   <meta name="description" content="AKSAM (Alf Kessab Al Maghreb), votre réussite, notre objectif. Aliments composés BOVI, VLC GHANI, V+Intaj, Agneau Aïd, compléments minéraux AKSAMIX™ et négoce de céréales à Bir Jdid, Maroc." />
-  <meta name="theme-color" content="#FAF9F6" />
+  <meta name="theme-color" content="#F2F3EE" />
   <link rel="canonical" href="https://aksam-website.m-mtourabi99.workers.dev/" />
   <link rel="alternate" hreflang="fr" href="https://aksam-website.m-mtourabi99.workers.dev/" />
   <link rel="alternate" hreflang="ar" href="https://aksam-website.m-mtourabi99.workers.dev/?lang=ar" />
@@ -111,7 +111,7 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Aller au contenu</a>
+  <a class="skip-link" href="#main" data-i18n="ui.skipLink">Aller au contenu</a>
 
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
@@ -136,7 +136,7 @@
           <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="false">EN</button>
         </div>
 
-        <a href="#contact" class="btn btn--primary header-cta" data-i18n="nav.cta">Demander un devis</a>
+        <a href="#contact" class="btn btn--quiet header-cta" data-i18n="nav.cta">Demander un devis</a>
 
         <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Ouvrir le menu" aria-expanded="false">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -149,7 +149,10 @@
 
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <div class="mobile-drawer-head">
-      <img src="/images/aksam-logo.png" alt="AKSAM, Alf Kessab Al Maghreb" class="drawer-logo" width="144" height="48" />
+      <a href="#accueil" class="brand-mark" data-drawer-link aria-label="AKSAM, Alf Kessab Al Maghreb">
+        <img src="/images/aksam-emblem.png" alt="" class="brand-emblem" width="30" height="32" />
+        <span class="brand-wordmark ltr-isolate">AKSAM</span>
+      </a>
       <button type="button" class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Fermer le menu">
         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
           <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
@@ -413,7 +416,7 @@
               </div>
               <div class="range-row">
                 <input type="range" id="calcRange" class="range-slider" min="10" max="1000" step="10" value="80" aria-label="Quantité estimée" />
-                <input type="number" id="calcNumber" class="field-input range-number num" min="5" max="5000" value="80" inputmode="numeric" />
+                <input type="number" id="calcNumber" class="field-input range-number num ltr-isolate" min="5" max="5000" value="80" inputmode="numeric" />
               </div>
             </div>
 
@@ -481,17 +484,17 @@
 
           <dl class="trust-proofs">
             <div class="trust-proof">
-              <dt class="trust-proof-val num">4,1 / 5</dt>
+              <dt class="trust-proof-val num ltr-isolate">4,1 / 5</dt>
               <dd class="trust-proof-title" data-i18n="plant.c1Title">Avis clients Google</dd>
               <dd class="trust-proof-sub" data-i18n="plant.c1Sub">80 % de notes 4 et 5 étoiles saluant la qualité agro-alimentaire et la régularité des livraisons.</dd>
             </div>
             <div class="trust-proof">
-              <dt class="trust-proof-val">Coface</dt>
+              <dt class="trust-proof-val ltr-isolate">Coface</dt>
               <dd class="trust-proof-title" data-i18n="plant.c2Title">Qualité et agrément ONSSA</dd>
               <dd class="trust-proof-sub" data-i18n="plant.c2Sub">Coface Quality Label, agrément sanitaire ALP.53.25.17 et reportage TV national RTM.</dd>
             </div>
             <div class="trust-proof">
-              <dt class="trust-proof-val">Stand E23</dt>
+              <dt class="trust-proof-val" data-i18n="plant.c3Val">Stand E23</dt>
               <dd class="trust-proof-title" data-i18n="plant.c3Title">Pôle Aliments, SIAM Meknès</dd>
               <dd class="trust-proof-sub" data-i18n="plant.c3Sub">Exposant régulier au Salon International de l’Agriculture au Maroc à la rencontre des éleveurs.</dd>
             </div>
@@ -579,7 +582,7 @@
           <dl class="info-list">
             <div class="info-row">
               <dt data-i18n="contact.plantLabel">Unité industrielle</dt>
-              <dd>Km 5,3 RP 3475, Laghdira, 24150 Bir Jdid, Maroc</dd>
+              <dd data-i18n="contact.plantVal">Km 5,3 RP 3475, Laghdira, 24150 Bir Jdid, Maroc</dd>
               <dd class="info-sub ltr-isolate">Plus Code 72H9+R8 Bir Jdid, GPS 33.2796, -7.9816</dd>
             </div>
             <div class="info-row">
@@ -649,17 +652,17 @@
             <div class="form-grid">
               <div class="field">
                 <label for="fName" data-i18n="form.name">Nom complet (requis)</label>
-                <input type="text" id="fName" name="name" class="field-input" required aria-required="true" autocomplete="name" placeholder="Youssef El Mansouri" />
+                <input type="text" id="fName" name="name" class="field-input" required aria-required="true" autocomplete="name" placeholder="Youssef El Mansouri" data-i18n-placeholder="form.phName" />
               </div>
 
               <div class="field">
                 <label for="fCompany" data-i18n="form.company">Ferme, société ou coopérative</label>
-                <input type="text" id="fCompany" name="company" class="field-input" autocomplete="organization" placeholder="Coopérative Doukkala Lait" />
+                <input type="text" id="fCompany" name="company" class="field-input" autocomplete="organization" placeholder="Coopérative Doukkala Lait" data-i18n-placeholder="form.phCompany" />
               </div>
 
               <div class="field">
                 <label for="fPhone" data-i18n="form.phone">Téléphone ou WhatsApp (requis)</label>
-                <input type="tel" id="fPhone" name="phone" class="field-input" required aria-required="true" autocomplete="tel" inputmode="tel" placeholder="+212 6XX XX XX XX" />
+                <input type="tel" id="fPhone" name="phone" class="field-input" required aria-required="true" autocomplete="tel" inputmode="tel" placeholder="+212 6XX XX XX XX" data-i18n-placeholder="form.phPhone" />
               </div>
 
               <div class="field">
@@ -676,31 +679,31 @@
 
               <div class="field">
                 <label for="fRegion" data-i18n="form.region">Région ou pays</label>
-                <input type="text" id="fRegion" name="region" class="field-input" autocomplete="address-level1" placeholder="El Jadida, Settat, Tadla…" />
+                <input type="text" id="fRegion" name="region" class="field-input" autocomplete="address-level1" placeholder="El Jadida, Settat, Tadla…" data-i18n-placeholder="form.phRegion" />
               </div>
 
               <div class="field">
                 <label for="fTonnage" data-i18n="form.tonnage">Volume estimé (tonnes ou sacs)</label>
-                <input type="text" id="fTonnage" name="tonnage" class="field-input" placeholder="20 tonnes par mois, sacs ou vrac" />
+                <input type="text" id="fTonnage" name="tonnage" class="field-input" placeholder="20 tonnes par mois, sacs ou vrac" data-i18n-placeholder="form.phTonnage" />
               </div>
 
               <div class="field field--full">
                 <label for="fProduct" data-i18n="form.product">Gamme souhaitée</label>
                 <select id="fProduct" name="product" class="field-input">
-                  <option value="Gamme BOVI (V1 / V3) : Bovins Engraissement">Gamme BOVI (V1 / V3) : Bovins engraissement</option>
-                  <option value="Gamme VLC GHANI & V+Intaj : Vaches Laitières">Gamme VLC GHANI et V+Intaj : Vaches laitières</option>
-                  <option value="Gamme Agneau Aïd, Brebis & Chèvre (M1 à M3)">Gamme Agneau Aïd, brebis et chèvre (M1 à M3)</option>
-                  <option value="Gamme AKSAMIX™ CMV (40 kg) & Blocs à Lécher">Gamme AKSAMIX™ CMV (40 kg) et blocs à lécher</option>
-                  <option value="Visite Technique sur Ferme : AKSAM Lab">Visite technique sur ferme : AKSAM Lab</option>
-                  <option value="Demande d'Agrément Distributeur Régional">Demande d’agrément distributeur régional</option>
-                  <option value="Volailles, Équins & Négoce Céréales">Volailles, équins et négoce céréales</option>
-                  <option value="Partenariat Export / Grands Comptes">Partenariat export et grands comptes</option>
+                  <option value="Gamme BOVI (V1 / V3) : Bovins Engraissement" data-i18n="form.prod1">Gamme BOVI (V1 / V3) : Bovins engraissement</option>
+                  <option value="Gamme VLC GHANI & V+Intaj : Vaches Laitières" data-i18n="form.prod2">Gamme VLC GHANI et V+Intaj : Vaches laitières</option>
+                  <option value="Gamme Agneau Aïd, Brebis & Chèvre (M1 à M3)" data-i18n="form.prod3">Gamme Agneau Aïd, brebis et chèvre (M1 à M3)</option>
+                  <option value="Gamme AKSAMIX™ CMV (40 kg) & Blocs à Lécher" data-i18n="form.prod4">Gamme AKSAMIX™ CMV (40 kg) et blocs à lécher</option>
+                  <option value="Visite Technique sur Ferme : AKSAM Lab" data-i18n="form.prod5">Visite technique sur ferme : AKSAM Lab</option>
+                  <option value="Demande d'Agrément Distributeur Régional" data-i18n="form.prod6">Demande d’agrément distributeur régional</option>
+                  <option value="Volailles, Équins & Négoce Céréales" data-i18n="form.prod7">Volailles, équins et négoce céréales</option>
+                  <option value="Partenariat Export / Grands Comptes" data-i18n="form.prod8">Partenariat export et grands comptes</option>
                 </select>
               </div>
 
               <div class="field field--full">
                 <label for="fMessage" data-i18n="form.message">Précisions (livraison, enlèvement, fiche technique…)</label>
-                <textarea id="fMessage" name="message" class="field-input field-textarea" placeholder="Précisez vos besoins, votre périodicité ou vos questions techniques…"></textarea>
+                <textarea id="fMessage" name="message" class="field-input field-textarea" placeholder="Précisez vos besoins, votre périodicité ou vos questions techniques…" data-i18n-placeholder="form.phMessage"></textarea>
               </div>
             </div>
 
@@ -738,7 +741,13 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-letter">
-          <img src="/images/aksam-logo.png" alt="AKSAM, Alf Kessab Al Maghreb" class="footer-logo" width="160" height="54" />
+          <a href="#accueil" class="footer-brand" aria-label="AKSAM, Alf Kessab Al Maghreb">
+            <img src="/images/aksam-emblem.png" alt="" class="footer-emblem" width="38" height="40" />
+            <span class="footer-brand-text">
+              <span class="footer-wordmark ltr-isolate">AKSAM</span>
+              <span class="footer-submark ltr-isolate">Alf Kessab Al Maghreb</span>
+            </span>
+          </a>
           <p class="footer-about" data-i18n="footer.about">
             Votre réussite, notre objectif. Depuis 2009, l’équipe d’Alf Kessab Al Maghreb formule et livre des aliments composés et minéraux AKSAMIX™ au départ de Bir Jdid.
           </p>
@@ -762,8 +771,8 @@
         <div class="footer-col">
           <h3 class="footer-head" data-i18n="footer.legalHead">Coordonnées et mentions</h3>
           <ul class="footer-links">
-            <li>Km 5,3 RP 3475, Laghdira, Bir Jdid</li>
-            <li>Siège : Lissasfa, Casablanca</li>
+            <li data-i18n="footer.addrPlant">Km 5,3 RP 3475, Laghdira, Bir Jdid</li>
+            <li data-i18n="footer.addrHq">Siège : Lissasfa, Casablanca</li>
             <li class="ltr-isolate"><a href="tel:+212661966072">+212 661 96 60 72</a>, <a href="tel:+212628398500">06 28 39 85 00</a></li>
             <li><a href="https://www.facebook.com/p/Alf-AKSAM-100057401561280/" target="_blank" rel="noopener noreferrer">Facebook : Alf AKSAM</a></li>
             <li class="footer-legal ltr-isolate">RC 223975, ICE 000204094000032</li>
@@ -773,7 +782,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 AKSAM, Alf Kessab Al Maghreb S.A.R.L.</span>
+        <span class="ltr-isolate">© 2026 AKSAM, Alf Kessab Al Maghreb S.A.R.L.</span>
         <span data-i18n="footer.rights">Votre réussite, notre objectif.</span>
       </div>
     </div>
@@ -810,7 +819,7 @@
   <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
     <div class="lightbox-frame">
       <div class="lightbox-stage">
-        <img id="lightboxImg" src="/images/gallery-plant-siam.webp" width="1200" height="800" alt="Usine et silos AKSAM à Bir Jdid" />
+        <img id="lightboxImg" src="/images/gallery-siam-lab.webp" width="1024" height="576" alt="Espace AKSAMIX™ CMV et analyses laboratoire" />
         <button type="button" class="lightbox-btn lightbox-close" id="lightboxClose" aria-label="Fermer la galerie">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>

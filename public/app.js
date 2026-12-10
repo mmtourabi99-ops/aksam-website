@@ -93,6 +93,7 @@
       "plant.c1Sub": "80 % de notes 4 et 5 étoiles saluant la qualité agro-alimentaire et la régularité des livraisons.",
       "plant.c2Title": "Qualité et agrément ONSSA",
       "plant.c2Sub": "Coface Quality Label, agrément sanitaire ALP.53.25.17 et reportage TV national RTM.",
+      "plant.c3Val": "Stand E23",
       "plant.c3Title": "Pôle Aliments, Meknès",
       "plant.c3Sub": "Exposant régulier au Salon International de l’Agriculture au Maroc à la rencontre des éleveurs.",
       "network.title": "Réseau national, distributeurs agréés et visites AKSAM Lab",
@@ -125,6 +126,7 @@
       "contact.title": "Demandez votre devis",
       "contact.lead": "Tarif départ usine, ouverture de compte distributeur ou dossier export. Réponse rapide par téléphone et WhatsApp.",
       "contact.plantLabel": "Unité industrielle",
+      "contact.plantVal": "Km 5,3 RP 3475, Laghdira, 24150 Bir Jdid, Maroc",
       "contact.hqLabel": "Siège administratif et horaires",
       "contact.hqValue": "Lissasfa, Casablanca, lundi à samedi de 8h00 à 17h00",
       "contact.hqSub": "Fermé le dimanche, enlèvement camions sur site",
@@ -148,6 +150,20 @@
       "form.note": "Votre demande génère une référence dédiée et un récapitulatif WhatsApp.",
       "form.submit": "Envoyer ma demande de devis",
       "form.waFollowup": "Ouvrir sur WhatsApp",
+      "form.phName": "Youssef El Mansouri",
+      "form.phCompany": "Coopérative Doukkala Lait",
+      "form.phPhone": "+212 6XX XX XX XX",
+      "form.phRegion": "El Jadida, Settat, Tadla…",
+      "form.phTonnage": "20 tonnes par mois, sacs ou vrac",
+      "form.phMessage": "Précisez vos besoins, votre périodicité ou vos questions techniques…",
+      "form.prod1": "Gamme BOVI (V1 / V3) : Bovins engraissement",
+      "form.prod2": "Gamme VLC GHANI et V+Intaj : Vaches laitières",
+      "form.prod3": "Gamme Agneau Aïd, brebis et chèvre (M1 à M3)",
+      "form.prod4": "Gamme AKSAMIX™ CMV (40 kg) et blocs à lécher",
+      "form.prod5": "Visite technique sur ferme : AKSAM Lab",
+      "form.prod6": "Demande d’agrément distributeur régional",
+      "form.prod7": "Volailles, équins et négoce céréales",
+      "form.prod8": "Partenariat export et grands comptes",
       "sticky.text": "Tarifs départ usine, sacs ou vrac",
       "footer.about": "Depuis 2009, l’équipe d’Alf Kessab Al Maghreb formule et livre des aliments composés et minéraux AKSAMIX™ au départ de Bir Jdid.",
       "footer.signoff": "Alf Kessab Al Maghreb S.A.R.L., Laghdira, Bir Jdid.",
@@ -155,15 +171,24 @@
       "footer.brochure": "Plaquette PDF",
       "footer.careers": "Recrutement",
       "footer.legalHead": "Coordonnées et mentions",
+      "footer.addrPlant": "Km 5,3 RP 3475, Laghdira, Bir Jdid",
+      "footer.addrHq": "Siège : Lissasfa, Casablanca",
       "footer.rights": "Votre réussite, notre objectif.",
       "modal.quote": "Demander un devis",
       "modal.print": "Imprimer / PDF",
+      "ui.skipLink": "Aller au contenu",
       "ui.sheetBtn": "Fiche technique",
       "ui.quoteBtn": "Demander un devis",
       "ui.sacks": "sacs",
       "ui.heads": "têtes",
       "ui.sacksPerWeek": "sacs/sem.",
+      "ui.tonUnit": "T",
+      "ui.dailyUnit": "kg / j",
+      "ui.daysUnit": "jours",
+      "ui.prefillPrefix": "Demande d’informations / tarif usine pour : ",
       "ui.recPrefix": "Gamme conseillée : ",
+      "ui.formErrTitle": "Champs requis",
+      "ui.formErrInfo": "Information",
       "ui.formSuccessTitle": "Demande enregistrée",
       "ui.formSuccessText": "Votre demande de devis a été enregistrée. Cliquez ci-dessous pour transmettre le récapitulatif sur WhatsApp.",
       "ui.formErrRequired": "Indiquez votre nom complet et votre numéro de téléphone ou WhatsApp pour envoyer la demande.",
@@ -255,6 +280,7 @@
       "plant.c1Sub": "80% من التقييمات 4 و5 نجوم تشيد بجودة الأعلاف وموثوقية التوريد.",
       "plant.c2Title": "الجودة والاعتماد الصحي ONSSA",
       "plant.c2Sub": "اعتراف Coface Quality Label، الاعتماد الصحي ALP.53.25.17 وربورتاج القناة الأولى RTM.",
+      "plant.c3Val": "جناح E23",
       "plant.c3Title": "قطب الأعلاف، مكناس",
       "plant.c3Sub": "حضور منتظم في الملتقى الدولي للفلاحة بالمغرب (SIAM) للتواصل المباشر مع الكسابين.",
       "network.title": "شبكة التوزيع المعتمدة والزيارات الميدانية لمختبر AKSAM Lab",
@@ -265,7 +291,7 @@
       "faq.a1": "اكتب مدينتك في الاستمارة وسيربطك فريقنا التجاري بأقرب نقطة بيع معتمدة أو ينظم لك الشحن المباشر.",
       "faq.q2": "هل تتوفر أعلاف أكسام ضمن برامج الدعم الفلاحي؟",
       "faq.a2": "تختلف برامج الدعم حسب المواسم والجهات. تواصل معنا بجهتك وعدد رؤوس قطيعك لمعرفة العروض المتوفرة حالياً.",
-      "faq.q3": "هل توفرون زيارات تقنية ومواكبة ميدانية من AKSAM Lab؟",
+      "faq.q3": "هل توفرون زيارات تقنية ومواكبة ميدانية من \u2066AKSAM Lab\u2069؟",
       "faq.a3": "نعم، يواكب مستشارونا الكسابين لضبط العليقة في تشكيلات BOVI وVLC GHANI وV+Intaj ومكملات AKSAMIX™.",
       "gallery.title": "صوامعنا، المختبر ومعرض SIAM مكناس",
       "gallery.lead": "منشآتنا ببئر جديد، تشكيلة AKSAMIX™ وVLC GHANI، تحاليل الجودة وفرقنا الميدانية.",
@@ -287,6 +313,7 @@
       "contact.title": "اطلبوا عرض الثمن",
       "contact.lead": "اطلب لائحة الأثمان من المصنع أو فتح حساب موزع أو ملف التصدير. استجابة سريعة عبر الهاتف وواتساب.",
       "contact.plantLabel": "الوحدة الصناعية",
+      "contact.plantVal": "كلم 5.3 الطريق الإقليمية 3475، الغديرة، 24150 بئر جديد، المغرب",
       "contact.hqLabel": "المقر الإداري وأوقات العمل",
       "contact.hqValue": "ليساسفة، الدار البيضاء، الإثنين إلى السبت من 8:00 إلى 17:00",
       "contact.hqSub": "مغلق يوم الأحد، الشحن المباشر للشاحنات بالمصنع",
@@ -310,6 +337,20 @@
       "form.note": "يمنحك الطلب رقماً مرجعياً فورياً وملخصاً جاهزاً لواتساب.",
       "form.submit": "إرسال طلب عرض الثمن",
       "form.waFollowup": "إرسال عبر واتساب",
+      "form.phName": "يوسف المنصوري",
+      "form.phCompany": "تعاونية دكالة للحليب",
+      "form.phPhone": "+212 6XX XX XX XX",
+      "form.phRegion": "الجديدة، سطات، تادلة…",
+      "form.phTonnage": "20 طناً في الشهر، أكياس أو سائب",
+      "form.phMessage": "اذكر احتياجاتك، وتيرة التموين أو أسئلتك التقنية…",
+      "form.prod1": "تشكيلة BOVI (V1 / V3) : عجول التسمين",
+      "form.prod2": "تشكيلة VLC GHANI وV+Intaj : الأبقار الحلوب",
+      "form.prod3": "تشكيلة خروف العيد والنعاج والماعز (M1 إلى M3)",
+      "form.prod4": "مكملات AKSAMIX™ المعدنية (40 كلغ) وأحجار اللحس",
+      "form.prod5": "زيارة تقنية للضيعة : مختبر AKSAM Lab",
+      "form.prod6": "طلب اعتماد موزع جهوي",
+      "form.prod7": "الدواجن والخيول وتجارة الحبوب",
+      "form.prod8": "شراكة التصدير والصفقات الكبرى",
       "sticky.text": "أثمان المصنع مباشرة، أكياس أو سائب",
       "footer.about": "منذ 2009 يقوم فريق ألف كساب المغرب بتصنيع وتوزيع الأعلاف المركبة ومكملات AKSAMIX™ انطلاقاً من بئر جديد.",
       "footer.signoff": "شركة ألف كساب المغرب ش.ذ.م.م.، الغديرة، بئر جديد.",
@@ -317,15 +358,24 @@
       "footer.brochure": "الملف المؤسساتي PDF",
       "footer.careers": "التوظيف",
       "footer.legalHead": "العنوان والبيانات القانونية",
+      "footer.addrPlant": "كلم 5.3 الطريق الإقليمية 3475، الغديرة، بئر جديد",
+      "footer.addrHq": "المقر الإداري: ليساسفة، الدار البيضاء",
       "footer.rights": "نجاحكم، هدفنا.",
       "modal.quote": "اطلب عرض ثمن",
       "modal.print": "طباعة / PDF",
+      "ui.skipLink": "الانتقال إلى المحتوى",
       "ui.sheetBtn": "البطاقة التقنية",
       "ui.quoteBtn": "اطلب عرض ثمن",
       "ui.sacks": "كيس",
       "ui.heads": "رأس",
       "ui.sacksPerWeek": "كيس/أسبوع",
+      "ui.tonUnit": "طن",
+      "ui.dailyUnit": "كلغ / يوم",
+      "ui.daysUnit": "يوماً",
+      "ui.prefillPrefix": "طلب معلومات وعرض ثمن من المصنع حول: ",
       "ui.recPrefix": "التشكيلة المقترحة: ",
+      "ui.formErrTitle": "حقول إلزامية",
+      "ui.formErrInfo": "تنبيه",
       "ui.formSuccessTitle": "تم تسجيل طلبكم بنجاح",
       "ui.formSuccessText": "تم حفظ طلب عرض الثمن برقم مرجعي خاص. اضغط أدناه لإرسال الملخص عبر واتساب.",
       "ui.formErrRequired": "يرجى إدخال الاسم الكامل ورقم الهاتف أو واتساب لإرسال الطلب.",
@@ -417,6 +467,7 @@
       "plant.c1Sub": "80% 4- and 5-star reviews praising feed consistency and reliable B2B delivery.",
       "plant.c2Title": "Quality and ONSSA approval",
       "plant.c2Sub": "Coface Quality Label recognition, sanitary approval ALP.53.25.17, and RTM TV feature.",
+      "plant.c3Val": "Booth E23",
       "plant.c3Title": "Feed Pavilion, Meknes",
       "plant.c3Sub": "Regular exhibitor at SIAM (International Agricultural Show in Morocco) meeting farmers.",
       "network.title": "National dealers and on-farm AKSAM Lab visits",
@@ -449,6 +500,7 @@
       "contact.title": "Request your quote",
       "contact.lead": "Request ex-works pricing, distributor onboarding, or an export dossier. Fast response by phone and WhatsApp.",
       "contact.plantLabel": "Industrial feed mill",
+      "contact.plantVal": "Km 5.3 RP 3475, Laghdira, 24150 Bir Jdid, Morocco",
       "contact.hqLabel": "Head office and dispatch hours",
       "contact.hqValue": "Lissasfa, Casablanca, Monday to Saturday 08:00 to 17:00",
       "contact.hqSub": "Closed Sunday, direct truck loading on site",
@@ -472,6 +524,20 @@
       "form.note": "Submitting logs a tracking reference and prepares a WhatsApp summary.",
       "form.submit": "Send my quote request",
       "form.waFollowup": "Open on WhatsApp",
+      "form.phName": "Youssef El Mansouri",
+      "form.phCompany": "Doukkala Dairy Cooperative",
+      "form.phPhone": "+212 6XX XX XX XX",
+      "form.phRegion": "El Jadida, Settat, Tadla…",
+      "form.phTonnage": "20 tons per month, sacks or bulk",
+      "form.phMessage": "Share your feed needs, delivery schedule, or technical questions…",
+      "form.prod1": "BOVI Range (V1 / V3): Beef cattle fattening",
+      "form.prod2": "VLC GHANI & V+Intaj Range: Dairy cows",
+      "form.prod3": "Agneau Aïd, Ewe & Goat Range (M1 to M3)",
+      "form.prod4": "AKSAMIX™ CMV Range (40 kg) & Mineral Lick Blocks",
+      "form.prod5": "On-farm technical visit: AKSAM Lab",
+      "form.prod6": "Regional distributor authorization request",
+      "form.prod7": "Poultry, Equine & Wholesale Grain Trading",
+      "form.prod8": "Export Partnership / Institutional Accounts",
       "sticky.text": "Ex-works pricing, sacks or bulk",
       "footer.about": "Since 2009, Alf Kessab Al Maghreb has formulated compound feeds and AKSAMIX™ mineral supplements from Bir Jdid.",
       "footer.signoff": "Alf Kessab Al Maghreb S.A.R.L., Laghdira, Bir Jdid.",
@@ -479,15 +545,24 @@
       "footer.brochure": "Corporate PDF",
       "footer.careers": "Careers",
       "footer.legalHead": "Locations and registry",
+      "footer.addrPlant": "Km 5.3 RP 3475, Laghdira, Bir Jdid",
+      "footer.addrHq": "Head office: Lissasfa, Casablanca",
       "footer.rights": "Your success, our objective.",
       "modal.quote": "Request a quote",
       "modal.print": "Print / PDF",
+      "ui.skipLink": "Skip to content",
       "ui.sheetBtn": "Datasheet",
       "ui.quoteBtn": "Request a quote",
       "ui.sacks": "sacks",
       "ui.heads": "heads",
       "ui.sacksPerWeek": "sacks/wk",
+      "ui.tonUnit": "t",
+      "ui.dailyUnit": "kg / day",
+      "ui.daysUnit": "days",
+      "ui.prefillPrefix": "Ex-works pricing / product information request for: ",
       "ui.recPrefix": "Recommended line: ",
+      "ui.formErrTitle": "Required fields",
+      "ui.formErrInfo": "Notice",
       "ui.formSuccessTitle": "Inquiry recorded",
       "ui.formSuccessText": "Your quote request has been logged. Open the pre-filled summary on WhatsApp below if you wish.",
       "ui.formErrRequired": "Enter your full name and phone or WhatsApp number before submitting.",
@@ -547,7 +622,7 @@
       img: "/images/dairy-farm.webp",
       fr: {
         tag: "VLC GHANI et V+Intaj, vaches laitières",
-        title: "Rendement laitier soutenu, « خدم وأنت مرتاح »",
+        title: "Rendement laitier soutenu, « \u2067خدم وأنت مرتاح\u2069 »",
         desc: "Nos formules VLC GHANI et V+Intaj soutiennent le pic de lactation, les taux protéiques et la régularité quotidienne de l’élevage.",
         chips: ["VLC GHANI", "V+Intaj", "AKSAMIX™ Lait", "Blocs à lécher"],
       },
@@ -639,11 +714,11 @@
       name: { fr: "BOVI Démarrage & Croissance (V1)", ar: "BOVI بداية ونمو العجول (V1)", en: "BOVI Starter & Grower (V1)" },
       target: {
         fr: "Veaux d’engraissement en post-sevrage et démarrage intensif (120 à 300 kg).",
-        ar: "عجول التسمين بعد الفطام ومرحلة البداية والنمو السريع (120 à 300 كلغ).",
-        en: "Post-weaning calves and early intensive fattening stage (120 à 300 kg).",
+        ar: "عجول التسمين بعد الفطام ومرحلة البداية والنمو السريع (120 إلى 300 كلغ).",
+        en: "Post-weaning calves and early intensive fattening stage (120 to 300 kg).",
       },
       m1Label: { fr: "Protéine Brute*", ar: "البروتين الخام*", en: "Crude Protein*" },
-      m1Val: "16 à 17 %",
+      m1Val: { fr: "16 à 17 %", ar: "16 إلى 17 %", en: "16 to 17%" },
       m2Label: { fr: "Présentation", ar: "الشكل", en: "Form" },
       m2Val: { fr: "Granulé 4 mm", ar: "حبيبات 4 ملم", en: "4 mm Pellet" },
       specs: {
@@ -664,7 +739,7 @@
         en: [
           ["Target segment", "Fattening calves : Starter & Grower phase"],
           ["Sanitary approval", "ONSSA ALP.53.25.17 (Bir Jdid)"],
-          ["Crude protein (indicative)", "16%, 17%"],
+          ["Crude protein (indicative)", "16% to 17%"],
           ["Supplementation", "Vitamins A, D3, E + trace minerals + rumen buffers"],
           ["Packaging", "50 kg AKSAM sacks or bulk truckload"],
         ],
@@ -689,7 +764,7 @@
         en: "Young bulls in finishing stage targeting rapid daily gain and carcass yield.",
       },
       m1Label: { fr: "Protéine Brute*", ar: "البروتين الخام*", en: "Crude Protein*" },
-      m1Val: "13,5 à 15 %",
+      m1Val: { fr: "13,5 à 15 %", ar: "13.5 إلى 15 %", en: "13.5 to 15%" },
       m2Label: { fr: "Objectif", ar: "الهدف", en: "Focus" },
       m2Val: { fr: "GMQ & Rendement", ar: "الوزن والمردودية", en: "ADG & Carcass" },
       specs: {
@@ -710,7 +785,7 @@
         en: [
           ["Target segment", "Beef cattle : Finishing stage (>300 kg)"],
           ["Sanitary approval", "ONSSA ALP.53.25.17"],
-          ["Crude protein (indicative)", "13.5%, 15%"],
+          ["Crude protein (indicative)", "13.5% to 15%"],
           ["Digestive safety", "Integrated rumen buffering agents"],
           ["Packaging", "50 kg sacks or bulk ex-works Bir Jdid"],
         ],
@@ -718,7 +793,7 @@
       advice: {
         fr: "Ration recommandée de 5 à 8 kg/jour selon le poids vif et le fourrage de base. Compatible avec le complément minéral AKSAMIX™ Bovins.",
         ar: "الحصة التقديرية بين 5 و8 كلغ يومياً حسب الوزن الحي والأعلاف الخشنة. متكامل مع مكمل AKSAMIX™ لعجول التسمين.",
-        en: "Typical intake of 5 à 8 kg/day depending on live weight and forage base. Pairs seamlessly with AKSAMIX™ Beef CMV.",
+        en: "Typical intake of 5 to 8 kg/day depending on live weight and forage base. Pairs seamlessly with AKSAMIX™ Beef CMV.",
       },
       selectVal: "Gamme BOVI (V1 / V3) : Bovins Engraissement",
     },
@@ -735,7 +810,7 @@
         en: "Lactating dairy cows requiring balanced energy and protein for steady milk production.",
       },
       m1Label: { fr: "Protéine Brute*", ar: "البروتين الخام*", en: "Crude Protein*" },
-      m1Val: "17 à 18 %",
+      m1Val: { fr: "17 à 18 %", ar: "17 إلى 18 %", en: "17 to 18%" },
       m2Label: { fr: "Gamme", ar: "التشكيلة", en: "Line" },
       m2Val: { fr: "Formule Complète", ar: "التركيبة الكاملة", en: "Complete Formula" },
       specs: {
@@ -756,7 +831,7 @@
         en: [
           ["Official line", "AKSAM VLC GHANI : Dairy Cows"],
           ["Sanitary approval", "ONSSA ALP.53.25.17"],
-          ["Crude protein (indicative)", "17%, 18%"],
+          ["Crude protein (indicative)", "17% to 18%"],
           ["Ca / P balance", "Calibrated for lactation persistence & fertility"],
           ["Packaging", "50 kg sacks or bulk cooperative supply"],
         ],
@@ -781,7 +856,7 @@
         en: "High-producing dairy herds in early and peak lactation (>25 L/day).",
       },
       m1Label: { fr: "Protéine Brute*", ar: "البروتين الخام*", en: "Crude Protein*" },
-      m1Val: "19 à 20 %",
+      m1Val: { fr: "19 à 20 %", ar: "19 إلى 20 %", en: "19 to 20%" },
       m2Label: { fr: "Focus", ar: "التركيز", en: "Focus" },
       m2Val: { fr: "Pic & Taux Lait", ar: "الذروة وجودة الحليب", en: "Peak & Solids" },
       specs: {
@@ -802,7 +877,7 @@
         en: [
           ["Official line", "AKSAM V Plus Intaj : High-Yield Dairy"],
           ["Sanitary approval", "ONSSA ALP.53.25.17"],
-          ["Crude protein (indicative)", "19%, 20% with protected fraction"],
+          ["Crude protein (indicative)", "19% to 20% with protected fraction"],
           ["Rumen support", "Yeast, buffers & high-bioavailability trace minerals"],
           ["Packaging", "50 kg sacks or bulk ex-works Bir Jdid"],
         ],
@@ -817,17 +892,17 @@
     {
       id: "ovin-aid",
       cat: "sheep",
-      code: "Agneau Aïd M1 à M3",
+      code: { fr: "Agneau Aïd M1 à M3", ar: "خروف العيد M1–M3", en: "Agneau Aïd M1–M3" },
       badgeStyle: "product-code--sage",
       pack: { fr: "Sacs 50 kg", ar: "أكياس 50 كلغ", en: "50 kg Sacks" },
-      name: { fr: "Agneau Aïd & Engraissement (M1 à M3)", ar: "خروف العيد وتسمين الأغنام (M1 à M3)", en: "Agneau Aïd & Lamb Finisher (M1 à M3)" },
+      name: { fr: "Agneau Aïd & Engraissement (M1 à M3)", ar: "خروف العيد وتسمين الأغنام (M1 إلى M3)", en: "Agneau Aïd & Lamb Finisher (M1 to M3)" },
       target: {
         fr: "Agneaux d’engraissement et préparation saisonnière pour une conformation remarquable.",
         ar: "تسمين الخرفان والتحضير للمواسم بجودة مميزة واستساغة عالية.",
         en: "Feedlot lambs and seasonal sheep preparation for prime conformation.",
       },
       m1Label: { fr: "Protéine Brute*", ar: "البروتين الخام*", en: "Crude Protein*" },
-      m1Val: "15 à 16 %",
+      m1Val: { fr: "15 à 16 %", ar: "15 إلى 16 %", en: "15 to 16%" },
       m2Label: { fr: "Agrément", ar: "الاعتماد", en: "Approval" },
       m2Val: "ALP.53.25.17",
       specs: {
@@ -848,7 +923,7 @@
         en: [
           ["Official line", "AKSAM Agneau Aïd : 50 kg Sack"],
           ["Sanitary approval", "ONSSA ALP.53.25.17 (Bir Jdid, El Jadida)"],
-          ["Crude protein (indicative)", "15%, 16%"],
+          ["Crude protein (indicative)", "15% to 16%"],
           ["Urinary safety", "Balanced mineral profile against urinary calculi"],
           ["Packaging", "50 kg AKSAM sacks"],
         ],
@@ -1039,43 +1114,12 @@
   // ------------------------------------------------------------------------
   const GALLERY = [
     {
-      id: "g-plant-siam",
-      cat: "plant",
-      layout: "gallery-card--lead",
-      src: "/images/gallery-plant-siam.webp",
-      badge: { fr: "Usine & SIAM", ar: "المصنع وSIAM", en: "Plant & SIAM" },
-      title: {
-        fr: "Unité Industrielle Bir Jdid & Gamme AKSAMIX™",
-        ar: "مصنع بئر جديد وتشكيلة مكملات AKSAMIX™",
-        en: "Bir Jdid Feed Mill & AKSAMIX™ CMV Range",
-      },
-      caption: {
-        fr: "Notre complexe de silos à Bir Jdid et les 4 compléments minéraux vitaminés AKSAMIX™ présentés au SIAM (Pôle Aliments, Stand E23).",
-        ar: "مركّب صوامع بئر جديد ومكملات AKSAMIX™ الفيتامينية المعروضة في الملتقى الدولي للفلاحة SIAM (قطب الأعلاف، جناح E23).",
-        en: "Our Bir Jdid silo facility alongside the 4 AKSAMIX™ vitamin-mineral supplements showcased at SIAM (Feed Pavilion, Booth E23).",
-      },
-    },
-    {
-      id: "g-siam-team",
-      cat: "siam",
-      layout: "gallery-card--side gallery-card--portrait",
-      src: "/images/gallery-siam-team.webp",
-      badge: { fr: "SIAM Meknès", ar: "معرض SIAM مكناس", en: "SIAM Meknes" },
-      title: {
-        fr: "L’Équipe AKSAM au Salon International de l’Agriculture",
-        ar: "فريق أكسام بالملتقى الدولي للفلاحة بمكناس",
-        en: "The AKSAM Team at SIAM Meknes",
-      },
-      caption: {
-        fr: "Direction, ingénieurs et commerciaux réunis sur le stand AKSAM autour des gammes ovines, bovines et d’AKSAM Lab.",
-        ar: "الإدارة والمهندسون والفريق التجاري مجتمعون برواق أكسام حول تشكيلات الأغنام والأبقار ومختبر AKSAM Lab.",
-        en: "Management, nutritionists, and field sales representatives welcoming breeders at the AKSAM pavilion.",
-      },
-    },
-    {
       id: "g-siam-lab",
       cat: "lab",
-      layout: "gallery-card--portrait",
+      layout: "gallery-card--lead gallery-card--people",
+      ratioClass: "gallery-card--wide169 gallery-card--people",
+      width: 1024,
+      height: 576,
       src: "/images/gallery-siam-lab.webp",
       badge: { fr: "AKSAM Lab & CMV", ar: "مختبر AKSAM Lab", en: "AKSAM Lab & CMV" },
       title: {
@@ -1090,26 +1134,32 @@
       },
     },
     {
-      id: "g-siam-vlc",
-      cat: "siam",
-      layout: "gallery-card--portrait",
-      src: "/images/gallery-siam-vlc.webp",
-      badge: { fr: "Conseil Terrain", ar: "مواكبة الكساب", en: "Field Advisory" },
+      id: "g-plant-siam",
+      cat: "plant",
+      layout: "gallery-card--side gallery-card--square",
+      ratioClass: "gallery-card--square",
+      width: 1024,
+      height: 1024,
+      src: "/images/gallery-plant-siam.webp",
+      badge: { fr: "Usine & SIAM", ar: "المصنع وSIAM", en: "Plant & SIAM" },
       title: {
-        fr: "VLC GHANI, V+Intaj & Agneau Aïd au SIAM",
-        ar: "لقاءات مع الكسابين حول VLC GHANI وخروف العيد",
-        en: "Breeder Consultations : VLC GHANI & Agneau Aïd",
+        fr: "Unité Industrielle Bir Jdid & Gamme AKSAMIX™",
+        ar: "مصنع بئر جديد وتشكيلة مكملات AKSAMIX™",
+        en: "Bir Jdid Feed Mill & AKSAMIX™ CMV Range",
       },
       caption: {
-        fr: "Échanges techniques directs avec les éleveurs autour des formules complètes VLC GHANI, V+Intaj et Agneau Aïd (ONSSA ALP.53.25.17).",
-        ar: "حوارات تقنية مباشرة مع الكسابين حول التركيبة الكاملة VLC GHANI، V+Intaj وخروف العيد.",
-        en: "Direct technical consultations with breeders featuring VLC GHANI, V+Intaj, and Agneau Aïd complete formulas.",
+        fr: "Notre complexe de silos à Bir Jdid et les 4 compléments minéraux vitaminés AKSAMIX™ présentés au SIAM (Pôle Aliments, Stand E23).",
+        ar: "مركّب صوامع بئر جديد ومكملات AKSAMIX™ الفيتامينية المعروضة في الملتقى الدولي للفلاحة SIAM (قطب الأعلاف، جناح E23).",
+        en: "Our Bir Jdid silo facility alongside the 4 AKSAMIX™ vitamin-mineral supplements showcased at SIAM (Feed Pavilion, Booth E23).",
       },
     },
     {
       id: "g-siam-leaders",
       cat: "siam",
-      layout: "gallery-card--portrait",
+      layout: "gallery-card--people",
+      ratioClass: "gallery-card--people",
+      width: 1024,
+      height: 768,
       src: "/images/gallery-siam-leaders.webp",
       badge: { fr: "Direction & Équipe", ar: "الإدارة والفريق", en: "Leadership" },
       title: {
@@ -1124,26 +1174,12 @@
       },
     },
     {
-      id: "g-silos-arch",
-      cat: "plant",
-      layout: "",
-      src: "/images/hero-plant.webp",
-      badge: { fr: "Silos Bir Jdid", ar: "صوامع بئر جديد", en: "Bir Jdid Silos" },
-      title: {
-        fr: "Batterie de Silos & Tour de Granulation",
-        ar: "بطارية الصوامع وبرج التصنيع ببئر جديد",
-        en: "Ventilated Grain Silo Battery & Mill Tower",
-      },
-      caption: {
-        fr: "Stockage ventilé grande capacité et lignes automatisées sur l’axe stratégique Casablanca et Jorf Lasfar (RP 3475).",
-        ar: "تخزين مهوّى بسعة كبيرة وخطوط إنتاج أوتوماتيكية على المحور الاستراتيجي الدار البيضاء, الجرف الأصفر.",
-        en: "High-capacity ventilated grain storage and automated milling on the Casablanca et Jorf Lasfar axis (RP 3475).",
-      },
-    },
-    {
       id: "g-bovi-farm",
       cat: "farms",
       layout: "",
+      ratioClass: "",
+      width: 1152,
+      height: 864,
       src: "/images/bovi-cattle.webp",
       badge: { fr: "Filière Bovins", ar: "عجول التسمين", en: "Beef Cattle" },
       title: {
@@ -1161,6 +1197,9 @@
       id: "g-dairy-farm",
       cat: "farms",
       layout: "",
+      ratioClass: "",
+      width: 1152,
+      height: 864,
       src: "/images/dairy-farm.webp",
       badge: { fr: "Filière Laitière", ar: "الأبقار الحلوب", en: "Dairy Herds" },
       title: {
@@ -1172,6 +1211,66 @@
         fr: "Accompagnement nutritionnel des troupeaux Holstein et coopératives laitières de la Chaouia-Doukkala.",
         ar: "مواكبة غذائية لضيعات الأبقار الحلوب والتعاونيات الفلاحية بحوض الشاوية, دكالة.",
         en: "Nutritional support for modern Holstein barns and dairy cooperatives across Chaouia-Doukkala.",
+      },
+    },
+    {
+      id: "g-siam-vlc",
+      cat: "siam",
+      layout: "gallery-card--wide5 gallery-card--people",
+      ratioClass: "gallery-card--wide169 gallery-card--people",
+      width: 1024,
+      height: 576,
+      src: "/images/gallery-siam-vlc.webp",
+      badge: { fr: "Conseil Terrain", ar: "مواكبة الكساب", en: "Field Advisory" },
+      title: {
+        fr: "VLC GHANI, V+Intaj & Agneau Aïd au SIAM",
+        ar: "لقاءات مع الكسابين حول VLC GHANI وخروف العيد",
+        en: "Breeder Consultations : VLC GHANI & Agneau Aïd",
+      },
+      caption: {
+        fr: "Échanges techniques directs avec les éleveurs autour des formules complètes VLC GHANI, V+Intaj et Agneau Aïd (ONSSA ALP.53.25.17).",
+        ar: "حوارات تقنية مباشرة مع الكسابين حول التركيبة الكاملة VLC GHANI، V+Intaj وخروف العيد.",
+        en: "Direct technical consultations with breeders featuring VLC GHANI, V+Intaj, and Agneau Aïd complete formulas.",
+      },
+    },
+    {
+      id: "g-silos-arch",
+      cat: "plant",
+      layout: "gallery-card--silos4",
+      ratioClass: "gallery-card--wide169",
+      width: 1344,
+      height: 756,
+      src: "/images/hero-plant.webp",
+      badge: { fr: "Silos Bir Jdid", ar: "صوامع بئر جديد", en: "Bir Jdid Silos" },
+      title: {
+        fr: "Batterie de Silos & Tour de Granulation",
+        ar: "بطارية الصوامع وبرج التصنيع ببئر جديد",
+        en: "Ventilated Grain Silo Battery & Mill Tower",
+      },
+      caption: {
+        fr: "Stockage ventilé grande capacité et lignes automatisées sur l’axe stratégique Casablanca et Jorf Lasfar (RP 3475).",
+        ar: "تخزين مهوّى بسعة كبيرة وخطوط إنتاج أوتوماتيكية على المحور الاستراتيجي الدار البيضاء والجرف الأصفر.",
+        en: "High-capacity ventilated grain storage and automated milling on the Casablanca and Jorf Lasfar axis (RP 3475).",
+      },
+    },
+    {
+      id: "g-siam-team",
+      cat: "siam",
+      layout: "gallery-card--team3 gallery-card--square",
+      ratioClass: "gallery-card--square",
+      width: 1024,
+      height: 1024,
+      src: "/images/gallery-siam-team.webp",
+      badge: { fr: "SIAM Meknès", ar: "معرض SIAM مكناس", en: "SIAM Meknes" },
+      title: {
+        fr: "L’Équipe AKSAM au Salon International de l’Agriculture",
+        ar: "فريق أكسام بالملتقى الدولي للفلاحة بمكناس",
+        en: "The AKSAM Team at SIAM Meknes",
+      },
+      caption: {
+        fr: "Direction, ingénieurs et commerciaux réunis sur le stand AKSAM autour des gammes ovines, bovines et d’AKSAM Lab.",
+        ar: "الإدارة والمهندسون والفريق التجاري مجتمعون برواق أكسام حول تشكيلات الأغنام والأبقار ومختبر AKSAM Lab.",
+        en: "Management, nutritionists, and field sales representatives welcoming breeders at the AKSAM pavilion.",
       },
     },
   ];
@@ -1201,7 +1300,7 @@
       fr: [
         { threshold: "Tarissement", stage: "Préparation vêlage", feed: "Ration tarie et AKSAMIX™ Lait", ration: "2 à 3 kg par vache et jour", notes: "Sécurise la mise bas, prépare la papille ruminale et prévient la fièvre de lait." },
         { threshold: "Pic supérieur à 25 L/j", stage: "Début et pic de lactation", feed: "V+Intaj (V Plus Intaj)", ration: "7 à 10 kg par vache et jour", notes: "Protéines protégées, énergie concentrée et levures pour soutenir le pic sans amaigrissement." },
-        { threshold: "Persistance", stage: "Milieu et fin de lactation", feed: "VLC GHANI, formule complète", ration: "5 à 7 kg par vache et jour", notes: "Maintien durable des taux protéique et butyreux (« خدم وأنت مرتاح ») et bloc minéral." },
+        { threshold: "Persistance", stage: "Milieu et fin de lactation", feed: "VLC GHANI, formule complète", ration: "5 à 7 kg par vache et jour", notes: "Maintien durable des taux protéique et butyreux (« \u2067خدم وأنت مرتاح\u2069 ») et bloc minéral." },
       ],
       ar: [
         { threshold: "فترة الجفاف", stage: "التحضير للولادة", feed: "عليقة متوازنة وAKSAMIX™ حلوب", ration: "2 إلى 3 كلغ للبقرة يومياً", notes: "تهيئة الكرش للولادة والوقاية من نقص الكالسيوم بعد الوضع." },
@@ -1269,7 +1368,7 @@
     },
     sheep: {
       kgPerDay: 1.1,
-      rec: { fr: "Agneau Aïd (M1 à M3) + AKSAMIX™ 40 kg", ar: "خروف العيد (M1 à M3) + مكمل AKSAMIX™ 40 كلغ", en: "Agneau Aïd (M1 à M3) + 40 kg AKSAMIX™" },
+      rec: { fr: "Agneau Aïd (M1 à M3) + AKSAMIX™ 40 kg", ar: "خروف العيد (M1 إلى M3) + مكمل AKSAMIX™ 40 كلغ", en: "Agneau Aïd (M1 to M3) + 40 kg AKSAMIX™" },
       selectVal: "Gamme Agneau Aïd, Brebis & Chèvre (M1 à M3)",
       defaultCount: 250,
       min: 20,
@@ -1558,11 +1657,11 @@
       .map((item, idx) => {
         const spanClass = currentGalleryFilter === "all"
           ? item.layout
-          : (item.layout.includes("portrait") ? "gallery-card--wide gallery-card--portrait" : "gallery-card--wide");
+          : `gallery-card--filtered ${item.ratioClass || ""}`.trim();
         return `
       <button type="button" class="gallery-card ${spanClass}" data-gallery-idx="${idx}" aria-label="${localized(item.title)}">
         <span class="gallery-card-frame">
-          <img src="${item.src}" alt="${localized(item.title)}" width="1200" height="900" loading="lazy" />
+          <img src="${item.src}" alt="${localized(item.title)}" width="${item.width || 1200}" height="${item.height || 900}" loading="lazy" />
         </span>
         <span class="gallery-card-meta">
           <span class="gallery-card-title">${localized(item.title)}</span>
@@ -1657,7 +1756,7 @@
     if (!prod || !specModal) return;
     activeModalProduct = prod;
     if (modalCode) {
-      modalCode.textContent = prod.code;
+      modalCode.textContent = localized(prod.code);
       modalCode.className = `product-code ${prod.badgeStyle || ""}`;
     }
     if (modalTitle) modalTitle.textContent = localized(prod.name);
@@ -1743,16 +1842,16 @@
 
     const tons = totalKg / 1000;
     const sacks = Math.ceil(totalKg / 50);
-    const locale = currentLang === "en" ? "en-US" : "fr-FR";
+    const locale = currentLang === "fr" ? "fr-FR" : "en-US";
 
     if (calcTons) {
       calcTons.textContent = `${tons.toLocaleString(locale, {
         minimumFractionDigits: 1,
         maximumFractionDigits: 1,
-      })} T`;
+      })} ${t("ui.tonUnit")}`;
     }
     if (calcSacks) calcSacks.textContent = `${sacks.toLocaleString(locale)} ${t("ui.sacks")}`;
-    if (calcDaily) calcDaily.textContent = `${dailyKg.toLocaleString(locale)} kg / j`;
+    if (calcDaily) calcDaily.textContent = `${dailyKg.toLocaleString(locale)} ${t("ui.dailyUnit")}`;
     if (calcRecommended) calcRecommended.textContent = `${t("ui.recPrefix")}${localized(cfg.rec)}`;
   }
 
@@ -1811,7 +1910,7 @@
     if (fTonnage && tonnageText) fTonnage.value = tonnageText;
     if (fRole && forceRole) fRole.value = forceRole;
     if (fMessage && noteProduct) {
-      fMessage.value = `Demande d'informations / tarif usine pour : ${noteProduct}`;
+      fMessage.value = `${t("ui.prefillPrefix")}${noteProduct}`;
     }
 
     const contactSec = document.getElementById("contact");
@@ -1835,7 +1934,7 @@
           : "Éleveur / Exploitation agricole";
       prefillQuoteForm(
         cfg.selectVal,
-        `${tonsStr} (${sacksStr}) : ${calcState.days} jours`,
+        `${tonsStr} (${sacksStr}) : ${calcState.days} ${t("ui.daysUnit")}`,
         localized(cfg.rec),
         roleVal
       );
@@ -1974,7 +2073,7 @@
       if (missingName || missingPhone) {
         if (formFeedback) {
           formFeedback.className = "form-feedback is-visible is-error";
-          feedbackTitle.textContent = "Champs requis";
+          feedbackTitle.textContent = t("ui.formErrTitle");
           feedbackText.textContent = t("ui.formErrRequired");
           feedbackWaLink.classList.remove("is-visible");
         }
@@ -1985,7 +2084,7 @@
 
       if (turnstileWidgetId !== null && !turnstileToken) {
         formFeedback.className = "form-feedback is-visible is-error";
-        feedbackTitle.textContent = "Info";
+        feedbackTitle.textContent = t("ui.formErrInfo");
         feedbackText.textContent = t("ui.formErrCaptcha");
         feedbackWaLink.classList.remove("is-visible");
         return;
@@ -2020,7 +2119,7 @@
         inquiryForm.reset();
       } catch (err) {
         formFeedback.className = "form-feedback is-visible is-error";
-        feedbackTitle.textContent = "Info";
+        feedbackTitle.textContent = t("ui.formErrInfo");
         const errKey =
           err && err.kind === "rate" ? "ui.formErrRate" : err && err.kind === "captcha" ? "ui.formErrCaptcha" : "ui.formErrServer";
         feedbackText.textContent = t(errKey);
@@ -2095,6 +2194,12 @@
       const key = el.dataset.i18n;
       const translated = t(key);
       if (translated) el.textContent = translated;
+    });
+
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.dataset.i18nPlaceholder;
+      const translated = t(key);
+      if (translated) el.setAttribute("placeholder", translated);
     });
 
     renderSpotlight();
