@@ -1,3 +1,5 @@
+import { publicResponse, brochureResponse } from "./seo.js";
+
 const WHATSAPP_NUMBER = "212661966072";
 const SESSION_COOKIE = "aksam_admin_session";
 const SESSION_TTL_MS = 24 * 60 * 60 * 1000;
@@ -504,11 +506,7 @@ export default {
     // 3. Admin Page (/admin) & Corporate Plaquette (/plaquette)
     // -----------------------------------------------------------------------
     if (url.pathname === "/plaquette" || url.pathname === "/plaquette/") {
-      const assetReq = new Request(new URL("/plaquette.html", request.url), {
-        method: "GET",
-        headers: request.headers,
-      });
-      return env.ASSETS.fetch(assetReq);
+      return brochureResponse(request, env);
     }
 
     if (url.pathname === "/admin" || url.pathname === "/admin/") {
@@ -783,69 +781,6 @@ export default {
       return jsonResponse({ ok: false, error: "Not found" }, 404);
     }
 
-    // -----------------------------------------------------------------------
-    // 6. Language-aware <head> for shared / crawled links (/?lang=ar, /?lang=en)
-    //    The page body is still translated client-side; this makes the title,
-    //    description, Open Graph and canonical correct before any JS runs.
-    // -----------------------------------------------------------------------
-    const requestedLang = url.searchParams.get("lang");
-    if (
-      url.pathname === "/" &&
-      (request.method === "GET" || request.method === "HEAD") &&
-      (requestedLang === "ar" || requestedLang === "en")
-    ) {
-      try {
-        const [pageRes, metaRes] = await Promise.all([
-          env.ASSETS.fetch(request),
-          env.ASSETS.fetch(new Request(new URL("/head-meta.json", url))),
-        ]);
-        const meta = metaRes.ok ? (await metaRes.json())[requestedLang] : null;
-        const contentType = pageRes.headers.get("content-type") || "";
-        if (meta && pageRes.ok && contentType.includes("text/html")) {
-          const selfUrl = `${url.origin}/?lang=${requestedLang}`;
-          const setContent = (value) => ({
-            element(el) {
-              el.setAttribute("content", value);
-            },
-          });
-          return new HTMLRewriter()
-            .on("html", {
-              element(el) {
-                el.setAttribute("lang", meta.lang);
-                el.setAttribute("dir", meta.dir);
-              },
-            })
-            .on("title", {
-              element(el) {
-                el.setInnerContent(meta.title);
-              },
-            })
-            .on('meta[name="description"]', setContent(meta.description))
-            .on('meta[property="og:title"]', setContent(meta.ogTitle))
-            .on('meta[property="og:description"]', setContent(meta.ogDescription))
-            .on('meta[property="og:locale"]', setContent(meta.locale))
-            .on('meta[property="og:url"]', setContent(selfUrl))
-            .on('meta[name="twitter:title"]', setContent(meta.ogTitle))
-            .on('meta[name="twitter:description"]', setContent(meta.ogDescription))
-            .on('link[rel="canonical"]', {
-              element(el) {
-                el.setAttribute("href", selfUrl);
-              },
-            })
-            .transform(pageRes);
-        }
-        return pageRes;
-      } catch (err) {
-        console.error(
-          JSON.stringify({
-            level: "error",
-            event: "lang_head_rewrite_failed",
-            message: err instanceof Error ? err.message : "Unknown error",
-          })
-        );
-      }
-    }
-
-    return env.ASSETS.fetch(request);
+    return publicResponse(request, env);
   },
 };

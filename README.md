@@ -35,9 +35,21 @@ npx wrangler secret put TURNSTILE_SECRET_KEY
 
 When the secret is set, submissions without a valid token are rejected (`403`, `code: "captcha"`). If Cloudflare's verification endpoint is unreachable the Worker fails open and logs `turnstile_verify_unavailable`.
 
-## Language-Aware Sharing
+## Public pages and search
 
-`/?lang=ar` and `/?lang=en` open the site in that language. The Worker rewrites the `<title>`, description, Open Graph tags, `lang`/`dir` and canonical for those URLs so WhatsApp and search previews match the language. All per-language head text lives in `public/head-meta.json`. Canonical, `og:url` and sitemap URLs are hard-coded to the `workers.dev` host: update them when a custom domain is attached.
+French uses the bare path. Arabic uses `?lang=ar` and English uses `?lang=en`. The Worker renders the homepage catalog and all 17 detail pages in the requested language before JavaScript runs. The French brochure at `/plaquette` has one canonical URL.
+
+- Edit products, specifications and translations in `public/catalog.js`. The homepage and standalone sheets share this data.
+- Edit ranges, services and product paths in `src/sections.js` and `public/catalog.js`. Templates are in `src/pages.js`, with styles in `public/guide.css`.
+- Edit homepage search text in `public/head-meta.json`. The Worker builds metadata, structured data, `/robots.txt` and `/sitemap.xml` in `src/seo.js`. Keep the default static asset fallback disabled so that unknown pages return HTTP 404.
+- Run `node scripts/check-search.mjs http://127.0.0.1:8787` with the local Worker running. For a live check, supply the public HTTPS origin instead. The check reads each sitemap URL, validates metadata and language links, follows the internal link graph, and checks preview images. It submits no forms.
+
+### Connecting the company domain
+
+1. Confirm the preferred hostname, current website URLs, DNS provider and factory address with AKSAM. Record the current DNS configuration, especially mail and verification records.
+2. Connect the hostname to the existing Worker and check HTTPS before redirecting any traffic. Set `SITE_ORIGIN` in `wrangler.jsonc` to the preferred HTTPS origin, then deploy. Leave the existing D1 binding and secrets in place.
+3. Redirect alternate site hostnames permanently to the preferred host, preserving paths and query parameters. Map any changed legacy pages to the closest corresponding pages. Keep the old hostname available for redirects.
+4. Run the live check against the new origin and verify redirects, the brochure, the quote form and the admin login. Verify the domain in Google Search Console, submit `/sitemap.xml` and inspect representative product and language URLs.
 
 ## Local Development & Deployment
 
@@ -49,7 +61,7 @@ npm run dev
 
 ## Browser tests
 
-The tests start a local Worker on port 8792 and intercept inquiry submissions. They cover responsive navigation, keyboard access, printing, estimated tonnage and quote requests.
+The tests start a local Worker on port 8792 and intercept inquiry submissions. They cover the sitemap, language links, non-JavaScript catalog, responsive navigation, keyboard access, printing, estimated tonnage and quote requests.
 
 ```bash
 npx playwright install chromium

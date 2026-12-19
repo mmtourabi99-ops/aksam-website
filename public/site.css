@@ -379,6 +379,10 @@ ol, ul { list-style: none; }
 }
 .site-header.is-scrolled .lang-switch { border-color: var(--rule-strong); }
 .lang-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
   min-width: 44px;
   min-height: 44px;
   padding: 0 10px;
@@ -794,6 +798,8 @@ ol, ul { list-style: none; }
   color: var(--ink);
 }
 .product-target { margin-top: 8px; font-size: 0.9rem; color: var(--ink-2); }
+.product-name a, .title-link { text-decoration-color: var(--rule-strong); text-decoration-thickness: 1px; }
+.product-name a:hover, .title-link:hover { color: var(--forest-700); text-decoration-color: currentColor; }
 .product-metrics {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1516,6 +1522,24 @@ select.field-input { appearance: auto; }
   color: rgba(250, 249, 245, 0.78);
 }
 .site-footer::before { content: ""; display: block; height: 3px; background: var(--grad-brand); }
+.catalog-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  padding-block: 18px;
+  border-top: 1px solid var(--rule-dark);
+}
+.catalog-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ivory);
+  font-size: 0.87rem;
+  text-decoration-color: var(--earth-300);
+}
+.catalog-nav a:hover { color: var(--earth-300); }
+/* Without the interactive form, visitors can use the phone and WhatsApp links. */
+html:not(.js-ready) :is(.sticky-order-bar, .form-well, .product-actions) { display: none; }
 .footer-top {
   display: grid;
   grid-template-columns: minmax(0, 6fr) minmax(0, 3fr) minmax(0, 4fr);

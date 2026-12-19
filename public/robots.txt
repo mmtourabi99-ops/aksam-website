@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-Allow: /plaquette
-Disallow: /admin
-Disallow: /api/
-
-Sitemap: https://aksam-website.m-mtourabi99.workers.dev/sitemap.xml
