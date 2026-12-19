@@ -4,7 +4,7 @@ Official web showcase, B2B lead capture backend (Cloudflare D1 + Google Sheets s
 
 ## Features
 
-- **Trilingual (`FR` / `عربي` RTL / `EN`):** Organic brand identity (**Cormorant Garamond** + **Montserrat** + **Amiri / IBM Plex Sans Arabic**) with official AKSAM logo & favicons.
+- The French, Arabic (RTL) and English versions use Cormorant Garamond, Montserrat, Amiri and Cairo.
 - **Product Lines & Technical Datasheets:** `BOVI`, `VLC GHANI`, `V+Intaj`, `Agneau Aïd`, `AKSAMIX™ CMV`, poultry/equine, and bulk grain trading, with printable PDF datasheets.
 - **Interactive Photo Gallery & Lightbox:** Filterable 8-photo showcase of the Bir Jdid plant, `AKSAM Lab`, and SIAM Meknès.
 - **B2B Ration & Tonnage Estimator:** Estimates monthly/seasonal tonnage and 50 kg sacks and pre-fills the quote form.
@@ -47,7 +47,18 @@ npx wrangler d1 migrations apply aksam-inquiries --local
 npm run dev
 ```
 
-Deploy to production:
+## Browser tests
+
+The tests start a local Worker on port 8792 and intercept inquiry submissions. They cover responsive navigation, keyboard access, printing, estimated tonnage and quote requests.
+
+```bash
+npx playwright install chromium
+npm test
+```
+
+Set `CHROMIUM_EXE` to use an existing Chromium executable. For a manual end-to-end test with local D1, use the development instructions above and leave the Google Sheets webhook unconfigured.
+
+## Production deployment
 
 ```bash
 npm run deploy

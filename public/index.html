@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AKSAM, Alf Kessab Al Maghreb : nutrition animale à Bir Jdid</title>
-  <meta name="description" content="AKSAM (Alf Kessab Al Maghreb), votre réussite, notre objectif. Aliments composés BOVI, VLC GHANI, V+Intaj, Agneau Aïd, compléments minéraux AKSAMIX™ et négoce de céréales à Bir Jdid, Maroc." />
+  <meta name="description" content="AKSAM (Alf Kessab Al Maghreb), votre réussite, notre objectif. Aliments composés BOVI, VLC GHANI, V+Intaj, Agneau Aïd, compléments minéraux AKSAMIX™, génisses Holstein OPTI-BÉTAILS et négoce de céréales à Bir Jdid, Maroc." />
   <meta name="theme-color" content="#081C11" />
   <link rel="canonical" href="https://aksam-website.m-mtourabi99.workers.dev/" />
   <link rel="alternate" hreflang="fr" href="https://aksam-website.m-mtourabi99.workers.dev/" />
@@ -125,7 +125,7 @@
         <span class="brand-wordmark ltr-isolate">AKSAM</span>
       </a>
 
-      <nav class="site-nav" id="desktopNav" aria-label="Navigation principale">
+      <nav class="site-nav" id="desktopNav" aria-label="Navigation principale" data-i18n-label="ui.navigation">
         <a href="#accueil" class="nav-link is-active" data-i18n="nav.home">Accueil</a>
         <a href="#gammes" class="nav-link" data-i18n="nav.products">Gammes</a>
         <a href="#calculateur" class="nav-link" data-i18n="nav.calc">Calculateur</a>
@@ -136,7 +136,7 @@
       </nav>
 
       <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Choisir la langue">
+        <div class="lang-switch" role="group" aria-label="Choisir la langue" data-i18n-label="ui.languages">
           <button type="button" class="lang-btn is-active" data-lang="fr" lang="fr" aria-pressed="true">FR</button>
           <button type="button" class="lang-btn" data-lang="ar" lang="ar" aria-pressed="false">عربي</button>
           <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="false">EN</button>
@@ -144,7 +144,7 @@
 
         <a href="#contact" class="btn btn--quiet header-cta" data-i18n="nav.cta">Demander un devis</a>
 
-        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Ouvrir le menu" data-i18n-label="ui.openMenu" aria-expanded="false" aria-controls="mobileDrawer">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M3 6.5H17M3 13.5H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
           </svg>
@@ -153,20 +153,20 @@
     </div>
   </header>
 
-  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+  <div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Menu" data-i18n-label="ui.navigation" aria-hidden="true">
     <div class="mobile-drawer-head">
       <a href="#accueil" class="brand-mark" data-drawer-link aria-label="AKSAM, Alf Kessab Al Maghreb">
         <img src="/images/aksam-emblem.png" alt="" class="brand-emblem" width="30" height="32" />
         <span class="brand-wordmark ltr-isolate">AKSAM</span>
       </a>
-      <button type="button" class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Fermer le menu">
+      <button type="button" class="mobile-drawer-close" id="mobileDrawerClose" aria-label="Fermer le menu" data-i18n-label="ui.closeMenu">
         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
           <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
         </svg>
       </button>
     </div>
 
-    <nav class="mobile-drawer-nav" aria-label="Navigation mobile">
+    <nav class="mobile-drawer-nav" aria-label="Navigation mobile" data-i18n-label="ui.navigation">
       <a href="#accueil" data-drawer-link data-i18n="nav.home">Accueil</a>
       <a href="#gammes" data-drawer-link data-i18n="nav.products">Gammes</a>
       <a href="#calculateur" data-drawer-link data-i18n="nav.calc">Calculateur</a>
@@ -192,7 +192,7 @@
   <main id="main">
     <!-- Section 1: Monumental Full-Bleed Silos Hero -->
     <section class="hero" id="accueil">
-      <div class="hero-bg" id="heroMedia">
+      <div class="hero-bg" id="heroMedia" aria-hidden="true">
         <img
           src="/images/hero-plant.webp"
           alt="Unité industrielle et huit silos ventilés AKSAM à Bir Jdid, Maroc"
@@ -205,14 +205,21 @@
 
       <div class="container hero-body">
         <div class="hero-copy">
-          <p class="eyebrow eyebrow--light" data-i18n="hero.eyebrow">Bir Jdid, Maroc · Depuis 2009 · ONSSA ALP.53.25.17</p>
+          <p class="eyebrow eyebrow--light" data-i18n="hero.eyebrow">Bir Jdid, Maroc · Depuis 2009</p>
           <h1 class="hero-title" id="heroTitle" data-i18n="hero.title">Aliments composés, analysés lot par lot.</h1>
           <p class="lead hero-lead" data-i18n="hero.sub">
-            BOVI, VLC GHANI, Agneau Aïd et minéraux AKSAMIX™ pour élevages marocains.
+            Aliments pour bovins, ovins et volailles, minéraux AKSAMIX™ et céréales, en sacs ou en vrac au départ de Bir Jdid.
           </p>
           <div class="hero-actions">
             <a href="#contact" class="btn btn--hero-primary" data-i18n="hero.ctaPrimary">Demander un devis</a>
             <a href="#gammes" class="btn btn--hero-ghost" data-i18n="hero.ctaSecondary">Voir les gammes</a>
+            <a href="#calculateur" class="hero-estimate">
+              <svg width="18" height="20" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="2" y="1.5" width="14" height="17" rx="2" />
+                <path d="M5 5.5h8M5 10h1.5m1.75 0h1.5m1.75 0H13M5 14h1.5m1.75 0h1.5m1.75 0H13"/>
+              </svg>
+              <span data-i18n="hero.estimate">Estimer mon tonnage</span>
+            </a>
           </div>
         </div>
       </div>
@@ -254,13 +261,13 @@
           </p>
         </div>
 
-        <div class="filter-bar" id="productFilters" role="tablist" aria-label="Filtrer par filière">
-          <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">Toutes les gammes</button>
-          <button type="button" class="filter-tab" data-filter="bovi" role="tab" aria-selected="false" data-i18n="filter.bovi">Bovins BOVI</button>
-          <button type="button" class="filter-tab" data-filter="dairy" role="tab" aria-selected="false" data-i18n="filter.dairy">Vaches laitières</button>
-          <button type="button" class="filter-tab" data-filter="sheep" role="tab" aria-selected="false" data-i18n="filter.sheep">Ovins et caprins</button>
-          <button type="button" class="filter-tab" data-filter="cmv" role="tab" aria-selected="false" data-i18n="filter.cmv">Minéraux AKSAMIX™</button>
-          <button type="button" class="filter-tab" data-filter="cereals" role="tab" aria-selected="false" data-i18n="filter.cereals">Volailles et céréales</button>
+        <div class="filter-bar" id="productFilters" role="group" aria-label="Filtrer par filière" data-i18n-label="ui.products">
+          <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true" data-i18n="filter.all">Toutes les gammes</button>
+          <button type="button" class="filter-tab" data-filter="bovi" aria-pressed="false" data-i18n="filter.bovi">Bovins BOVI</button>
+          <button type="button" class="filter-tab" data-filter="dairy" aria-pressed="false" data-i18n="filter.dairy">Vaches laitières</button>
+          <button type="button" class="filter-tab" data-filter="sheep" aria-pressed="false" data-i18n="filter.sheep">Ovins et caprins</button>
+          <button type="button" class="filter-tab" data-filter="cmv" aria-pressed="false" data-i18n="filter.cmv">Minéraux AKSAMIX™</button>
+          <button type="button" class="filter-tab" data-filter="cereals" aria-pressed="false" data-i18n="filter.cereals">Volailles et céréales</button>
         </div>
 
         <article class="category-spotlight" id="categorySpotlight" data-reveal>
@@ -292,10 +299,10 @@
               <p class="eyebrow" data-i18n="prog.eyebrow">Conduite alimentaire</p>
               <h3 class="programs-title" data-i18n="prog.title">Quelle ration, à quel stade</h3>
             </div>
-            <div class="programs-tabs" id="programTabs" role="tablist" aria-label="Choisir une filière">
-              <button type="button" class="prog-tab is-active" data-prog="bovi" role="tab" aria-selected="true" data-i18n="prog.tabBovi">Bovins V1 à V3</button>
-              <button type="button" class="prog-tab" data-prog="dairy" role="tab" aria-selected="false" data-i18n="prog.tabDairy">Vaches laitières</button>
-              <button type="button" class="prog-tab" data-prog="sheep" role="tab" aria-selected="false" data-i18n="prog.tabSheep">Ovins et caprins</button>
+            <div class="programs-tabs" id="programTabs" role="group" aria-label="Choisir une filière" data-i18n-label="ui.program">
+              <button type="button" class="prog-tab is-active" data-prog="bovi" aria-pressed="true" data-i18n="prog.tabBovi">Bovins V1 à V3</button>
+              <button type="button" class="prog-tab" data-prog="dairy" aria-pressed="false" data-i18n="prog.tabDairy">Vaches laitières</button>
+              <button type="button" class="prog-tab" data-prog="sheep" aria-pressed="false" data-i18n="prog.tabSheep">Ovins et caprins</button>
             </div>
           </div>
 
@@ -450,7 +457,7 @@
                 </button>
                 <button type="button" class="species-btn" data-species="reseller">
                   <strong data-i18n="calc.spReseller">Revendeur ou dépôt</strong>
-                  <span data-i18n="calc.spResellerSub">Palettes et AKSAMIX™</span>
+                  <span data-i18n="calc.spResellerSub">Sacs de 50 kg par semaine</span>
                 </button>
               </div>
             </fieldset>
@@ -461,9 +468,10 @@
                 <span class="calc-count-val num" id="calcCountHint">80 têtes</span>
               </div>
               <div class="range-row">
-                <input type="range" id="calcRange" class="range-slider" min="10" max="1000" step="10" value="80" aria-label="Quantité estimée" />
-                <input type="number" id="calcNumber" class="field-input range-number num ltr-isolate" min="5" max="5000" value="80" inputmode="numeric" />
+                <input type="range" id="calcRange" class="range-slider" min="5" max="1000" step="1" value="80" aria-labelledby="calcCountLabel" />
+                <input type="number" id="calcNumber" class="field-input range-number num ltr-isolate" min="5" max="5000" value="80" inputmode="numeric" required aria-describedby="calcError" />
               </div>
+              <p class="field-error" id="calcError" data-i18n="calc.error" hidden>Indiquez un nombre entier entre 5 et 5 000.</p>
             </div>
 
             <fieldset class="calc-group">
@@ -480,13 +488,13 @@
           <div class="calc-output">
             <div class="calc-output-top">
               <p class="calc-result-label" data-i18n="calc.outKicker">Volume estimé départ usine</p>
-              <div class="calc-big-tonnage num" id="calcTons">15,6 T</div>
+              <div class="calc-big-tonnage num" id="calcTons" aria-live="polite" aria-atomic="true">15,6 T</div>
               <p class="calc-recommended" id="calcRecommended">Gamme conseillée : BOVI Croissance et Finition</p>
             </div>
 
             <dl class="calc-breakdown">
               <div>
-                <dt data-i18n="calc.sacksLabel">Équivalent sacs</dt>
+                <dt data-i18n="calc.sacksLabel">Équivalent en sacs de 50 kg</dt>
                 <dd class="num" id="calcSacks">312 sacs</dd>
               </div>
               <div>
@@ -636,12 +644,12 @@
           </p>
         </div>
 
-        <div class="filter-bar" id="galleryFilters" role="tablist" aria-label="Filtrer la galerie">
-          <button type="button" class="filter-tab is-active" data-gfilter="all" role="tab" aria-selected="true" data-i18n="gfilter.all">Tout voir</button>
-          <button type="button" class="filter-tab" data-gfilter="plant" role="tab" aria-selected="false" data-i18n="gfilter.plant">Usine et silos</button>
-          <button type="button" class="filter-tab" data-gfilter="siam" role="tab" aria-selected="false" data-i18n="gfilter.siam">SIAM Meknès</button>
-          <button type="button" class="filter-tab" data-gfilter="lab" role="tab" aria-selected="false" data-i18n="gfilter.lab">AKSAM Lab</button>
-          <button type="button" class="filter-tab" data-gfilter="farms" role="tab" aria-selected="false" data-i18n="gfilter.farms">Élevages</button>
+        <div class="filter-bar" id="galleryFilters" role="group" aria-label="Filtrer la galerie" data-i18n-label="ui.gallery">
+          <button type="button" class="filter-tab is-active" data-gfilter="all" aria-pressed="true" data-i18n="gfilter.all">Tout voir</button>
+          <button type="button" class="filter-tab" data-gfilter="plant" aria-pressed="false" data-i18n="gfilter.plant">Usine et silos</button>
+          <button type="button" class="filter-tab" data-gfilter="siam" aria-pressed="false" data-i18n="gfilter.siam">SIAM Meknès</button>
+          <button type="button" class="filter-tab" data-gfilter="lab" aria-pressed="false" data-i18n="gfilter.lab">AKSAM Lab</button>
+          <button type="button" class="filter-tab" data-gfilter="farms" aria-pressed="false" data-i18n="gfilter.farms">Élevages</button>
         </div>
 
         <div class="gallery-grid" id="galleryGrid"></div>
@@ -693,13 +701,123 @@
 
     <section class="section section--stone section--close" id="contact">
       <div class="container contact-grid" data-reveal>
-        <div class="contact-info">
+        <div class="contact-intro">
           <p class="eyebrow" data-i18n="contact.eyebrow">Bureau commercial B2B</p>
           <h2 class="section-title" data-i18n="contact.title">Demandez votre devis</h2>
           <p class="lead contact-lead" data-i18n="contact.lead">
-            Tarif départ usine, ouverture de compte distributeur ou dossier export. Réponse rapide par téléphone et WhatsApp.
+            Précisez vos besoins. Notre équipe vous répond par téléphone ou sur WhatsApp.
           </p>
 
+          <div class="contact-direct">
+            <a href="tel:+212661966072">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4 3h4l2 5-2.4 2.4a15 15 0 0 0 6 6L16 14l5 2v4a2 2 0 0 1-2 2C10 21 3 14 2 5a2 2 0 0 1 2-2Z"/>
+              </svg>
+              <bdi dir="ltr">+212 661 96 60 72</bdi>
+            </a>
+            <a
+              href="https://wa.me/212661966072?text=Bonjour%20AKSAM%2C%20je%20souhaite%20recevoir%20un%20devis%20B2B."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-whatsapp"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M4 17a10 10 0 1 1 3 3l-5 2 2-5Z"/>
+                <path d="M7 10h10M7 14h7"/>
+              </svg>
+              <span data-i18n="contact.waBtn">WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="form-well">
+          <form id="inquiryForm" novalidate>
+            <!-- Anti-spam honeypot: invisible to people, tempting to bots. Never fill, never focus. -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="fSiteUrl">Ne pas remplir</label>
+              <input type="text" id="fSiteUrl" name="hp_site" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="fName" data-i18n="form.name">Nom complet (requis)</label>
+                <input type="text" id="fName" maxlength="120" name="name" class="field-input" required aria-required="true" autocomplete="name" placeholder="Youssef El Mansouri" data-i18n-placeholder="form.phName" aria-describedby="fNameError" />
+                <span class="field-error" id="fNameError" data-i18n="form.errorName" hidden>Indiquez votre nom.</span>
+              </div>
+
+              <div class="field">
+                <label for="fPhone" data-i18n="form.phone">Téléphone ou WhatsApp (requis)</label>
+                <input type="tel" id="fPhone" maxlength="40" dir="ltr" name="phone" class="field-input" required aria-required="true" autocomplete="tel" inputmode="tel" placeholder="+212 6XX XX XX XX" data-i18n-placeholder="form.phPhone" aria-describedby="fPhoneError" />
+                <span class="field-error" id="fPhoneError" data-i18n="form.errorPhone" hidden>Indiquez un numéro de téléphone ou WhatsApp.</span>
+              </div>
+
+              <div class="field field--full">
+                <label for="fProduct" data-i18n="form.product">Gamme souhaitée</label>
+                <select id="fProduct" name="product" class="field-input">
+                  <option value="" data-i18n="form.choose">Choisir une gamme</option>
+                  <option value="Gamme BOVI (V1 / V3) : Bovins Engraissement" data-i18n="form.prod1">BOVI · Engraissement</option>
+                  <option value="Gamme VLC GHANI & V+Intaj : Vaches Laitières" data-i18n="form.prod2">VLC GHANI et V+Intaj</option>
+                  <option value="OPTI-BÉTAILS (Groupe AKSAM) : Génisses Holstein Danoises" data-i18n="form.prod9">OPTI-BÉTAILS · Holstein</option>
+                  <option value="Gamme Agneau Aïd, Brebis & Chèvre (M1 à M3)" data-i18n="form.prod3">Agneau Aïd, brebis et chèvres</option>
+                  <option value="Gamme AKSAMIX™ CMV (40 kg) & Blocs à Lécher" data-i18n="form.prod4">AKSAMIX™ et blocs à lécher</option>
+                  <option value="Visite Technique sur Ferme : AKSAM Lab" data-i18n="form.prod5">AKSAM Lab · Visite en ferme</option>
+                  <option value="Demande d'Agrément Distributeur Régional" data-i18n="form.prod6">Agrément distributeur</option>
+                  <option value="Volailles, Équins & Négoce Céréales" data-i18n="form.prod7">Volailles, équins et céréales</option>
+                  <option value="Partenariat Export / Grands Comptes" data-i18n="form.prod8">Export et grands comptes</option>
+                  <option value="Assortiment revendeur" data-i18n="form.reseller">Assortiment revendeur</option>
+                  <option value="Candidature / Recrutement" data-i18n="form.role6">Candidature / Recrutement</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="fTonnage" data-i18n="form.tonnage">Volume estimé (tonnes ou sacs)</label>
+                <input type="text" id="fTonnage" maxlength="60" name="tonnage" class="field-input" placeholder="20 tonnes par mois, sacs ou vrac" data-i18n-placeholder="form.phTonnage" />
+              </div>
+
+              <div class="field">
+                <label for="fRegion" data-i18n="form.region">Région ou pays</label>
+                <input type="text" id="fRegion" maxlength="100" name="region" class="field-input" autocomplete="address-level1" placeholder="El Jadida, Settat, Tadla…" data-i18n-placeholder="form.phRegion" />
+              </div>
+
+              <div class="field">
+                <label for="fRole" data-i18n="form.role">Votre profil</label>
+                <select id="fRole" name="role" class="field-input">
+                  <option value="Éleveur / Exploitation agricole" data-i18n="form.role1">Éleveur / Exploitation agricole</option>
+                  <option value="Revendeur / Distributeur" data-i18n="form.role2">Revendeur / Distributeur</option>
+                  <option value="Coopérative agricole" data-i18n="form.role3">Coopérative agricole</option>
+                  <option value="Partenaire Export / International" data-i18n="form.role4">Partenaire Export / International</option>
+                  <option value="Fournisseur Matières Premières" data-i18n="form.role5">Fournisseur Matières Premières</option>
+                  <option value="Candidature / Recrutement" data-i18n="form.role6">Candidature / Recrutement</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="fCompany" data-i18n="form.company">Ferme, société ou coopérative</label>
+                <input type="text" id="fCompany" maxlength="140" name="company" class="field-input" autocomplete="organization" placeholder="Coopérative Doukkala Lait" data-i18n-placeholder="form.phCompany" />
+              </div>
+
+              <div class="field field--full">
+                <label for="fMessage" data-i18n="form.message">Précisions (livraison, enlèvement, fiche technique…)</label>
+                <textarea id="fMessage" maxlength="800" name="message" class="field-input field-textarea" placeholder="Précisez vos besoins, votre périodicité ou vos questions techniques…" data-i18n-placeholder="form.phMessage"></textarea>
+              </div>
+            </div>
+
+            <div class="turnstile-box" id="turnstileBox" hidden></div>
+
+            <div class="form-submit-row">
+              <p class="form-note" data-i18n="form.note">Votre demande génère une référence dédiée et un récapitulatif WhatsApp.</p>
+              <button type="submit" class="btn btn--primary" id="formSubmitBtn" data-i18n="form.submit">Envoyer la demande</button>
+            </div>
+
+            <div class="form-feedback" id="formFeedback" tabindex="-1" role="status" aria-live="polite">
+              <div class="form-feedback-title" id="feedbackTitle"></div>
+              <p class="form-feedback-text" id="feedbackText"></p>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--quiet feedback-wa" id="feedbackWaLink" data-i18n="form.waFollowup">Ouvrir sur WhatsApp</a>
+            </div>
+          </form>
+        </div>
+
+        <div class="contact-info">
           <dl class="info-list">
             <div class="info-row">
               <dt data-i18n="contact.plantLabel">Unité industrielle</dt>
@@ -731,14 +849,6 @@
             >Google Maps</a>
 
             <a
-              href="https://wa.me/212661966072?text=Bonjour%20AKSAM%2C%20je%20souhaite%20recevoir%20un%20devis%20B2B."
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn--quiet"
-              data-i18n="contact.waBtn"
-            >WhatsApp</a>
-
-            <a
               href="https://www.facebook.com/p/Alf-AKSAM-100057401561280/"
               target="_blank"
               rel="noopener noreferrer"
@@ -746,7 +856,7 @@
             >Facebook</a>
           </div>
 
-          <div class="faq-list" aria-label="Questions fréquentes B2B">
+          <div class="faq-list" aria-label="Questions fréquentes B2B" data-i18n-label="ui.faq">
             <details class="faq-item">
               <summary data-i18n="faq.q1">Où trouver un distributeur agréé AKSAM (Fès, Meknès, Tadla…) ?</summary>
               <p data-i18n="faq.a1">Indiquez votre ville dans le formulaire ci-contre : notre bureau commercial vous oriente vers le dépositaire agréé le plus proche ou organise votre enlèvement direct.</p>
@@ -761,88 +871,6 @@
             </details>
           </div>
         </div>
-
-        <div class="form-well">
-          <form id="inquiryForm" novalidate>
-            <!-- Anti-spam honeypot: invisible to people, tempting to bots. Never fill, never focus. -->
-            <div class="hp-field" aria-hidden="true">
-              <label for="fSiteUrl">Ne pas remplir</label>
-              <input type="text" id="fSiteUrl" name="hp_site" tabindex="-1" autocomplete="off" />
-            </div>
-
-            <div class="form-grid">
-              <div class="field">
-                <label for="fName" data-i18n="form.name">Nom complet (requis)</label>
-                <input type="text" id="fName" name="name" class="field-input" required aria-required="true" autocomplete="name" placeholder="Youssef El Mansouri" data-i18n-placeholder="form.phName" />
-              </div>
-
-              <div class="field">
-                <label for="fCompany" data-i18n="form.company">Ferme, société ou coopérative</label>
-                <input type="text" id="fCompany" name="company" class="field-input" autocomplete="organization" placeholder="Coopérative Doukkala Lait" data-i18n-placeholder="form.phCompany" />
-              </div>
-
-              <div class="field">
-                <label for="fPhone" data-i18n="form.phone">Téléphone ou WhatsApp (requis)</label>
-                <input type="tel" id="fPhone" name="phone" class="field-input" required aria-required="true" autocomplete="tel" inputmode="tel" placeholder="+212 6XX XX XX XX" data-i18n-placeholder="form.phPhone" />
-              </div>
-
-              <div class="field">
-                <label for="fRole" data-i18n="form.role">Votre profil</label>
-                <select id="fRole" name="role" class="field-input">
-                  <option value="Éleveur / Exploitation agricole" data-i18n="form.role1">Éleveur / Exploitation agricole</option>
-                  <option value="Revendeur / Distributeur" data-i18n="form.role2">Revendeur / Distributeur</option>
-                  <option value="Coopérative agricole" data-i18n="form.role3">Coopérative agricole</option>
-                  <option value="Partenaire Export / International" data-i18n="form.role4">Partenaire Export / International</option>
-                  <option value="Fournisseur Matières Premières" data-i18n="form.role5">Fournisseur Matières Premières</option>
-                  <option value="Candidature / Recrutement" data-i18n="form.role6">Candidature / Recrutement</option>
-                </select>
-              </div>
-
-              <div class="field">
-                <label for="fRegion" data-i18n="form.region">Région ou pays</label>
-                <input type="text" id="fRegion" name="region" class="field-input" autocomplete="address-level1" placeholder="El Jadida, Settat, Tadla…" data-i18n-placeholder="form.phRegion" />
-              </div>
-
-              <div class="field">
-                <label for="fTonnage" data-i18n="form.tonnage">Volume estimé (tonnes ou sacs)</label>
-                <input type="text" id="fTonnage" name="tonnage" class="field-input" placeholder="20 tonnes par mois, sacs ou vrac" data-i18n-placeholder="form.phTonnage" />
-              </div>
-
-              <div class="field field--full">
-                <label for="fProduct" data-i18n="form.product">Gamme souhaitée</label>
-                <select id="fProduct" name="product" class="field-input">
-                  <option value="Gamme BOVI (V1 / V3) : Bovins Engraissement" data-i18n="form.prod1">Gamme BOVI (V1 / V3) : Bovins engraissement</option>
-                  <option value="Gamme VLC GHANI & V+Intaj : Vaches Laitières" data-i18n="form.prod2">Gamme VLC GHANI et V+Intaj : Vaches laitières</option>
-                  <option value="OPTI-BÉTAILS (Groupe AKSAM) : Génisses Holstein Danoises" data-i18n="form.prod9">OPTI-BÉTAILS (Groupe AKSAM) : Génisses Holstein danoises (5 à 7 mois)</option>
-                  <option value="Gamme Agneau Aïd, Brebis & Chèvre (M1 à M3)" data-i18n="form.prod3">Gamme Agneau Aïd, brebis et chèvre (M1 à M3)</option>
-                  <option value="Gamme AKSAMIX™ CMV (40 kg) & Blocs à Lécher" data-i18n="form.prod4">Gamme AKSAMIX™ CMV (40 kg) et blocs à lécher</option>
-                  <option value="Visite Technique sur Ferme : AKSAM Lab" data-i18n="form.prod5">Visite technique sur ferme : AKSAM Lab</option>
-                  <option value="Demande d'Agrément Distributeur Régional" data-i18n="form.prod6">Demande d’agrément distributeur régional</option>
-                  <option value="Volailles, Équins & Négoce Céréales" data-i18n="form.prod7">Volailles, équins et négoce céréales</option>
-                  <option value="Partenariat Export / Grands Comptes" data-i18n="form.prod8">Partenariat export et grands comptes</option>
-                </select>
-              </div>
-
-              <div class="field field--full">
-                <label for="fMessage" data-i18n="form.message">Précisions (livraison, enlèvement, fiche technique…)</label>
-                <textarea id="fMessage" name="message" class="field-input field-textarea" placeholder="Précisez vos besoins, votre périodicité ou vos questions techniques…" data-i18n-placeholder="form.phMessage"></textarea>
-              </div>
-            </div>
-
-            <div class="turnstile-box" id="turnstileBox" hidden></div>
-
-            <div class="form-submit-row">
-              <p class="form-note" data-i18n="form.note">Votre demande génère une référence dédiée et un récapitulatif WhatsApp.</p>
-              <button type="submit" class="btn btn--primary" id="formSubmitBtn" data-i18n="form.submit">Envoyer la demande</button>
-            </div>
-
-            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite">
-              <div class="form-feedback-title" id="feedbackTitle"></div>
-              <p class="form-feedback-text" id="feedbackText"></p>
-              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn--quiet feedback-wa" id="feedbackWaLink" data-i18n="form.waFollowup">Ouvrir sur WhatsApp</a>
-            </div>
-          </form>
-        </div>
       </div>
     </section>
   </main>
@@ -853,7 +881,7 @@
       <p class="sticky-order-text" data-i18n="sticky.text">Tarifs départ usine, sacs ou vrac</p>
       <div class="sticky-order-actions">
         <a href="tel:+212661966072" class="sticky-phone ltr-isolate">+212 661 96 60 72</a>
-        <a href="#contact" class="btn btn--primary sticky-cta" data-i18n="nav.cta">Demander un devis</a>
+        <a href="#contact" class="btn btn--primary sticky-cta" data-i18n="sticky.cta">Mon devis</a>
       </div>
     </div>
   </div>
@@ -914,13 +942,18 @@
   <!-- Technical Datasheet Modal -->
   <div class="modal-backdrop" id="specModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
     <div class="modal-card">
+      <div class="sheet-brand">
+        <img src="/images/aksam-emblem.png" width="40" height="42" alt="" />
+        <strong>AKSAM</strong>
+        <span data-i18n="ui.sheetBtn">Fiche technique</span>
+      </div>
       <div class="modal-head">
         <div>
           <h3 id="modalTitle" class="modal-title">Produit</h3>
           <p class="modal-code-row"><span class="product-code" id="modalCode">SKU</span></p>
           <p id="modalTarget" class="modal-target"></p>
         </div>
-        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Fermer">
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Fermer" data-i18n-label="ui.close">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
           </svg>
@@ -931,6 +964,10 @@
 
       <p id="modalAdvice" class="modal-advice"></p>
 
+      <div class="sheet-contact">
+        <span data-i18n="contact.plantVal">Km 5,3 RP 3475, Laghdira, 24150 Bir Jdid, Maroc</span>
+        <bdi dir="ltr">+212 661 96 60 72</bdi>
+      </div>
       <div class="modal-actions">
         <button type="button" class="btn btn--primary" id="modalQuoteBtn" data-i18n="modal.quote">Demander un tarif usine</button>
         <button type="button" class="btn btn--quiet" id="modalPrintBtn" data-i18n="modal.print">Imprimer / PDF</button>
@@ -942,18 +979,18 @@
   <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
     <div class="lightbox-frame">
       <div class="lightbox-stage">
-        <img id="lightboxImg" src="/images/gallery-siam-lab.webp" width="1024" height="576" alt="Espace AKSAMIX™ CMV et analyses laboratoire" />
-        <button type="button" class="lightbox-btn lightbox-close" id="lightboxClose" aria-label="Fermer la galerie">
+        <img id="lightboxImg" loading="lazy" src="/images/gallery-siam-lab.webp" width="1024" height="576" alt="Espace AKSAMIX™ CMV et analyses laboratoire" />
+        <button type="button" class="lightbox-btn lightbox-close" id="lightboxClose" aria-label="Fermer la galerie" data-i18n-label="ui.close">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
           </svg>
         </button>
-        <button type="button" class="lightbox-btn lightbox-prev" id="lightboxPrev" aria-label="Photo précédente">
+        <button type="button" class="lightbox-btn lightbox-prev" id="lightboxPrev" aria-label="Photo précédente" data-i18n-label="ui.prev">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M12 5L7 10L12 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </button>
-        <button type="button" class="lightbox-btn lightbox-next" id="lightboxNext" aria-label="Photo suivante">
+        <button type="button" class="lightbox-btn lightbox-next" id="lightboxNext" aria-label="Photo suivante" data-i18n-label="ui.next">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M8 5L13 10L8 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>

@@ -18,9 +18,10 @@
       "nav.gallery": "Galerie",
       "nav.export": "Export",
       "nav.cta": "Demander un devis",
-      "hero.eyebrow": "Bir Jdid, Maroc · Depuis 2009 · ONSSA ALP.53.25.17",
+      "hero.eyebrow": "Bir Jdid, Maroc · Depuis 2009",
+      "hero.estimate": "Estimer mon tonnage",
       "hero.title": "Aliments composés, analysés lot par lot.",
-      "hero.sub": "BOVI, VLC GHANI, Agneau Aïd et minéraux AKSAMIX™ pour élevages marocains.",
+      "hero.sub": "Aliments pour bovins, ovins et volailles, minéraux AKSAMIX™ et céréales, en sacs ou en vrac au départ de Bir Jdid.",
       "hero.ctaPrimary": "Demander un devis",
       "hero.ctaSecondary": "Voir les gammes",
       "hero.factSiteLabel": "Usine de Bir Jdid",
@@ -69,6 +70,7 @@
       "filter.cmv": "Minéraux AKSAMIX™",
       "filter.cereals": "Volailles et céréales",
       "calc.eyebrow": "Simulateur B2B départ usine",
+      "calc.error": "Indiquez un nombre entier entre 5 et 5 000.",
       "calc.title": "Estimez votre tonnage départ Bir\u00A0Jdid",
       "calc.lead": "Dimensionnez vos besoins mensuels ou saisonniers, puis transférez le récapitulatif au bureau commercial.",
       "calc.step1": "Type d’élevage ou profil acheteur",
@@ -79,7 +81,7 @@
       "calc.spSheep": "Ovins et Agneau Aïd",
       "calc.spSheepSub": "Gamme ovin, 1,1 kg/j",
       "calc.spReseller": "Revendeur ou dépôt",
-      "calc.spResellerSub": "Palettes et AKSAMIX™",
+      "calc.spResellerSub": "Sacs de 50 kg par semaine",
       "calc.step2": "Effectif du cheptel (têtes)",
       "calc.step2Reseller": "Nombre de sacs par semaine",
       "calc.step3": "Horizon d’approvisionnement",
@@ -88,7 +90,7 @@
       "calc.d90": "90 jours",
       "calc.d180": "180 jours",
       "calc.outKicker": "Volume estimé départ usine",
-      "calc.sacksLabel": "Équivalent sacs",
+      "calc.sacksLabel": "Équivalent en sacs de 50 kg",
       "calc.dailyLabel": "Repère journalier",
       "calc.disclaimer": "Simulation indicative. Tarif usine et transport établis sur devis selon volume et région.",
       "calc.applyCta": "Demander un devis pour ce volume",
@@ -151,8 +153,9 @@
       "export.i3Title": "Dossiers techniques et contrats cadres",
       "export.i3Desc": "Interlocuteurs dédiés pour fournisseurs de matières premières, coopératives et approvisionnements annuels.",
       "contact.eyebrow": "Bureau commercial B2B",
+      "contact.waMessage": "Bonjour AKSAM, je souhaite recevoir un devis.",
       "contact.title": "Demandez votre devis",
-      "contact.lead": "Tarif départ usine, ouverture de compte distributeur ou dossier export. Réponse rapide par téléphone et WhatsApp.",
+      "contact.lead": "Précisez vos besoins. Notre équipe vous répond par téléphone ou sur WhatsApp.",
       "contact.plantLabel": "Unité industrielle",
       "contact.plantVal": "Km 5,3 RP 3475, Laghdira, 24150 Bir Jdid, Maroc",
       "contact.hqLabel": "Siège administratif et horaires",
@@ -162,6 +165,9 @@
       "contact.mapsBtn": "Google Maps",
       "contact.waBtn": "WhatsApp",
       "form.name": "Nom complet (requis)",
+      "form.errorPhone": "Indiquez un numéro de téléphone ou WhatsApp.",
+      "form.errorName": "Indiquez votre nom.",
+      "form.reseller": "Assortiment revendeur",
       "form.company": "Ferme, société ou coopérative",
       "form.phone": "Téléphone ou WhatsApp (requis)",
       "form.role": "Votre profil",
@@ -184,16 +190,19 @@
       "form.phRegion": "El Jadida, Settat, Tadla…",
       "form.phTonnage": "20 tonnes par mois, sacs ou vrac",
       "form.phMessage": "Précisez vos besoins, votre périodicité ou vos questions techniques…",
-      "form.prod1": "Gamme BOVI (V1 / V3) : Bovins engraissement",
-      "form.prod2": "Gamme VLC GHANI et V+Intaj : Vaches laitières",
-      "form.prod9": "OPTI-BÉTAILS (Groupe AKSAM) : Génisses Holstein danoises (5 à 7 mois)",
-      "form.prod3": "Gamme Agneau Aïd, brebis et chèvre (M1 à M3)",
-      "form.prod4": "Gamme AKSAMIX™ CMV (40 kg) et blocs à lécher",
-      "form.prod5": "Visite technique sur ferme : AKSAM Lab",
-      "form.prod6": "Demande d’agrément distributeur régional",
-      "form.prod7": "Volailles, équins et négoce céréales",
-      "form.prod8": "Partenariat export et grands comptes",
+      "form.prod1": "BOVI · Engraissement",
+      "form.prod2": "VLC GHANI et V+Intaj",
+      "form.optiDetail": "OPTI-BÉTAILS (Groupe AKSAM) : Génisses Holstein danoises (5 à 7 mois)",
+      "form.choose": "Choisir une gamme",
+      "form.prod9": "OPTI-BÉTAILS · Holstein",
+      "form.prod3": "Agneau Aïd, brebis et chèvres",
+      "form.prod4": "AKSAMIX™ et blocs à lécher",
+      "form.prod5": "AKSAM Lab · Visite en ferme",
+      "form.prod6": "Agrément distributeur",
+      "form.prod7": "Volailles, équins et céréales",
+      "form.prod8": "Export et grands comptes",
       "sticky.text": "Tarifs départ usine, sacs ou vrac",
+      "sticky.cta": "Mon devis",
       "footer.submark": "Alf Kessab Al Maghreb",
       "footer.about": "Depuis 2009, l’équipe d’Alf Kessab Al Maghreb formule et livre des aliments composés et minéraux AKSAMIX™ au départ de Bir Jdid.",
       "footer.signoff": "Alf Kessab Al Maghreb S.A.R.L., Laghdira, Bir Jdid.",
@@ -207,6 +216,17 @@
       "modal.quote": "Demander un devis",
       "modal.print": "Imprimer / PDF",
       "ui.skipLink": "Aller au contenu",
+      "ui.next": "Photo suivante",
+      "ui.prev": "Photo précédente",
+      "ui.close": "Fermer",
+      "ui.faq": "Questions fréquentes B2B",
+      "ui.gallery": "Filtrer la galerie",
+      "ui.program": "Choisir une filière",
+      "ui.products": "Filtrer par filière",
+      "ui.closeMenu": "Fermer le menu",
+      "ui.openMenu": "Ouvrir le menu",
+      "ui.languages": "Choisir la langue",
+      "ui.navigation": "Navigation principale",
       "ui.sheetBtn": "Fiche technique",
       "ui.quoteBtn": "Demander un devis",
       "ui.sacks": "sacs",
@@ -217,11 +237,9 @@
       "ui.daysUnit": "jours",
       "ui.prefillPrefix": "Demande d’informations / tarif usine pour : ",
       "ui.recPrefix": "Gamme conseillée : ",
-      "ui.formErrTitle": "Champs requis",
       "ui.formErrInfo": "Information",
       "ui.formSuccessTitle": "Demande enregistrée",
       "ui.formSuccessText": "Votre demande de devis a été enregistrée. Cliquez ci-dessous pour transmettre le récapitulatif sur WhatsApp.",
-      "ui.formErrRequired": "Indiquez votre nom complet et votre numéro de téléphone ou WhatsApp pour envoyer la demande.",
       "ui.formErrServer": "La demande n’a pas pu être envoyée. Joignez directement le bureau commercial au +212 661 96 60 72.",
       "ui.formErrRate": "Trop de demandes en peu de temps. Patientez une minute ou appelez le +212 661 96 60 72.",
       "ui.formErrCaptcha": "La vérification anti-spam n’a pas abouti. Rechargez la page, ou appelez le +212 661 96 60 72.",
@@ -235,9 +253,10 @@
       "nav.gallery": "المعرض",
       "nav.export": "التصدير",
       "nav.cta": "اطلب عرض ثمن",
-      "hero.eyebrow": "بئر جديد، المغرب · منذ 2009 · اعتماد ONSSA ALP.53.25.17",
+      "hero.eyebrow": "بئر جديد، المغرب · منذ 2009",
+      "hero.estimate": "احسب الكمية المطلوبة",
       "hero.title": "أعلاف مركبة، تُحلَّل دفعةً بدفعة.",
-      "hero.sub": "تشكيلة BOVI وVLC GHANI وخروف العيد ومكملات AKSAMIX™ للكساب المغربي.",
+      "hero.sub": "أعلاف للأبقار والأغنام والدواجن، ومكملات AKSAMIX™ المعدنية وحبوب، في أكياس أو سائبة من مصنع بئر جديد.",
       "hero.ctaPrimary": "اطلب عرض ثمن",
       "hero.ctaSecondary": "تصفح المنتجات",
       "hero.factSiteLabel": "مصنع بئر جديد",
@@ -286,6 +305,7 @@
       "filter.cmv": "مكملات AKSAMIX™",
       "filter.cereals": "الدواجن والحبوب",
       "calc.eyebrow": "حاسبة التموين من المصنع",
+      "calc.error": "أدخل عدداً صحيحاً بين 5 و5000.",
       "calc.title": "احسب حاجتك بالطن انطلاقاً من بئر جديد",
       "calc.lead": "قدّر حجم استهلاكك الشهري أو الموسمي ثم أرسل الملخص مباشرة للفريق التجاري.",
       "calc.step1": "نوع القطيع أو صفة المشتري",
@@ -296,7 +316,7 @@
       "calc.spSheep": "الأغنام وخروف العيد",
       "calc.spSheepSub": "الأغنام، 1.1 كلغ/يوم",
       "calc.spReseller": "موزع أو مستودع أعلاف",
-      "calc.spResellerSub": "الشاحنات ومكملات AKSAMIX™",
+      "calc.spResellerSub": "أكياس من فئة 50 كلغ في الأسبوع",
       "calc.step2": "عدد الرؤوس في القطيع",
       "calc.step2Reseller": "عدد الأكياس في الأسبوع",
       "calc.step3": "مدة التموين",
@@ -305,7 +325,7 @@
       "calc.d90": "90 يوماً",
       "calc.d180": "180 يوماً",
       "calc.outKicker": "الكمية المقدرة من المصنع",
-      "calc.sacksLabel": "ما يعادل أكياس",
+      "calc.sacksLabel": "ما يعادلها بأكياس من فئة 50 كلغ",
       "calc.dailyLabel": "معدل الاستهلاك اليومي",
       "calc.disclaimer": "حساب تقديري. يتم تحديد السعر النهائي والنقل حسب الكمية ومنطقة التسليم.",
       "calc.applyCta": "اطلب عرض ثمن لهذه الكمية",
@@ -368,8 +388,9 @@
       "export.i3Title": "ملفات تقنية وعقود تموين سنوية",
       "export.i3Desc": "فريق مخصص للمزودين الدوليين والتعاونيات الفلاحية وعقود التوريد المستمر.",
       "contact.eyebrow": "المكتب التجاري المباشر",
+      "contact.waMessage": "السلام عليكم، أود الحصول على عرض ثمن من أكسام.",
       "contact.title": "اطلبوا عرض الثمن",
-      "contact.lead": "اطلب لائحة الأثمان من المصنع أو فتح حساب موزع أو ملف التصدير. استجابة سريعة عبر الهاتف وواتساب.",
+      "contact.lead": "أخبرنا بما تحتاجه وسيتواصل معك فريقنا عبر الهاتف أو واتساب.",
       "contact.plantLabel": "الوحدة الصناعية",
       "contact.plantVal": "كلم 5.3 الطريق الإقليمية 3475، الغديرة، 24150 بئر جديد، المغرب",
       "contact.hqLabel": "المقر الإداري وأوقات العمل",
@@ -379,6 +400,9 @@
       "contact.mapsBtn": "خرائط Google",
       "contact.waBtn": "واتساب",
       "form.name": "الاسم الكامل (إلزامي)",
+      "form.errorPhone": "أدخل رقم الهاتف أو واتساب.",
+      "form.errorName": "أدخل اسمك الكامل.",
+      "form.reseller": "تشكيلة خاصة بالموزعين",
       "form.company": "الضيعة، الشركة أو التعاونية",
       "form.phone": "الهاتف أو واتساب (إلزامي)",
       "form.role": "صفتكم المهنية",
@@ -401,16 +425,19 @@
       "form.phRegion": "الجديدة، سطات، تادلة…",
       "form.phTonnage": "20 طناً في الشهر، أكياس أو سائب",
       "form.phMessage": "اذكر احتياجاتك، وتيرة التموين أو أسئلتك التقنية…",
-      "form.prod1": "تشكيلة BOVI (V1 / V3) : عجول التسمين",
-      "form.prod2": "تشكيلة VLC GHANI وV+Intaj : الأبقار الحلوب",
-      "form.prod9": "أوبتي بيتاي (مجموعة أكسام) : عجلات هولشتاين دنماركية (حمل 5 إلى 7 أشهر)",
-      "form.prod3": "تشكيلة خروف العيد والنعاج والماعز (M1 إلى M3)",
-      "form.prod4": "مكملات AKSAMIX™ المعدنية (40 كلغ) وأحجار اللحس",
-      "form.prod5": "زيارة تقنية للضيعة : مختبر AKSAM Lab",
-      "form.prod6": "طلب اعتماد موزع جهوي",
-      "form.prod7": "الدواجن والخيول وتجارة الحبوب",
-      "form.prod8": "شراكة التصدير والصفقات الكبرى",
+      "form.prod1": "BOVI لتسمين العجول",
+      "form.prod2": "VLC GHANI وV+Intaj",
+      "form.optiDetail": "أوبتي بيتاي (مجموعة أكسام) : عجلات هولشتاين دنماركية (حمل 5 إلى 7 أشهر)",
+      "form.choose": "اختر التشكيلة",
+      "form.prod9": "أوبتي بيتاي · هولشتاين",
+      "form.prod3": "خروف العيد والنعاج والماعز",
+      "form.prod4": "AKSAMIX™ وأحجار اللحس",
+      "form.prod5": "زيارة للضيعة من AKSAM Lab",
+      "form.prod6": "اعتماد موزع جهوي",
+      "form.prod7": "الدواجن والخيول والحبوب",
+      "form.prod8": "التصدير والصفقات الكبرى",
       "sticky.text": "أثمان المصنع مباشرة، أكياس أو سائب",
+      "sticky.cta": "اطلب عرض ثمن",
       "footer.submark": "علف كساب المغرب",
       "footer.about": "منذ 2009 يقوم فريق علف كساب المغرب بتصنيع وتوزيع الأعلاف المركبة ومكملات AKSAMIX™ انطلاقاً من بئر جديد.",
       "footer.signoff": "شركة علف كساب المغرب ش.ذ.م.م.، الغديرة، بئر جديد.",
@@ -424,6 +451,17 @@
       "modal.quote": "اطلب عرض ثمن",
       "modal.print": "طباعة / PDF",
       "ui.skipLink": "الانتقال إلى المحتوى",
+      "ui.next": "الصورة التالية",
+      "ui.prev": "الصورة السابقة",
+      "ui.close": "إغلاق",
+      "ui.faq": "الأسئلة الشائعة",
+      "ui.gallery": "تصفية الصور",
+      "ui.program": "اختر نوع الماشية",
+      "ui.products": "تصفية المنتجات حسب القطاع",
+      "ui.closeMenu": "إغلاق القائمة",
+      "ui.openMenu": "فتح القائمة",
+      "ui.languages": "اختر اللغة",
+      "ui.navigation": "القائمة الرئيسية",
       "ui.sheetBtn": "البطاقة التقنية",
       "ui.quoteBtn": "اطلب عرض ثمن",
       "ui.sacks": "كيس",
@@ -434,14 +472,12 @@
       "ui.daysUnit": "يوماً",
       "ui.prefillPrefix": "طلب معلومات وعرض ثمن من المصنع حول: ",
       "ui.recPrefix": "التشكيلة المقترحة: ",
-      "ui.formErrTitle": "حقول إلزامية",
       "ui.formErrInfo": "تنبيه",
       "ui.formSuccessTitle": "تم تسجيل طلبكم بنجاح",
       "ui.formSuccessText": "تم حفظ طلب عرض الثمن برقم مرجعي خاص. اضغط أدناه لإرسال الملخص عبر واتساب.",
-      "ui.formErrRequired": "يرجى إدخال الاسم الكامل ورقم الهاتف أو واتساب لإرسال الطلب.",
-      "ui.formErrServer": "تعذر إرسال الطلب. يمكنكم الاتصال مباشرة بالرقم 6072 96 661 212+.",
-      "ui.formErrRate": "طلبات كثيرة في وقت قصير. انتظروا دقيقة أو اتصلوا بالرقم 6072 96 661 212+.",
-      "ui.formErrCaptcha": "تعذر التحقق من الحماية من الرسائل المزعجة. أعيدوا تحميل الصفحة أو اتصلوا بالرقم 6072 96 661 212+.",
+      "ui.formErrServer": "تعذر إرسال الطلب. يمكنكم الاتصال مباشرة بالرقم \u2066+212 661 96 60 72\u2069.",
+      "ui.formErrRate": "طلبات كثيرة في وقت قصير. انتظروا دقيقة أو اتصلوا بالرقم \u2066+212 661 96 60 72\u2069.",
+      "ui.formErrCaptcha": "تعذر التحقق من الحماية من الرسائل المزعجة. أعيدوا تحميل الصفحة أو اتصلوا بالرقم \u2066+212 661 96 60 72\u2069.",
     },
     en: {
       "nav.home": "Home",
@@ -452,11 +488,12 @@
       "nav.gallery": "Gallery",
       "nav.export": "Export",
       "nav.cta": "Request a quote",
-      "hero.eyebrow": "Bir Jdid, Morocco · Since 2009 · ONSSA ALP.53.25.17",
+      "hero.eyebrow": "Bir Jdid, Morocco · Since 2009",
+      "hero.estimate": "Estimate my feed needs",
       "hero.title": "Compound feed, tested batch by batch.",
-      "hero.sub": "BOVI, VLC GHANI, Agneau Aïd, and AKSAMIX™ minerals for Moroccan farms.",
+      "hero.sub": "Feed for cattle, sheep and poultry, AKSAMIX™ minerals and cereals, available in bags or bulk from Bir Jdid.",
       "hero.ctaPrimary": "Request a quote",
-      "hero.ctaSecondary": "Browse feed lines",
+      "hero.ctaSecondary": "View products",
       "hero.factSiteLabel": "Bir Jdid plant",
       "hero.factOnssaLabel": "ONSSA approval",
       "hero.factPortsLabel": "Port corridor",
@@ -503,6 +540,7 @@
       "filter.cmv": "AKSAMIX™ minerals",
       "filter.cereals": "Poultry and grains",
       "calc.eyebrow": "Ex-Works B2B Estimator",
+      "calc.error": "Enter a whole number from 5 to 5,000.",
       "calc.title": "Estimate your tonnage ex-works Bir\u00A0Jdid",
       "calc.lead": "Size monthly or seasonal feed volume, then send the summary straight to the commercial desk.",
       "calc.step1": "Livestock type or buyer profile",
@@ -513,7 +551,7 @@
       "calc.spSheep": "Sheep and Agneau Aïd",
       "calc.spSheepSub": "Sheep line, 1.1 kg/day",
       "calc.spReseller": "Distributor or dealer",
-      "calc.spResellerSub": "Truckloads and AKSAMIX™",
+      "calc.spResellerSub": "50 kg sacks per week",
       "calc.step2": "Herd size (heads)",
       "calc.step2Reseller": "Weekly sacks volume",
       "calc.step3": "Supply horizon",
@@ -522,7 +560,7 @@
       "calc.d90": "90 days",
       "calc.d180": "180 days",
       "calc.outKicker": "Estimated volume ex-works",
-      "calc.sacksLabel": "Sacks equivalent",
+      "calc.sacksLabel": "Equivalent in 50 kg sacks",
       "calc.dailyLabel": "Daily benchmark",
       "calc.disclaimer": "Indicative estimate. Ex-works pricing and freight are quoted by volume and destination.",
       "calc.applyCta": "Request a quote for this volume",
@@ -585,8 +623,9 @@
       "export.i3Title": "Technical dossiers and supply contracts",
       "export.i3Desc": "Dedicated management desk for grain suppliers, cooperatives, and annual framework agreements.",
       "contact.eyebrow": "B2B Commercial Desk",
+      "contact.waMessage": "Hello AKSAM, I would like to request a quote.",
       "contact.title": "Request your quote",
-      "contact.lead": "Request ex-works pricing, distributor onboarding, or an export dossier. Fast response by phone and WhatsApp.",
+      "contact.lead": "Tell us what you need. Our team will reply by phone or WhatsApp.",
       "contact.plantLabel": "Industrial feed mill",
       "contact.plantVal": "Km 5.3 RP 3475, Laghdira, 24150 Bir Jdid, Morocco",
       "contact.hqLabel": "Head office and dispatch hours",
@@ -596,6 +635,9 @@
       "contact.mapsBtn": "Google Maps",
       "contact.waBtn": "WhatsApp",
       "form.name": "Full name (required)",
+      "form.errorPhone": "Enter a phone or WhatsApp number.",
+      "form.errorName": "Enter your full name.",
+      "form.reseller": "Reseller assortment",
       "form.company": "Farm, company, or cooperative",
       "form.phone": "Phone or WhatsApp (required)",
       "form.role": "Buyer profile",
@@ -618,16 +660,19 @@
       "form.phRegion": "El Jadida, Settat, Tadla…",
       "form.phTonnage": "20 tons per month, sacks or bulk",
       "form.phMessage": "Share your feed needs, delivery schedule, or technical questions…",
-      "form.prod1": "BOVI Range (V1 / V3): Beef cattle fattening",
-      "form.prod2": "VLC GHANI & V+Intaj Range: Dairy cows",
-      "form.prod9": "OPTI-BÉTAILS (AKSAM Group): Danish Holstein pregnant heifers (5 to 7 months)",
-      "form.prod3": "Agneau Aïd, Ewe & Goat Range (M1 to M3)",
-      "form.prod4": "AKSAMIX™ CMV Range (40 kg) & Mineral Lick Blocks",
-      "form.prod5": "On-farm technical visit: AKSAM Lab",
-      "form.prod6": "Regional distributor authorization request",
-      "form.prod7": "Poultry, Equine & Wholesale Grain Trading",
-      "form.prod8": "Export Partnership / Institutional Accounts",
+      "form.prod1": "BOVI · Beef cattle",
+      "form.prod2": "VLC GHANI & V+Intaj",
+      "form.optiDetail": "OPTI-BÉTAILS (AKSAM Group): Danish Holstein pregnant heifers (5 to 7 months)",
+      "form.choose": "Choose a product line",
+      "form.prod9": "OPTI-BÉTAILS · Holstein",
+      "form.prod3": "Agneau Aïd, ewes & goats",
+      "form.prod4": "AKSAMIX™ & lick blocks",
+      "form.prod5": "AKSAM Lab · Farm visit",
+      "form.prod6": "Distributor application",
+      "form.prod7": "Poultry, horses & grains",
+      "form.prod8": "Export & key accounts",
       "sticky.text": "Ex-works pricing, sacks or bulk",
+      "sticky.cta": "Get a quote",
       "footer.submark": "Alf Kessab Al Maghreb",
       "footer.about": "Since 2009, Alf Kessab Al Maghreb has formulated compound feeds and AKSAMIX™ mineral supplements from Bir Jdid.",
       "footer.signoff": "Alf Kessab Al Maghreb S.A.R.L., Laghdira, Bir Jdid.",
@@ -641,6 +686,17 @@
       "modal.quote": "Request a quote",
       "modal.print": "Print / PDF",
       "ui.skipLink": "Skip to content",
+      "ui.next": "Next photo",
+      "ui.prev": "Previous photo",
+      "ui.close": "Close",
+      "ui.faq": "Frequently asked questions",
+      "ui.gallery": "Filter gallery",
+      "ui.program": "Choose a livestock group",
+      "ui.products": "Filter product lines",
+      "ui.closeMenu": "Close menu",
+      "ui.openMenu": "Open menu",
+      "ui.languages": "Choose a language",
+      "ui.navigation": "Main navigation",
       "ui.sheetBtn": "Datasheet",
       "ui.quoteBtn": "Request a quote",
       "ui.sacks": "sacks",
@@ -651,11 +707,9 @@
       "ui.daysUnit": "days",
       "ui.prefillPrefix": "Ex-works pricing / product information request for: ",
       "ui.recPrefix": "Recommended line: ",
-      "ui.formErrTitle": "Required fields",
       "ui.formErrInfo": "Notice",
       "ui.formSuccessTitle": "Inquiry recorded",
       "ui.formSuccessText": "Your quote request has been logged. Open the pre-filled summary on WhatsApp below if you wish.",
-      "ui.formErrRequired": "Enter your full name and phone or WhatsApp number before submitting.",
       "ui.formErrServer": "The request did not go through. Call our commercial line directly at +212 661 96 60 72.",
       "ui.formErrRate": "Too many requests in a short time. Wait a minute or call +212 661 96 60 72.",
       "ui.formErrCaptcha": "The anti-spam check did not complete. Reload the page, or call +212 661 96 60 72.",
@@ -1445,32 +1499,28 @@
       rec: { fr: "BOVI Croissance & Finition + AKSAMIX™", ar: "BOVI للتسمين + مكمل AKSAMIX™", en: "BOVI Grower & Finisher + AKSAMIX™" },
       selectVal: "Gamme BOVI (V1 / V3) : Bovins Engraissement",
       defaultCount: 80,
-      min: 10,
-      max: 1000,
+      sliderMax: 1000,
     },
     dairy: {
       kgPerDay: 7.5,
       rec: { fr: "VLC GHANI / V+Intaj + AKSAMIX™ Lait", ar: "VLC GHANI / V+Intaj + مكمل الحليب", en: "VLC GHANI / V+Intaj + Dairy CMV" },
       selectVal: "Gamme VLC GHANI & V+Intaj : Vaches Laitières",
       defaultCount: 60,
-      min: 10,
-      max: 800,
+      sliderMax: 800,
     },
     sheep: {
       kgPerDay: 1.1,
       rec: { fr: "Agneau Aïd (M1 à M3) + AKSAMIX™ 40 kg", ar: "خروف العيد (M1 إلى M3) + مكمل AKSAMIX™ 40 كلغ", en: "Agneau Aïd (M1 to M3) + 40 kg AKSAMIX™" },
       selectVal: "Gamme Agneau Aïd, Brebis & Chèvre (M1 à M3)",
       defaultCount: 250,
-      min: 20,
-      max: 2000,
+      sliderMax: 2000,
     },
     reseller: {
       isWeeklySacks: true,
       rec: { fr: "Mix Revendeur (BOVI, VLC GHANI, Agneau Aïd & AKSAMIX™)", ar: "تشكيلة موزعين (BOVI، VLC GHANI، خروف العيد وAKSAMIX™)", en: "Dealer Mix (BOVI, VLC GHANI, Agneau Aïd & AKSAMIX™)" },
-      selectVal: "Gamme BOVI (V1 / V3) : Bovins Engraissement",
+      selectVal: "Assortiment revendeur",
       defaultCount: 120,
-      min: 20,
-      max: 1500,
+      sliderMax: 1500,
     },
   };
 
@@ -1493,6 +1543,14 @@
   const heroSection = document.getElementById("accueil");
   const contactSection = document.getElementById("contact");
 
+  function markSelection(buttons, selected) {
+    buttons.forEach((button) => {
+      const active = button === selected;
+      button.classList.toggle("is-active", active);
+      button.setAttribute("aria-pressed", String(active));
+    });
+  }
+
   function setActiveNav(el) {
     navLinks.forEach((l) => l.classList.toggle("is-active", l === el));
   }
@@ -1502,7 +1560,8 @@
   });
 
   window.addEventListener("resize", () => {
-    if (window.innerWidth > 960) closeMobileDrawer();
+    if (mobileMenuBtn && !mobileMenuBtn.getClientRects().length) closeMobileDrawer();
+    updateScrollEffects();
   });
 
   const trackedSections = ["accueil", "gammes", "calculateur", "optibetails", "usine", "galerie", "export"]
@@ -1520,8 +1579,9 @@
     for (const sec of trackedSections) {
       if (sec.offsetTop <= probe) activeId = sec.id;
     }
+    if (contactSection && contactSection.offsetTop <= probe) activeId = "contact";
     const matchingLink = navLinks.find((l) => l.getAttribute("href") === `#${activeId}`);
-    if (matchingLink && !matchingLink.classList.contains("is-active")) {
+    if (matchingLink !== navLinks.find((link) => link.classList.contains("is-active"))) {
       setActiveNav(matchingLink);
     }
 
@@ -1543,18 +1603,43 @@
   const mobileDrawer = document.getElementById("mobileDrawer");
   const mobileDrawerClose = document.getElementById("mobileDrawerClose");
 
+  // Keep the page behind a drawer, photo, or datasheet out of the tab order.
+  let returnFocus = null;
+  function showOverlay(overlay, initialFocus) {
+    returnFocus = document.activeElement;
+    overlay.classList.add("is-open");
+    overlay.setAttribute("aria-hidden", "false");
+    for (const sibling of document.body.children) {
+      if (sibling !== overlay && !sibling.inert) {
+        sibling.inert = true;
+        sibling.dataset.overlayInert = "";
+      }
+    }
+    initialFocus.focus({ preventScroll: true });
+  }
+
+  function hideOverlay(overlay) {
+    if (!overlay?.classList.contains("is-open")) return;
+    document.querySelectorAll("[data-overlay-inert]").forEach((el) => {
+      el.inert = false;
+      delete el.dataset.overlayInert;
+    });
+    returnFocus?.focus({ preventScroll: true });
+    returnFocus = null;
+    overlay.classList.remove("is-open");
+    overlay.setAttribute("aria-hidden", "true");
+  }
+
   function openMobileDrawer() {
     if (!mobileDrawer) return;
-    mobileDrawer.classList.add("is-open");
-    mobileDrawer.setAttribute("aria-hidden", "false");
+    showOverlay(mobileDrawer, mobileDrawerClose);
     document.body.classList.add("nav-open");
     if (mobileMenuBtn) mobileMenuBtn.setAttribute("aria-expanded", "true");
   }
 
   function closeMobileDrawer() {
     if (!mobileDrawer) return;
-    mobileDrawer.classList.remove("is-open");
-    mobileDrawer.setAttribute("aria-hidden", "true");
+    hideOverlay(mobileDrawer);
     document.body.classList.remove("nav-open");
     if (mobileMenuBtn) mobileMenuBtn.setAttribute("aria-expanded", "false");
   }
@@ -1638,7 +1723,7 @@
     productsGrid.querySelectorAll("[data-quote-product]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const prod = PRODUCTS.find((p) => p.id === btn.dataset.quoteProduct);
-        if (prod) prefillQuoteForm(prod.selectVal, "", localized(prod.name));
+        if (prod) quoteProduct(prod);
       });
     });
   }
@@ -1646,11 +1731,7 @@
   document.querySelectorAll("#productFilters .filter-tab").forEach((tab) => {
     tab.addEventListener("click", () => {
       currentFilter = tab.dataset.filter;
-      document.querySelectorAll("#productFilters .filter-tab").forEach((b) => {
-        const active = b === tab;
-        b.classList.toggle("is-active", active);
-        b.setAttribute("aria-selected", String(active));
-      });
+      markSelection(document.querySelectorAll("#productFilters .filter-tab"), tab);
       renderSpotlight();
       renderProducts();
     });
@@ -1685,11 +1766,7 @@
   document.querySelectorAll("#programTabs .prog-tab").forEach((tab) => {
     tab.addEventListener("click", () => {
       currentProgram = tab.dataset.prog;
-      document.querySelectorAll("#programTabs .prog-tab").forEach((b) => {
-        const active = b === tab;
-        b.classList.toggle("is-active", active);
-        b.setAttribute("aria-selected", String(active));
-      });
+      markSelection(document.querySelectorAll("#programTabs .prog-tab"), tab);
       renderPrograms();
     });
   });
@@ -1697,10 +1774,10 @@
   const programQuoteBtn = document.getElementById("programQuoteBtn");
   if (programQuoteBtn) {
     programQuoteBtn.addEventListener("click", () => {
+      const program = currentProgram;
       prefillQuoteForm(
         "Visite Technique sur Ferme : AKSAM Lab",
-        "",
-        `Demande d'adaptation du programme alimentaire (${currentProgram.toUpperCase()}) avec AKSAM Lab`,
+        () => t("prog.cta") + " · " + t("filter." + program),
         "Éleveur / Exploitation agricole"
       );
     });
@@ -1711,8 +1788,7 @@
     labServicesCta.addEventListener("click", () => {
       prefillQuoteForm(
         "Visite Technique sur Ferme : AKSAM Lab",
-        "",
-        "Demande d’analyse fourrage NIR ou visite technique AKSAM Lab",
+        () => t("lab.cta") + " · AKSAM Lab",
         "Éleveur / Exploitation agricole"
       );
     });
@@ -1723,9 +1799,8 @@
     careersFooterLink.addEventListener("click", (e) => {
       e.preventDefault();
       prefillQuoteForm(
-        "Visite Technique sur Ferme : AKSAM Lab",
-        "",
-        "Candidature spontanée : Poste souhaité et parcours :",
+        "Candidature / Recrutement",
+        () => t("form.role6"),
         "Candidature / Recrutement"
       );
     });
@@ -1796,16 +1871,14 @@
     if (!lightboxModal || !visibleGalleryItems.length) return;
     lightboxIndex = (index + visibleGalleryItems.length) % visibleGalleryItems.length;
     updateLightboxView();
-    lightboxModal.classList.add("is-open");
-    lightboxModal.setAttribute("aria-hidden", "false");
+    lightboxModal.querySelector(".lightbox-frame").scrollTop = 0;
+    showOverlay(lightboxModal, lightboxClose);
     document.body.classList.add("modal-open");
-    if (lightboxClose) lightboxClose.focus();
   }
 
   function closeLightbox() {
     if (!lightboxModal) return;
-    lightboxModal.classList.remove("is-open");
-    lightboxModal.setAttribute("aria-hidden", "true");
+    hideOverlay(lightboxModal);
     document.body.classList.remove("modal-open");
   }
 
@@ -1827,11 +1900,7 @@
   document.querySelectorAll("#galleryFilters .filter-tab").forEach((tab) => {
     tab.addEventListener("click", () => {
       currentGalleryFilter = tab.dataset.gfilter;
-      document.querySelectorAll("#galleryFilters .filter-tab").forEach((b) => {
-        const active = b === tab;
-        b.classList.toggle("is-active", active);
-        b.setAttribute("aria-selected", String(active));
-      });
+      markSelection(document.querySelectorAll("#galleryFilters .filter-tab"), tab);
       renderGallery();
     });
   });
@@ -1859,6 +1928,7 @@
     }
     if (modalTitle) modalTitle.textContent = localized(prod.name);
     if (modalTarget) modalTarget.textContent = localized(prod.target);
+    specModal.querySelector(".modal-card").scrollTop = 0;
     const rows = prod.specs[currentLang] || prod.specs.fr;
     if (modalSpecTable) {
       modalSpecTable.innerHTML = rows
@@ -1866,16 +1936,13 @@
         .join("");
     }
     if (modalAdvice) modalAdvice.textContent = localized(prod.advice);
-    specModal.classList.add("is-open");
-    specModal.setAttribute("aria-hidden", "false");
+    showOverlay(specModal, modalCloseBtn);
     document.body.classList.add("modal-open");
-    if (modalCloseBtn) modalCloseBtn.focus();
   }
 
   function closeSpecModal() {
     if (!specModal) return;
-    specModal.classList.remove("is-open");
-    specModal.setAttribute("aria-hidden", "true");
+    hideOverlay(specModal);
     document.body.classList.remove("modal-open");
   }
 
@@ -1891,7 +1958,7 @@
       if (activeModalProduct) {
         const p = activeModalProduct;
         closeSpecModal();
-        prefillQuoteForm(p.selectVal, "", localized(p.name));
+        quoteProduct(p);
       }
     });
   }
@@ -1902,8 +1969,9 @@
       closeLightbox();
       closeMobileDrawer();
     } else if (lightboxModal && lightboxModal.classList.contains("is-open")) {
-      if (e.key === "ArrowLeft") stepLightbox(-1);
-      if (e.key === "ArrowRight") stepLightbox(1);
+      const forward = currentLang === "ar" ? -1 : 1;
+      if (e.key === "ArrowLeft") stepLightbox(-forward);
+      if (e.key === "ArrowRight") stepLightbox(forward);
     }
   });
 
@@ -1920,132 +1988,149 @@
   const calcRecommended = document.getElementById("calcRecommended");
   const calcApplyBtn = document.getElementById("calcApplyBtn");
 
-  function updateCalculator() {
-    const cfg = CALC_SPECIES[calcState.species];
-    let totalKg = 0;
-    let dailyKg = 0;
+  const calcError = document.getElementById("calcError");
+  const speciesButtons = document.querySelectorAll("#calcSpeciesGrid .species-btn");
+  const cycleButtons = document.querySelectorAll("#calcCycles .cycle-pill");
 
-    if (cfg.isWeeklySacks) {
-      const weeks = calcState.days / 7;
-      totalKg = calcState.count * 50 * weeks;
-      dailyKg = Math.round(totalKg / calcState.days);
-      if (calcCountLabel) calcCountLabel.textContent = t("calc.step2Reseller");
-      if (calcCountHint) calcCountHint.textContent = `${calcState.count} ${t("ui.sacksPerWeek")}`;
-    } else {
-      dailyKg = Math.round(calcState.count * cfg.kgPerDay);
-      totalKg = dailyKg * calcState.days;
-      if (calcCountLabel) calcCountLabel.textContent = t("calc.step2");
-      if (calcCountHint) calcCountHint.textContent = `${calcState.count} ${t("ui.heads")}`;
-    }
-
-    const tons = totalKg / 1000;
-    const sacks = Math.ceil(totalKg / 50);
+  // Calculate the entire order before rounding. A 50 kg sack is an equivalent,
+  // not a packaging recommendation for the separate mineral supplements.
+  function estimateFeed({ species, count, days }) {
+    const cfg = CALC_SPECIES[species];
+    const totalKg = cfg.isWeeklySacks
+      ? (count * 50 * days) / 7
+      : (count * Math.round(cfg.kgPerDay * 1000) * days) / 1000;
     const locale = currentLang === "fr" ? "fr-FR" : "en-US";
-
-    if (calcTons) {
-      calcTons.textContent = `${tons.toLocaleString(locale, {
-        minimumFractionDigits: 1,
-        maximumFractionDigits: 1,
-      })} ${t("ui.tonUnit")}`;
-    }
-    if (calcSacks) calcSacks.textContent = `${sacks.toLocaleString(locale)} ${t("ui.sacks")}`;
-    if (calcDaily) calcDaily.textContent = `${dailyKg.toLocaleString(locale)} ${t("ui.dailyUnit")}`;
-    if (calcRecommended) calcRecommended.textContent = `${t("ui.recPrefix")}${localized(cfg.rec)}`;
+    const tons = (totalKg / 1000).toLocaleString(locale, { minimumFractionDigits: 1, maximumFractionDigits: 3 });
+    const sacks = Math.ceil(totalKg / 50).toLocaleString(locale);
+    const daily = (totalKg / days).toLocaleString(locale, { maximumFractionDigits: 1 });
+    return {
+      tons: `${tons} ${t("ui.tonUnit")}`,
+      sacks: `${sacks} ${t("ui.sacks")}`,
+      daily: `${daily} ${t("ui.dailyUnit")}`,
+    };
   }
 
-  document.querySelectorAll("#calcSpeciesGrid .species-btn").forEach((btn) => {
+  function updateCalculator() {
+    const cfg = CALC_SPECIES[calcState.species];
+    const valid = calcNumber.validity.valid;
+    calcNumber.setAttribute("aria-invalid", String(!valid));
+    calcError.hidden = valid;
+    calcApplyBtn.disabled = !valid;
+    calcCountLabel.textContent = t(cfg.isWeeklySacks ? "calc.step2Reseller" : "calc.step2");
+    const unit = t(cfg.isWeeklySacks ? "ui.sacksPerWeek" : "ui.heads");
+    calcCountHint.textContent = valid ? `${calcState.count} ${unit}` : "";
+    const estimate = valid ? estimateFeed(calcState) : null;
+    calcTons.textContent = estimate?.tons || "—";
+    calcSacks.textContent = estimate?.sacks || "—";
+    calcDaily.textContent = estimate?.daily || "—";
+    calcRecommended.textContent = valid ? t("ui.recPrefix") + localized(cfg.rec) : "";
+  }
+
+  speciesButtons.forEach((btn) => {
+    btn.setAttribute("aria-pressed", String(btn.dataset.species === calcState.species));
     btn.addEventListener("click", () => {
+      if (calcState.species === btn.dataset.species) return;
       calcState.species = btn.dataset.species;
       const cfg = CALC_SPECIES[calcState.species];
       calcState.count = cfg.defaultCount;
-      if (calcRange) {
-        calcRange.min = String(cfg.min);
-        calcRange.max = String(cfg.max);
-        calcRange.value = String(cfg.defaultCount);
-      }
-      if (calcNumber) calcNumber.value = String(cfg.defaultCount);
-      document
-        .querySelectorAll("#calcSpeciesGrid .species-btn")
-        .forEach((b) => b.classList.toggle("is-active", b === btn));
+      calcRange.max = String(cfg.sliderMax);
+      calcRange.value = calcNumber.value = String(cfg.defaultCount);
+      markSelection(speciesButtons, btn);
       updateCalculator();
     });
   });
 
-  if (calcRange) {
-    calcRange.addEventListener("input", () => {
-      calcState.count = Number(calcRange.value) || 10;
-      if (calcNumber) calcNumber.value = String(calcState.count);
-      updateCalculator();
-    });
-  }
+  calcRange.addEventListener("input", () => {
+    calcState.count = calcRange.valueAsNumber;
+    calcNumber.value = calcRange.value;
+    updateCalculator();
+  });
 
-  if (calcNumber) {
-    calcNumber.addEventListener("input", () => {
-      const val = Math.max(5, Math.min(5000, Number(calcNumber.value) || 10));
-      calcState.count = val;
-      if (calcRange) calcRange.value = String(Math.min(Number(calcRange.max), val));
-      updateCalculator();
-    });
-  }
+  calcNumber.addEventListener("input", () => {
+    if (calcNumber.validity.valid) {
+      calcState.count = calcNumber.valueAsNumber;
+      // Keep fine slider control for typical herds, but allow larger typed counts.
+      calcRange.max = String(Math.max(CALC_SPECIES[calcState.species].sliderMax, calcState.count));
+      calcRange.value = String(calcState.count);
+    }
+    updateCalculator();
+  });
 
-  document.querySelectorAll("#calcCycles .cycle-pill").forEach((pill) => {
+  cycleButtons.forEach((pill) => {
+    pill.setAttribute("aria-pressed", String(Number(pill.dataset.days) === calcState.days));
     pill.addEventListener("click", () => {
-      calcState.days = Number(pill.dataset.days) || 30;
-      document
-        .querySelectorAll("#calcCycles .cycle-pill")
-        .forEach((p) => p.classList.toggle("is-active", p === pill));
+      calcState.days = Number(pill.dataset.days);
+      markSelection(cycleButtons, pill);
       updateCalculator();
     });
   });
 
-  function prefillQuoteForm(selectVal, tonnageText, noteProduct, forceRole) {
-    const fProduct = document.getElementById("fProduct");
-    const fTonnage = document.getElementById("fTonnage");
-    const fMessage = document.getElementById("fMessage");
-    const fRole = document.getElementById("fRole");
+  const fProduct = document.getElementById("fProduct");
+  const fTonnage = document.getElementById("fTonnage");
+  const fMessage = document.getElementById("fMessage");
+  const fRole = document.getElementById("fRole");
+  let quoteDraft = null;
 
-    if (fProduct && selectVal) fProduct.value = selectVal;
-    if (fTonnage && tonnageText) fTonnage.value = tonnageText;
-    if (fRole && forceRole) fRole.value = forceRole;
-    if (fMessage && noteProduct) {
-      fMessage.value = `${t("ui.prefillPrefix")}${noteProduct}`;
+  // Only replace fields that still contain our last suggestion. A buyer may
+  // have edited the quantity or added their own delivery instructions.
+  function renderQuoteDraft(draft) {
+    const previous = quoteDraft;
+    if (previous?.note && (fMessage.value === previous.note || fMessage.value.startsWith(previous.note + "\n"))) {
+      fMessage.value = fMessage.value.slice(previous.note.length).replace(/^\n/, "");
     }
+    if (previous && fTonnage.value === previous.volume) fTonnage.value = "";
+    if (previous?.role && fRole.value === previous.role) fRole.selectedIndex = 0;
+    quoteDraft = draft;
+    if (!draft) return;
 
-    const contactSec = document.getElementById("contact");
-    if (contactSec) {
-      contactSec.scrollIntoView({ behavior: "smooth" });
-      setTimeout(() => {
-        const fName = document.getElementById("fName");
-        if (fName) fName.focus({ preventScroll: true });
-      }, 500);
+    const detail = draft.detail();
+    draft.note = "";
+    if (detail && detail.length + fMessage.value.length + 1 <= fMessage.maxLength) {
+      draft.note = detail;
+      fMessage.value = [detail, fMessage.value].filter(Boolean).join("\n");
     }
+    draft.volume = "";
+    if (draft.estimate && !fTonnage.value) {
+      const { tons, sacks } = estimateFeed(draft.estimate);
+      draft.volume = `${tons} (${sacks}) · ${draft.estimate.days} ${t("ui.daysUnit")}`;
+      fTonnage.value = draft.volume;
+    }
+    if (draft.role) fRole.value = draft.role;
   }
 
-  if (calcApplyBtn) {
-    calcApplyBtn.addEventListener("click", () => {
-      const cfg = CALC_SPECIES[calcState.species];
-      const tonsStr = calcTons ? calcTons.textContent : "";
-      const sacksStr = calcSacks ? calcSacks.textContent : "";
-      const roleVal =
-        calcState.species === "reseller"
-          ? "Revendeur / Distributeur"
-          : "Éleveur / Exploitation agricole";
-      prefillQuoteForm(
-        cfg.selectVal,
-        `${tonsStr} (${sacksStr}) : ${calcState.days} ${t("ui.daysUnit")}`,
-        localized(cfg.rec),
-        roleVal
-      );
-    });
+  fProduct.addEventListener("change", () => renderQuoteDraft(null));
+  fRole.addEventListener("change", () => {
+    if (quoteDraft) quoteDraft.role = "";
+  });
+
+  function prefillQuoteForm(product, detail, role = "", estimate = null) {
+    fProduct.value = product;
+    renderQuoteDraft({ detail, role, estimate });
+    formFeedback.classList.remove("is-visible");
+    contactSection.scrollIntoView();
+    document.getElementById("fName").focus({ preventScroll: true });
   }
+
+  function quoteProduct(product) {
+    prefillQuoteForm(product.selectVal, () => t("ui.prefillPrefix") + localized(product.name));
+  }
+
+  calcApplyBtn.addEventListener("click", () => {
+    const cfg = CALC_SPECIES[calcState.species];
+    prefillQuoteForm(
+      cfg.selectVal,
+      () => t("ui.prefillPrefix") + localized(cfg.rec),
+      cfg.isWeeklySacks ? "Revendeur / Distributeur" : "Éleveur / Exploitation agricole",
+      { ...calcState }
+    );
+  });
 
   const optiQuoteBtn = document.getElementById("optiQuoteBtn");
   if (optiQuoteBtn) {
     optiQuoteBtn.addEventListener("click", () => {
       prefillQuoteForm(
         "OPTI-BÉTAILS (Groupe AKSAM) : Génisses Holstein Danoises",
-        "",
-        "OPTI-BÉTAILS (Groupe AKSAM) — Génisses Holstein danoises gestantes (5 à 7 mois, avec Pedigree)",
+        () => t("form.optiDetail"),
         "Éleveur / Exploitation agricole"
       );
     });
@@ -2057,7 +2142,7 @@
       const dairyTab = document.querySelector('#productFilters .filter-tab[data-filter="dairy"]');
       if (dairyTab) dairyTab.click();
       const gammesSec = document.getElementById("gammes");
-      if (gammesSec) gammesSec.scrollIntoView({ behavior: "smooth" });
+      if (gammesSec) gammesSec.scrollIntoView();
     });
   }
 
@@ -2066,8 +2151,7 @@
     exportCtaBtn.addEventListener("click", () => {
       prefillQuoteForm(
         "Partenariat Export / Grands Comptes",
-        "",
-        "Demande Export / Grands Comptes",
+        () => t("form.prod8"),
         "Partenaire Export / International"
       );
     });
@@ -2078,8 +2162,7 @@
     distributorCtaBtn.addEventListener("click", () => {
       prefillQuoteForm(
         "Demande d'Agrément Distributeur Régional",
-        "",
-        "Demande de distribution agréée / point de vente officiel dans ma région",
+        () => t("form.prod6"),
         "Revendeur / Distributeur"
       );
     });
@@ -2090,8 +2173,7 @@
     labVisitCtaBtn.addEventListener("click", () => {
       prefillQuoteForm(
         "Visite Technique sur Ferme : AKSAM Lab",
-        "",
-        "Demande de visite technique nutritionniste AKSAM Lab sur mon exploitation",
+        () => t("form.prod5"),
         "Éleveur / Exploitation agricole"
       );
     });
@@ -2176,37 +2258,53 @@
   }
 
   if (inquiryForm) {
+    const requiredFields = Array.from(inquiryForm.querySelectorAll("[required]"));
+    function validateRequired(field) {
+      const missing = !field.value.trim();
+      field.setAttribute("aria-invalid", String(missing));
+      document.getElementById(field.id + "Error").hidden = !missing;
+      return !missing;
+    }
+
+    requiredFields.forEach((field) => {
+      field.addEventListener("input", () => {
+        if (field.hasAttribute("aria-invalid")) validateRequired(field);
+      });
+    });
+    inquiryForm.addEventListener("input", () => formFeedback.classList.remove("is-visible"));
+
     inquiryForm.addEventListener("submit", async (e) => {
       e.preventDefault();
+      if (formSubmitBtn.disabled) return;
+      const invalid = requiredFields.filter((field) => !validateRequired(field));
+      if (invalid.length) {
+        formFeedback.classList.remove("is-visible");
+        invalid[0].focus();
+        return;
+      }
+
       const data = Object.fromEntries(new FormData(inquiryForm).entries());
+      // Keep the canonical French values in D1 and use the buyer’s own labels
+      // in the optional follow-up message.
+      const summary = [
+        [data.name, data.company].filter(Boolean).join(" · "),
+        data.phone,
+        fRole.selectedOptions[0]?.textContent,
+        data.region,
+        data.product && fProduct.selectedOptions[0]?.textContent,
+        data.tonnage,
+        data.message,
+      ].filter(Boolean).join("\n");
       data.lang = currentLang;
       data.elapsed = Date.now() - pageLoadedAt;
       if (turnstileToken) data.turnstileToken = turnstileToken;
-
-      const fNameEl = document.getElementById("fName");
-      const fPhoneEl = document.getElementById("fPhone");
-      const missingName = !String(data.name || "").trim();
-      const missingPhone = !String(data.phone || "").trim();
-      if (fNameEl) fNameEl.toggleAttribute("aria-invalid", missingName);
-      if (fPhoneEl) fPhoneEl.toggleAttribute("aria-invalid", missingPhone);
-
-      if (missingName || missingPhone) {
-        if (formFeedback) {
-          formFeedback.className = "form-feedback is-visible is-error";
-          feedbackTitle.textContent = t("ui.formErrTitle");
-          feedbackText.textContent = t("ui.formErrRequired");
-          feedbackWaLink.classList.remove("is-visible");
-        }
-        if (missingName && fNameEl) fNameEl.focus();
-        else if (missingPhone && fPhoneEl) fPhoneEl.focus();
-        return;
-      }
 
       if (turnstileWidgetId !== null && !turnstileToken) {
         formFeedback.className = "form-feedback is-visible is-error";
         feedbackTitle.textContent = t("ui.formErrInfo");
         feedbackText.textContent = t("ui.formErrCaptcha");
         feedbackWaLink.classList.remove("is-visible");
+        formFeedback.focus();
         return;
       }
 
@@ -2233,9 +2331,14 @@
         feedbackTitle.textContent = `${t("ui.formSuccessTitle")} (${payload.referenceId})`;
         feedbackText.textContent = t("ui.formSuccessText");
         if (payload.whatsappUrl) {
-          feedbackWaLink.href = payload.whatsappUrl;
+          const followup = new URL(payload.whatsappUrl);
+          if (data.lang !== "fr") {
+            followup.searchParams.set("text", ["AKSAM (" + payload.referenceId + ")", summary].join("\n"));
+          }
+          feedbackWaLink.href = followup.href;
           feedbackWaLink.classList.add("is-visible");
         }
+        quoteDraft = null;
         inquiryForm.reset();
       } catch (err) {
         formFeedback.className = "form-feedback is-visible is-error";
@@ -2245,6 +2348,7 @@
         feedbackText.textContent = t(errKey);
         feedbackWaLink.classList.remove("is-visible");
       } finally {
+        formFeedback.focus();
         resetTurnstile();
         if (formSubmitBtn) {
           formSubmitBtn.disabled = false;
@@ -2309,6 +2413,21 @@
     });
 
     if (currentLang !== "fr" || headMetaPromise) applyHeadMeta(currentLang);
+    const canonical = document.querySelector('link[rel="canonical"]');
+    const alternate = document.querySelector('link[hreflang="' + currentLang + '"]');
+    if (canonical && alternate) {
+      canonical.href = alternate.href;
+      setHeadContent('meta[property="og:url"]', alternate.href);
+    }
+
+    document.querySelectorAll("[data-i18n-label]").forEach((el) => {
+      el.setAttribute("aria-label", t(el.dataset.i18nLabel));
+    });
+    document.querySelectorAll(".drawer-phone[href^='https://wa.me/'], .contact-whatsapp").forEach((el) => {
+      const url = new URL(el.href);
+      url.searchParams.set("text", t("contact.waMessage"));
+      el.href = url.href;
+    });
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.dataset.i18n;
@@ -2327,6 +2446,13 @@
     renderPrograms();
     renderGallery();
     updateCalculator();
+    if (quoteDraft) {
+      const editedNote = quoteDraft.note && fMessage.value !== quoteDraft.note
+        && !fMessage.value.startsWith(quoteDraft.note + "\n");
+      if (editedNote) quoteDraft.detail = () => "";
+      renderQuoteDraft({ ...quoteDraft });
+    }
+    updateScrollEffects();
     if (lightboxModal && lightboxModal.classList.contains("is-open")) {
       updateLightboxView();
     }
