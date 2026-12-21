@@ -5,7 +5,7 @@
 - Homepage `/` uses `public/site.css`; `/plaquette` and `/admin` carry matching self-contained tokens so each standalone view remains crisp and print-ready.
 
 ## Direction: Organic Industrial Prestige
-- **Cinematic full-bleed hero**: Screen 1 opens edge-to-edge on the Bir Jdid ventilated silo complex (`hero-plant.webp`) with a sculpted deep-forest directional scrim, oversized classic serif display typography, a floating transparent-to-ivory header, and an anchored 4-metric telemetry rail.
+- **Hero**: Copy on deep forest beside the real Bir Jdid plant photo (`plant-bir-jdid.webp`), with a transparent-to-ivory header and an anchored 4-metric rail. The photo source is only 1024px wide, so it is shown near native size, never full-bleed.
 - **Tonal gradients from the emblem**: Smooth, restrained transitions between deep forest green (`#0E2C1B` / `#156936`), olive sage (`#5D7430`), and warm chestnut brown (`#855324`) paired with generous crisp off-white negative space (`#FAF9F5`, `#F1EFE8`).
 - **Editorial pacing**: Crisp off-white chapters alternate with warm alabaster stone and the deep forest-earth AKSAM Lab canopy chapter. Product families use subtle muted range accents (`3px–4px` top/left bars and small color dots) rather than heavy banners or drop shadows.
 
@@ -16,5 +16,6 @@
 
 ## Rules
 - No neon colors, heavy drop shadows, or distressed grunge textures; vector-sharp hairlines and `3px` control radius.
-- Real AKSAM photography framed to exact natural aspect ratios (zero cropped faces, logos, or poster copy).
+- Real AKSAM photographs only: no generated or stock plants, labs or livestock. `plant-*.webp` and `og-image.jpg` are crops of the AKSAM poster `gallery-plant-siam.webp`; the only retouch is plain sky where the logo card was. Replace them when the original plant photo is available.
+- Captions and alt text describe what the photo shows. If no real photo exists (Holstein heifers), show none.
 - Logical properties (`inline-start/end`), full trilingual FR/AR/EN support with bidi isolation, `>= 44px` mobile touch targets, and `prefers-reduced-motion` respected.

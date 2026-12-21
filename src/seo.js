@@ -69,7 +69,7 @@ function metadata(origin, page, lang) {
   const home = homeMeta[lang];
   const title = page ? heading(page, lang) + " | AKSAM" : home.title;
   const description = page ? page.lead[lang] : home.description;
-  const photo = picture(page || { image: "cereals" }, lang);
+  const photo = picture(page || { image: "plant" }, lang);
   const image = origin + (page ? photo.src : "/images/og-image.jpg");
   const shareTitle = esc(page ? title : home.ogTitle);
   const shareText = esc(page ? description : home.ogDescription);

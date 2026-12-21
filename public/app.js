@@ -8,7 +8,7 @@ import { CALC_SPECIES, estimateFeed, initialEstimate, I18N, SPOTLIGHTS, PRODUCTS
   document.documentElement.classList.add("js-ready");
 
   // ------------------------------------------------------------------------
-  // 3. Editorial Photo Gallery Data (Real AKSAM Photos + Bespoke Visuals)
+  // 3. Editorial Photo Gallery Data (real AKSAM photos only)
   // ------------------------------------------------------------------------
   const GALLERY = [
     {
@@ -21,14 +21,14 @@ import { CALC_SPECIES, estimateFeed, initialEstimate, I18N, SPOTLIGHTS, PRODUCTS
       src: "/images/gallery-siam-lab.webp",
       badge: { fr: "AKSAM Lab & CMV", ar: "مختبر AKSAM Lab", en: "AKSAM Lab & CMV" },
       title: {
-        fr: "Espace AKSAMIX™ CMV & Analyses Laboratoire",
-        ar: "تشكيلة AKSAMIX™ ومختبر التحاليل",
-        en: "AKSAMIX™ CMV Showcase & Live Lab Bench",
+        fr: "L’équipe AKSAM devant la gamme AKSAMIX™",
+        ar: "فريق أكسام أمام تشكيلة AKSAMIX™",
+        en: "The AKSAM team with the AKSAMIX™ range",
       },
       caption: {
-        fr: "Présentation des 4 formules AKSAMIX™ CMV aux côtés de notre banc d’analyses physico-chimiques et proche infrarouge (NIR).",
-        ar: "عرض تركيبات AKSAMIX™ الأربع بجانب معدات التحليل الفيزيائي والكيميائي والأشعة تحت الحمراء (NIR).",
-        en: "Showcasing all four AKSAMIX™ CMV lines alongside live physical-chemical and NIR infrared testing equipment.",
+        fr: "Les 4 formules AKSAMIX™ CMV et le panneau AKSAM Lab sur notre stand au SIAM.",
+        ar: "تركيبات AKSAMIX™ الأربع ولوحة مختبر AKSAM Lab في رواقنا بمعرض SIAM.",
+        en: "All four AKSAMIX™ CMV formulas and the AKSAM Lab panel on our SIAM stand.",
       },
     },
     {
@@ -72,49 +72,9 @@ import { CALC_SPECIES, estimateFeed, initialEstimate, I18N, SPOTLIGHTS, PRODUCTS
       },
     },
     {
-      id: "g-bovi-farm",
-      cat: "farms",
-      layout: "",
-      ratioClass: "",
-      width: 1152,
-      height: 864,
-      src: "/images/bovi-cattle.webp",
-      badge: { fr: "Filière Bovins", ar: "عجول التسمين", en: "Beef Cattle" },
-      title: {
-        fr: "Ateliers d’Engraissement : Gamme BOVI",
-        ar: "وحدات تسمين العجول : تشكيلة BOVI",
-        en: "Commercial Cattle Feedlots : BOVI Line",
-      },
-      caption: {
-        fr: "Granulés haute tenue conçus pour maximiser le gain moyen quotidien et l’homogénéité des lots d’engraissement.",
-        ar: "حبيبات متماسكة مصممة لرفع معدل زيادة الوزن اليومي وتجانس قطيع التسمين.",
-        en: "High-durability pellets engineered for rapid daily gain and feedlot uniformity.",
-      },
-    },
-    {
-      id: "g-dairy-farm",
-      cat: "farms",
-      layout: "",
-      ratioClass: "",
-      width: 1152,
-      height: 864,
-      src: "/images/dairy-farm.webp",
-      badge: { fr: "Filière Laitière", ar: "الأبقار الحلوب", en: "Dairy Herds" },
-      title: {
-        fr: "Élevages Laitiers Modernes : VLC GHANI & V+Intaj",
-        ar: "ضيعات الأبقار الحلوب : VLC GHANI و V+Intaj",
-        en: "Modern Dairy Farms : VLC GHANI & V+Intaj",
-      },
-      caption: {
-        fr: "Accompagnement nutritionnel des troupeaux Holstein et coopératives laitières de la Chaouia-Doukkala.",
-        ar: "مواكبة غذائية لضيعات الأبقار الحلوب والتعاونيات الفلاحية بحوض الشاوية, دكالة.",
-        en: "Nutritional support for modern Holstein barns and dairy cooperatives across Chaouia-Doukkala.",
-      },
-    },
-    {
       id: "g-siam-vlc",
       cat: "siam",
-      layout: "gallery-card--wide5 gallery-card--people",
+      layout: "gallery-card--people",
       ratioClass: "gallery-card--wide169 gallery-card--people",
       width: 1024,
       height: 576,
@@ -132,29 +92,9 @@ import { CALC_SPECIES, estimateFeed, initialEstimate, I18N, SPOTLIGHTS, PRODUCTS
       },
     },
     {
-      id: "g-silos-arch",
-      cat: "plant",
-      layout: "gallery-card--silos4",
-      ratioClass: "gallery-card--wide169",
-      width: 1344,
-      height: 756,
-      src: "/images/hero-plant.webp",
-      badge: { fr: "Silos Bir Jdid", ar: "صوامع بئر جديد", en: "Bir Jdid Silos" },
-      title: {
-        fr: "Batterie de Silos & Tour de Granulation",
-        ar: "بطارية الصوامع وبرج التصنيع ببئر جديد",
-        en: "Ventilated Grain Silo Battery & Mill Tower",
-      },
-      caption: {
-        fr: "Stockage ventilé grande capacité et lignes automatisées sur l’axe stratégique Casablanca et Jorf Lasfar (RP 3475).",
-        ar: "تخزين مهوّى بسعة كبيرة وخطوط إنتاج أوتوماتيكية على المحور الاستراتيجي الدار البيضاء والجرف الأصفر.",
-        en: "High-capacity ventilated grain storage and automated milling on the Casablanca and Jorf Lasfar axis (RP 3475).",
-      },
-    },
-    {
       id: "g-siam-team",
       cat: "siam",
-      layout: "gallery-card--team3 gallery-card--square",
+      layout: "gallery-card--square",
       ratioClass: "gallery-card--square",
       width: 1024,
       height: 1024,
@@ -386,7 +326,7 @@ import { CALC_SPECIES, estimateFeed, initialEstimate, I18N, SPOTLIGHTS, PRODUCTS
     if (spotlightEl) spotlightEl.dataset.cat = currentFilter;
     if (spotlightImg) {
       spotlightImg.src = data.img;
-      spotlightImg.alt = copy.title;
+      spotlightImg.alt = localized(data.alt);
     }
     if (spotlightTag) spotlightTag.textContent = copy.tag;
     if (spotlightTitle) spotlightTitle.textContent = copy.title;

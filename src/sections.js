@@ -20,14 +20,16 @@ export const labels = {
   catalog: tr("Toutes les gammes", "كل المنتجات", "All feed lines"),
 };
 
+// Real AKSAM photographs only. Never add generated or stock livestock pictures:
+// buyers read them as our plant, our lab or the animals on sale.
 export const media = {
-  bovi: ["bovi-cattle", 1152, 864, tr("Bovins à l’auge", "أبقار عند المعلف", "Cattle at the feed trough")],
-  dairy: ["dairy-farm", 1152, 864, tr("Élevage laitier Holstein", "قطيع من أبقار هولشتاين الحلوب", "Holstein dairy herd")],
-  sheep: ["gallery-siam-vlc", 1024, 576, tr("Les gammes AKSAM au SIAM de Meknès", "منتجات أكسام في معرض مكناس", "AKSAM feed lines at SIAM in Meknes")],
+  bovi: ["plant-mill", 660, 495, tr("Usine d’aliments AKSAM à Bir Jdid", "مصنع أعلاف أكسام ببئر جديد", "AKSAM feed mill in Bir Jdid")],
+  dairy: ["gallery-siam-vlc", 1024, 576, tr("Les formules VLC GHANI et V+Intaj au SIAM de Meknès", "تركيبتا VLC GHANI وV+Intaj في معرض مكناس", "VLC GHANI and V+Intaj formulas at SIAM in Meknes")],
+  sheep: ["gallery-siam-team", 1024, 1024, tr("L’équipe AKSAM au SIAM, devant le panneau des aliments ovins", "فريق أكسام في معرض مكناس أمام لوحة أعلاف الأغنام", "The AKSAM team at SIAM, in front of the sheep feed panel")],
   cmv: ["gallery-siam-lab", 1024, 576, tr("Les compléments AKSAMIX™ au SIAM", "مكملات AKSAMIX™ في معرض مكناس", "AKSAMIX™ supplements at SIAM")],
-  cereals: ["hero-plant", 1344, 756, tr("Silos AKSAM à Bir Jdid", "صوامع أكسام ببئر جديد", "AKSAM silos in Bir Jdid")],
+  cereals: ["plant-silos", 570, 427, tr("Silos AKSAM à Bir Jdid", "صوامع أكسام ببئر جديد", "AKSAM silos in Bir Jdid")],
+  plant: ["plant-bir-jdid", 1024, 640, tr("Usine AKSAM de Bir Jdid", "مصنع أكسام ببئر جديد", "AKSAM plant in Bir Jdid")],
   team: ["gallery-siam-leaders", 1024, 768, tr("L’équipe AKSAM au SIAM", "فريق أكسام في معرض مكناس", "AKSAM staff at SIAM")],
-  lab: ["grain-lab", 1152, 864, tr("Contrôle des matières premières chez AKSAM", "فحص المواد الأولية في أكسام", "Ingredient checks at AKSAM")],
 };
 
 const families = [
@@ -95,14 +97,14 @@ const services = [
       "To open a reseller account, describe your outlet, the towns you serve, your preferred product range and typical weekly sales in sacks."),
   },
   {
-    path: "/conseils-elevage", key: "nav.guides", image: "lab", quote: "lab",
+    path: "/conseils-elevage", key: "nav.guides", image: "cmv", quote: "lab",
     title: tr("Préparer sa commande d’aliments", "كيف تحضّر طلبية الأعلاف؟", "Planning a feed order"),
     lead: tr("Du comptage des animaux à la conversion des tonnes en sacs, préparez les informations utiles pour chiffrer votre commande avec AKSAM Lab.",
       "من إحصاء رؤوس الماشية إلى تحويل الأطنان إلى أكياس، تعرّف على المعلومات اللازمة لتقدير طلبية الأعلاف مع مختبر أكسام.",
       "From counting animals to converting tonnes into sacks, learn what to gather before requesting a feed estimate from AKSAM Lab."),
   },
   {
-    path: "/contact", key: "nav.contact", image: "cereals",
+    path: "/contact", key: "nav.contact", image: "plant",
     title: tr("Contacter AKSAM à Bir Jdid", "تواصل مع أكسام ببئر جديد", "Contact AKSAM in Bir Jdid"),
     lead: tr("Joignez le bureau commercial d’Alf Kessab Al Maghreb pour un tarif départ usine, une commande en vrac ou un rendez-vous d’enlèvement à Bir Jdid.",
       "تواصل مع المكتب التجاري لشركة علف كساب المغرب لمعرفة الأثمنة من المصنع أو لطلب الأعلاف السائبة أو تحديد موعد للاستلام ببئر جديد.",
