@@ -4,10 +4,9 @@ Official web showcase, B2B lead capture backend (Cloudflare D1 + Google Sheets s
 
 ## Features
 
-- The French, Arabic (RTL) and English versions use Cormorant Garamond, Montserrat, Amiri and Cairo.
+- French, Arabic (RTL) and English, all set in Alexandria (served from `public/fonts`). See `design.md` for the design rules.
 - **Product Lines & Technical Datasheets:** `BOVI`, `VLC GHANI`, `V+Intaj`, `Agneau Aïd`, `AKSAMIX™ CMV`, poultry/equine, and bulk grain trading, with printable PDF datasheets.
-- **Interactive Photo Gallery & Lightbox:** Filterable 8-photo showcase of the Bir Jdid plant, `AKSAM Lab`, and SIAM Meknès.
-- **B2B Ration & Tonnage Estimator:** Estimates monthly/seasonal tonnage and 50 kg sacks and pre-fills the quote form.
+- **B2B Ration & Tonnage Estimator:** Shows the ration for each stage, estimates tonnage and 50 kg sacks, then pre-fills the quote form or a WhatsApp message.
 - **Cloudflare D1 Persistence + `/admin` Leads Dashboard:** Every quote submission (`POST /api/inquiry`) is persisted in Cloudflare D1 (`aksam-inquiries`), viewable and manageable at `/admin` (status updates, internal notes, 1-click WhatsApp reply, Excel-ready UTF-8 CSV export).
 - **Google Sheets Live Sync:** Automatically pushes every new inquiry via `ctx.waitUntil` to a bound Google Apps Script webhook (`scripts/google-sheets-webhook.gs`), with a 1-click backfill button in `/admin`.
 

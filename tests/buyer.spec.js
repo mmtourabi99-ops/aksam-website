@@ -69,7 +69,7 @@ test("estimates use unrounded daily intake and keep manual notes", async ({ page
 });
 
 test("a product sheet prints alone and opens a matching quote", async ({ page }) => {
-  await page.locator('[data-filter="dairy"]').click();
+  await page.locator('.shelf [href="#gamme-dairy"]').click();
   const open = page.locator('[data-open-spec="dairy-vlc"]');
   await open.click();
   await expect(page.locator("#modalCloseBtn")).toBeFocused();
@@ -117,13 +117,33 @@ test("Arabic buyers see their selected product in the follow-up and the sales te
   expect(text).toContain("LOCAL-2");
 });
 
-test("gallery navigation works with a keyboard in right-to-left mode", async ({ page }) => {
-  await page.locator('[data-lang="ar"]').click();
-  const first = page.locator(".gallery-card").first();
-  await first.click();
-  await expect(page.locator("#lightboxClose")).toBeFocused();
-  await page.keyboard.press("ArrowLeft");
-  await expect(page.locator("#lightboxCounter")).toHaveText("02 / 05");
-  await page.keyboard.press("Escape");
-  await expect(first).toBeFocused();
+test("the phone order bar keeps call, WhatsApp and quote in reach and leaves the form alone", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 780 });
+  const bar = page.locator("#stickyOrderBar");
+  await expect(bar).toBeHidden();
+  await page.locator("#gamme-dairy").scrollIntoViewIfNeeded();
+  await expect(bar).toBeVisible();
+  await expect(bar.locator('[href="tel:+212661966072"]')).toBeInViewport();
+  await expect(bar.locator('[href^="https://wa.me/212661966072?text="]')).not.toHaveAttribute("href", /text=$/);
+  await bar.locator('[href="#contact"]').click();
+  await expect(page.locator("#fName")).toBeInViewport({ ratio: 1 });
+  await expect(bar).toBeHidden();
 });
+
+for (const lang of ["fr", "ar", "en"]) {
+  test(`${lang} home page has no sideways scroll, missing text or broken photo`, async ({ page }) => {
+    await page.goto(lang === "fr" ? "/" : `/?lang=${lang}`);
+    for (const width of [320, 390, 768, 1024, 1440]) {
+      await page.setViewportSize({ width, height: 800 });
+      expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${width}px`).toBeLessThanOrEqual(0);
+    }
+    const empty = await page.locator("[data-i18n]").evaluateAll((els) =>
+      els.filter((el) => !el.textContent.trim() || el.textContent === el.dataset.i18n).map((el) => el.dataset.i18n));
+    expect(empty).toEqual([]);
+    for (const img of await page.locator("main img").all()) {
+      await img.scrollIntoViewIfNeeded();
+      await expect.poll(() => img.evaluate((el) => el.naturalWidth)).toBeGreaterThan(0);
+      expect(await img.getAttribute("alt")).toBeTruthy();
+    }
+  });
+}

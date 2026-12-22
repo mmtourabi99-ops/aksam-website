@@ -32,9 +32,9 @@ function definitionList(rows) {
 function comparison(page, lang, label) {
   const items = PRODUCTS.filter(p => p.cat === page.category);
   return `<section><h2>${label("compare")}</h2>
-    ${items.map(p => `<a class="guide-choice" href="${languagePath(p.path, lang)}">
+    ${items.map(p => `<a class="guide-choice" data-cat="${p.cat}" href="${languagePath(p.path, lang)}">
       <h3>${esc(p.name[lang])}</h3><p>${esc(p.target[lang])}</p>
-      <span>${esc(p.pack[lang])}</span><strong>${label("details")} <span aria-hidden="true">${lang === "ar" ? "←" : "→"}</span></strong>
+      <span>${esc(p.pack[lang])}</span><strong>${label("details")}</strong>
     </a>`).join("")}
   </section>`;
 }
@@ -45,7 +45,7 @@ function content(page, lang, t, label, quoteLink) {
     const p = page.product;
     return `<section><h2>${t("ui.sheetBtn")}</h2>
       ${definitionList(p.specs[lang])}
-      <p class="catalog-disclaimer">${t("products.disclaimer")}</p>
+      <p class="small-note">${t("products.disclaimer")}</p>
       <h3>${page.path === "/negoce-cereales" ? t("nav.export") : label("advice")}</h3>
       <p>${esc(p.advice[lang])}</p>
     </section>`;
@@ -54,7 +54,7 @@ function content(page, lang, t, label, quoteLink) {
     case "/genisses-holstein":
       return `<section><h2>OPTI-BÉTAILS</h2>
         ${definitionList([1,2,3].map(n => ["Label","Val"].map(suffix => I18N[lang][`opti.s${n}${suffix}`])))}
-        <a class="link-btn" href="${languagePath("/vaches-laitieres", lang)}">${t("opti.dairyCta")}</a>
+        <a class="text-btn" href="${languagePath("/vaches-laitieres", lang)}">${t("opti.dairyCta")}</a>
       </section>`;
     case "/distributeurs":
       return `<section><h2>${label("dealer")}</h2>
@@ -113,23 +113,21 @@ export function renderPage(page, lang, head) {
   if (page.path !== "/conseils-elevage") related.push(["/conseils-elevage", I18N[lang]["nav.guides"]]);
   if (page.path !== "/distributeurs") related.push(["/distributeurs", I18N[lang]["nav.dealers"]]);
   if (page.path !== "/contact") related.push(["/contact", labels.contact[lang]]);
-  const brand = `<a href="${home}" class="brand-mark"><img class="brand-emblem" width="34" height="36" src="/images/aksam-emblem.png" alt=""><span class="brand-wordmark">AKSAM</span></a>`;
+  const brand = tone => `<a href="${home}" class="brand-mark" aria-label="AKSAM"><img class="brand-emblem" width="38" height="40" src="/images/emblem.webp" alt=""><img class="brand-wordmark" width="112" height="26" src="/images/wordmark-${tone}.webp" alt=""></a>`;
   return `<!doctype html>
 <html lang="${lang}" dir="${lang === "ar" ? "rtl" : "ltr"}">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   ${head}
-  <meta name="theme-color" content="#0e2c1b">
+  <meta name="theme-color" content="#0B3D27">
   <link rel="icon" href="/favicon.ico">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&amp;family=Cairo:wght@400;600;700&amp;family=Cormorant+Garamond:wght@600;700&amp;family=Montserrat:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/guide.css">
 </head>
 <body class="guide">
   <a href="#main" class="skip-link">${t("ui.skipLink")}</a>
   <header class="guide-header">
     <div class="container header-inner">
-      ${brand}
+      ${brand("green")}
       <nav aria-label="${t("ui.navigation")}">
         <a href="${home}#gammes">${t("nav.products")}</a>
         <a href="${estimate}">${t("nav.calc")}</a>
@@ -142,8 +140,8 @@ export function renderPage(page, lang, head) {
       </div>
     </div>
   </header>
-  <main id="main">
-    <div class="container">
+  <main id="main"${category ? ` data-cat="${category}"` : page.quote === "holstein" ? ' data-cat="dairy"' : ""}>
+    <div class="guide-top"><div class="container">
       <nav class="crumbs" aria-label="${t("nav.home")}">
         ${crumbs.slice(0,-1).map(([name,slug])=>`<a href="${path(slug)}">${esc(name)}</a><span aria-hidden="true">/</span>`).join("")}
         <span aria-current="page">${esc(sectionName(page, lang))}</span>
@@ -152,12 +150,12 @@ export function renderPage(page, lang, head) {
         <div>
           <h1>${esc(heading(page, lang))}</h1>
           <p class="lead">${esc(page.lead[lang])}</p>
-          ${page.product ? `<p class="guide-pack">${label("format")} · ${esc(page.product.pack[lang])}</p>` : ""}
+          ${page.product ? `<p class="guide-pack">${label("format")}${lang === "fr" ? " :" : ":"} ${esc(page.product.pack[lang])}</p>` : ""}
           <div class="guide-actions">${cta}${secondary}</div>
         </div>
         <figure><img src="${photo.src}" alt="${esc(photo.alt)}" width="${photo.width}" height="${photo.height}" fetchpriority="high"></figure>
       </div>
-    </div>
+    </div></div>
     <div class="guide-body">
       <div class="container guide-columns">
         ${content(page,lang,t,label,quoteLink)}
@@ -178,7 +176,7 @@ export function renderPage(page, lang, head) {
     </div>
   </main>
   <footer class="site-footer"><div class="container">
-    <div class="guide-closing">${brand}<span>${t("footer.signoff")}</span>${phone}</div>
+    <div class="guide-closing">${brand("white")}<span>${t("footer.signoff")}</span>${phone}</div>
     <nav class="catalog-nav" aria-label="${label("catalog")}">
       ${directories.map(entry=>`<a href="${path(entry.path)}">${esc(sectionName(entry,lang))}</a>`).join("")}
       <a href="${path("/negoce-cereales")}">${t("filter.cereals")}</a>

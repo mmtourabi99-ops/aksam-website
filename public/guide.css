@@ -1,154 +1,86 @@
-.guide { --guide-gap: clamp(32px, 5vw, 80px); }
-.guide-header { background: var(--forest-900); color: var(--ivory); }
-.guide-header nav, .guide-related nav, .office-phones {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 24px;
-  align-items: center;
-}
-.guide-header nav a, .crumbs a, .guide-related a, .office-phones a, .guide aside a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  font-size: .9rem;
-  font-weight: 600;
-}
-.guide-header nav a, .crumbs a { text-decoration: none; }
-.guide-header nav a:hover, .crumbs a:hover { text-decoration: underline; }
-.guide-header :focus-visible, .guide aside :focus-visible { outline-color: var(--earth-300); }
-.guide-header .lang-btn.is-active:focus-visible { outline-color: var(--forest-700); }
-.guide .crumbs {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  margin-block: 20px;
-  color: var(--muted);
-  gap: 0 12px;
-  font-size: .84rem;
-}
-.crumbs a { color: var(--forest-700); font-size: inherit; }
-.guide-hero, .guide-columns {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: var(--guide-gap);
-}
-.guide-hero { align-items: center; padding-block: 12px clamp(44px, 5vw, 80px); }
-.guide h1, .guide h2, .guide h3 {
-  font: 600 clamp(2.5rem, 4.6vw, 4.35rem)/1.04 var(--font-display);
-  font-variant-numeric: lining-nums;
-  letter-spacing: -.02em;
-}
-.guide h2 { font-size: clamp(2rem, 3.1vw, 2.8rem); }
-.guide h3 { font-size: clamp(1.65rem, 2.4vw, 2rem); }
-.guide:lang(ar) :is(h1,h2,h3) { font-family: var(--font-ar-display); line-height: 1.32; }
-.guide-hero .lead { margin-block: 22px 0; max-width: 49ch; }
-.guide-pack { color: var(--earth-700); font-weight: 600; margin-top: 16px; font-size: .91rem; }
+/* Sub-pages. They share site.css; this file only holds what the home page lacks. */
+.guide-header { position: sticky; top: 0; z-index: 300; background: var(--white); border-bottom: 1px solid var(--line); }
+.guide-header nav, .guide-related nav, .office-phones { display: flex; flex-wrap: wrap; align-items: center; gap: 0 24px; }
+.guide-header nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 0.9rem; font-weight: 500; text-decoration: none; white-space: nowrap; }
+.guide-header nav a:hover { color: var(--green); }
+
+/* The page wears its animal's sack colour; services stay AKSAM green. */
+.guide-top { background: var(--c, var(--pine)); color: var(--white); }
+.guide-top :focus-visible { outline-color: var(--white); }
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0 10px; padding-top: 14px; font-size: 0.86rem; }
+.crumbs a { display: inline-flex; align-items: center; min-height: 44px; }
+.guide-hero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; align-items: end; }
+.guide-hero > div { align-self: center; padding-block: 24px 56px; }
+.guide h1 { font-size: clamp(2rem, 2.6vw + 1rem, 3.4rem); }
+.guide-hero .lead { max-width: 52ch; color: var(--white); }
+.guide-pack { margin-top: 14px; font-weight: 600; }
 .guide-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-.guide .btn { padding: 10px 19px; font-size: .9rem; text-transform: none; letter-spacing: normal; }
-.guide figure { margin: 0; position: relative; }
-.guide figure img { width: 100%; }
-.guide figure::after {
-  content: "";
-  position: absolute;
-  inset-inline-start: 0;
-  bottom: -5px;
-  height: 5px;
-  width: 35%;
-  background: var(--grad-brand);
-}
-.guide-body { background: white; border-block: 1px solid var(--rule); }
-.guide-columns {
-  grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
-  align-items: start;
-  padding-block: clamp(44px, 5vw, 80px);
-}
-.guide-columns :is(section,article) > p { max-width: 70ch; color: var(--ink-2); margin-block: 14px; }
-.guide-columns :is(section,article) > p + :is(h2,h3) { margin-top: 36px; }
-.guide-columns :is(section,article) > p a { color: var(--forest-700); font-weight: 600; }
-.guide-columns .btn { margin-block: 8px; }
-.guide-columns aside {
-  background: var(--grad-panel);
-  color: var(--ivory);
-  padding: clamp(24px, 3vw, 40px);
-  border-top: 3px solid var(--earth-300);
-}
-.guide aside h2 { font-size: clamp(1.8rem, 2.3vw, 2.2rem); }
-.guide aside h3 {
-  font: 600 .88rem/1.5 var(--font-sans);
-  color: var(--earth-300);
-  margin-top: 24px;
-  padding-top: 22px;
-  border-top: 1px solid var(--rule-dark);
-}
-.guide aside p { margin-top: 16px; }
-.guide aside a { width: fit-content; display: flex; text-underline-offset: 4px; }
-.guide aside a[href^="tel:"], .office-phones a { font-size: 1.08rem; }
-.guide .guide-specs { margin-block: 24px 16px; border-top: 2px solid var(--forest-800); }
-.guide-specs div {
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-  align-items: baseline;
-  gap: 14px;
-  padding-block: 15px;
-  border-bottom: 1px solid var(--rule);
-}
-.guide-specs dt { font-size: .9rem; color: var(--muted); }
+.guide-actions .btn--primary { background: var(--white); color: var(--ink); }
+.guide-actions .btn--quiet { border-color: rgb(255 255 255 / 0.6); color: var(--white); }
+.guide figure img { width: 100%; max-height: 400px; object-fit: cover; object-position: 50% 30%; }
+
+.guide-columns { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: 72px; align-items: start; padding-block: 72px; }
+.guide h2 { font-size: clamp(1.5rem, 1.2vw + 1rem, 2.1rem); line-height: 1.15; }
+.guide h3 { font-size: 1.24rem; line-height: 1.3; letter-spacing: -0.02em; }
+.guide-columns :is(section, article) > p { max-width: 68ch; margin-block: 14px; color: var(--ink-2); }
+.guide-columns :is(section, article) > p + :is(h2, h3) { margin-top: 40px; }
+.guide-columns :is(section, article) > p a { color: var(--green); font-weight: 600; }
+.guide-columns .btn { margin-block: 8px; margin-inline-end: 8px; }
+.guide-columns .btn--quiet { border-color: var(--green); color: var(--green); }
+.guide-columns aside { padding: 30px; background: var(--weave); border-top: 6px solid var(--c, var(--green)); }
+.guide aside h2 { font-size: 1.4rem; }
+.guide aside h3 { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 1rem; letter-spacing: 0; }
+.guide aside p { margin-top: 12px; color: var(--ink-2); }
+.guide aside a { display: flex; align-items: center; width: fit-content; min-height: 44px; font-weight: 600; color: var(--green); }
+.office-phones { margin-top: 14px; }
+.office-phones a { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 600; font-size: 1.08rem; }
+
+.guide-specs { margin-block: 22px 16px; border-top: 3px solid var(--c, var(--ink)); }
+.guide-specs div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 16px; padding-block: 14px; border-bottom: 1px solid var(--line); }
+.guide-specs dt { color: var(--ink-2); }
 .guide-specs dd { font-weight: 600; }
-.guide-choice {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 12px;
-  align-items: center;
-  padding-block: 22px;
-  border-bottom: 1px solid var(--rule-strong);
-  text-decoration: none;
-}
-.guide-choice:first-of-type { margin-top: 24px; border-top: 2px solid var(--forest-800); }
+
+.guide-choice { display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; align-items: center; padding: 22px 0; padding-inline-start: 20px; border-inline-start: 10px solid var(--c, var(--green)); border-bottom: 1px solid var(--line); text-decoration: none; }
+.guide-choice:first-of-type { margin-top: 22px; border-top: 1px solid var(--line); }
 .guide-choice h3, .guide-choice p { grid-column: 1 / -1; }
 .guide-choice p { color: var(--ink-2); }
-.guide-choice > span { font-weight: 600; font-size: .88rem; color: var(--earth-700); }
-.guide-choice strong { font-size: .88rem; color: var(--forest-700); }
-.guide-choice:hover h3 { color: var(--forest-700); text-decoration: underline; text-decoration-thickness: 1px; }
-.guide-related { padding-block: 42px; }
-.guide-related h2 { font-size: 2rem; margin-bottom: 14px; }
-.guide-related a, .office-phones a { color: var(--forest-700); }
-.office-phones { margin-top: 16px; }
-.guide-closing { display: flex; gap: 12px 24px; align-items: center; flex-wrap: wrap; padding-block: 24px; }
-.guide-closing > span { flex: 1 1 240px; font-size: .88rem; }
-@media (max-width: 65rem) {
-  .guide-header .header-inner { flex-wrap: wrap; gap: 0 12px; padding-top: 10px; }
-  .guide-header nav { order: 1; width: 100%; gap: 0 18px; }
+.guide-choice > span { font-weight: 600; font-size: 0.92rem; }
+.guide-choice strong { font-size: 0.92rem; color: var(--green); text-decoration: underline; text-underline-offset: 0.3em; }
+.guide-choice:hover { background: var(--weave); }
+
+.guide-related { padding-block: 40px 56px; border-top: 1px solid var(--line); }
+.guide-related h2 { margin-bottom: 8px; font-size: 1.24rem; }
+.guide-related a { display: inline-flex; align-items: center; min-height: 44px; color: var(--green); font-weight: 600; }
+.guide-closing { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; padding-block: 32px 24px; }
+.guide-closing > span { flex: 1 1 240px; font-size: 0.92rem; }
+.guide .site-footer { padding-bottom: 20px; }
+
+@media (max-width: 70rem) {
+  .guide-header .header-inner { flex-wrap: wrap; gap: 0 12px; padding-top: 6px; }
+  .guide-header nav { order: 1; width: 100%; }
 }
-@media (max-width: 48rem) {
+@media (max-width: 60rem) {
   .guide-hero, .guide-columns { grid-template-columns: minmax(0, 1fr); }
-  .guide-hero { padding-top: 0; gap: 26px; }
-  .guide .crumbs { margin-block: 12px 20px; }
-  .guide .guide-actions .btn { flex: 1 1 135px; padding-inline: 10px; }
-  .guide-hero .lead { margin-block-start: 14px; }
-  .guide-hero figure { max-width: 520px; }
-  .guide-header nav { justify-content: center; }
-  .guide-header nav a { white-space: nowrap; font-size: .83rem; }
-  .guide-specs div { grid-template-columns: 1fr; gap: 4px; padding-block: 11px; }
+  .guide-hero { gap: 0; margin-inline: calc(var(--gutter) * -1); }
+  .guide-hero > div { padding: 8px var(--gutter) 28px; }
+  .guide figure img { max-height: 300px; }
+  .guide-columns { gap: 44px; padding-block: 48px; }
 }
-@media (max-width: 36rem) {
-  .guide-header nav { justify-content: space-between; gap: 0 6px; }
+@media (max-width: 40rem) {
+  .guide-header { position: static; }
+  .crumbs [aria-current], .crumbs span:nth-last-child(2) { display: none; }
+  .guide-header nav { justify-content: space-between; gap: 0 8px; }
   .guide-header nav .extra-link { display: none; }
-}
-@media (max-width: 23rem) {
-  .guide-header .brand-wordmark { font-size: 1.12rem; }
-  .guide-header .brand-emblem { width: 27px; height: 28px; }
-  .guide-choice { display: flex; flex-direction: column; align-items: start; }
+  .guide-actions .btn { flex: 1 1 140px; padding-inline: 10px; }
+  .guide-columns aside { padding: 24px 16px; }
+  .guide-specs div { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); }
 }
 @media print {
-  .guide { background: #fff; color: #111; font-size: 10pt; }
-  .guide .guide-header, .guide .crumbs, .guide figure, .guide-actions,
-  .guide .guide-related, .guide .catalog-nav, .guide .guide-columns aside, .guide .brand-emblem { display: none; }
-  .guide-hero, .guide-columns { display: block; padding-block: 14pt; }
-  .guide .guide-hero h1 { font-size: 25pt; }
-  .guide .lead { max-width: none; margin-top: 8pt; font-size: 11pt; }
-  .guide .guide-columns h2, .guide .guide-columns h3 { font-size: 17pt; margin-top: 0; }
-  .guide .guide-specs { margin-block: 10pt; }
-  .guide .guide-specs div { grid-template-columns: 2fr 3fr; padding-block: 6pt; break-inside: avoid; }
-  .guide .site-footer, .guide .brand-wordmark { background: white; color: var(--forest-900); }
-  .guide-closing { padding-block: 10pt; }
+  .guide { font-size: 10pt; }
+  .guide-header, .crumbs, .guide figure, .guide-actions, .guide-related, .guide .catalog-nav, .guide-columns aside, .guide .skip-link { display: none !important; }
+  .guide-hero, .guide-columns { display: block; padding-block: 12pt; }
+  .guide-top, .guide-hero .lead, .guide .site-footer { background: none; color: var(--ink); }
+  .guide h1 { font-size: 24pt; }
+  .guide .site-footer .brand-mark { display: none; }
+  .guide-specs div { padding-block: 6pt; break-inside: avoid; }
 }
