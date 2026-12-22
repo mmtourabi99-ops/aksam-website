@@ -13,14 +13,17 @@ test("every catalogue photo exists and has alt text", async ({ request }) => {
   }
 });
 
-test("BOVI sheets and the feeding guide give the same V1/V3 switch weight", async ({ page }) => {
+test("BOVI sheets and the feeding guide give the same V1/V3 switch weight and V3 ration", async ({ page }) => {
   const [v1, v3] = ["/bovi-v1", "/bovi-v3"].map((path) => PRODUCTS.find((product) => product.path === path));
   const upTo = { fr: "120 à 350 kg", ar: "120 إلى 350 كلغ", en: "120 to 350 kg" };
   const above = { fr: "plus de 350 kg", ar: "أكثر من 350 كلغ", en: "above 350 kg" };
+  const ration = { fr: "7 à 9 kg par tête et jour", ar: "7 إلى 9 كلغ للرأس يومياً", en: "7 to 9 kg per head daily" };
   for (const lang of ["fr", "ar", "en"]) {
+    expect(v3.advice[lang]).toContain(ration[lang]);
     expect(v1.target[lang]).toContain(upTo[lang]);
     expect(JSON.stringify(v3.specs[lang])).toContain(above[lang]);
     await page.goto(`/?lang=${lang}`);
     await expect(page.locator("#gammes")).toContainText(new RegExp(above[lang], "i"));
+    await expect(page.locator("#gammes")).toContainText(ration[lang]);
   }
 });

@@ -948,9 +948,9 @@ export const PRODUCTS = [
       ],
     },
     advice: {
-      fr: "Ration à définir avec notre équipe selon le poids vif et le fourrage de base. Compatible avec le complément minéral AKSAMIX™ Bovins.",
-      ar: "تُحدَّد الحصة اليومية مع فريقنا حسب الوزن الحي والأعلاف الخشنة. متكامل مع مكمل AKSAMIX™ لعجول التسمين.",
-      en: "Set the daily ration with our team, based on live weight and base forage. Pairs seamlessly with AKSAMIX™ Beef CMV.",
+      fr: "Ration de 7 à 9 kg par tête et jour, à ajuster selon le poids vif et le fourrage de base. Compatible avec le complément minéral AKSAMIX™ Bovins.",
+      ar: "الحصة من 7 إلى 9 كلغ للرأس يومياً، تُضبط حسب الوزن الحي والأعلاف الخشنة. متكامل مع مكمل AKSAMIX™ لعجول التسمين.",
+      en: "Feed 7 to 9 kg per head daily, adjusted for live weight and base forage. Pairs seamlessly with AKSAMIX™ Beef CMV.",
     },
     selectVal: "Gamme BOVI (V1 / V3) : Bovins Engraissement",
   },
