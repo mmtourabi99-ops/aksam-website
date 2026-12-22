@@ -13,7 +13,14 @@ test("every catalogue photo exists and has alt text", async ({ request }) => {
   }
 });
 
-test("BOVI sheets leave the V1/V3 switch weight to the feeding guide", () => {
-  const bovi = JSON.stringify(PRODUCTS.filter((product) => product.cat === "bovi"));
-  expect(bovi).not.toMatch(/300 ?(kg|كلغ)/);
+test("BOVI sheets and the feeding guide give the same V1/V3 switch weight", async ({ page }) => {
+  const [v1, v3] = ["/bovi-v1", "/bovi-v3"].map((path) => PRODUCTS.find((product) => product.path === path));
+  const upTo = { fr: "120 à 350 kg", ar: "120 إلى 350 كلغ", en: "120 to 350 kg" };
+  const above = { fr: "plus de 350 kg", ar: "أكثر من 350 كلغ", en: "above 350 kg" };
+  for (const lang of ["fr", "ar", "en"]) {
+    expect(v1.target[lang]).toContain(upTo[lang]);
+    expect(JSON.stringify(v3.specs[lang])).toContain(above[lang]);
+    await page.goto(`/?lang=${lang}`);
+    await expect(page.locator("#gammes")).toContainText(new RegExp(above[lang], "i"));
+  }
 });

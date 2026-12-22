@@ -869,9 +869,9 @@ export const PRODUCTS = [
     pack: { fr: "Sacs 50 kg, vrac", ar: "أكياس 50 كلغ، سائب", en: "50 kg sacks, bulk" },
     name: { fr: "BOVI Démarrage & Croissance (V1)", ar: "BOVI بداية ونمو العجول (V1)", en: "BOVI Starter & Grower (V1)" },
     target: {
-      fr: "Veaux d’engraissement en post-sevrage et démarrage intensif.",
-      ar: "عجول التسمين بعد الفطام ومرحلة البداية والنمو السريع.",
-      en: "Post-weaning calves and early intensive fattening stage.",
+      fr: "Veaux d’engraissement en post-sevrage et démarrage intensif (120 à 350 kg).",
+      ar: "عجول التسمين بعد الفطام ومرحلة البداية والنمو السريع (120 إلى 350 كلغ).",
+      en: "Post-weaning calves and early intensive fattening stage (120 to 350 kg).",
     },
     m1Label: { fr: "Protéine Brute*", ar: "البروتين الخام*", en: "Crude Protein*" },
     m1Val: { fr: "16 à 17 %", ar: "16 إلى 17 %", en: "16 to 17%" },
@@ -926,21 +926,21 @@ export const PRODUCTS = [
     m2Val: { fr: "GMQ & Rendement", ar: "الوزن والمردودية", en: "ADG & Carcass" },
     specs: {
       fr: [
-        ["Filière cible", "Bovins à l’engraissement : Finition"],
+        ["Filière cible", "Bovins à l’engraissement : Finition (plus de 350 kg)"],
         ["Agrément sanitaire", "ONSSA n° ALP.53.25.17"],
         ["Protéines brutes (indicatif)", "13,5 % à 15 %"],
         ["Sécurité digestive", "Tampons ruminaux anti-acidose intégrés"],
         ["Conditionnement", "Sacs 50 kg AKSAM ou vrac départ Bir Jdid"],
       ],
       ar: [
-        ["الفئة المستهدفة", "عجول التسمين : مرحلة الإنهاء"],
+        ["الفئة المستهدفة", "عجول التسمين : مرحلة الإنهاء (أكثر من 350 كلغ)"],
         ["الاعتماد الصحي", "ONSSA رقم ALP.53.25.17"],
         ["البروتين الخام (استرشادي)", "13.5% إلى 15%"],
         ["السلامة الهضمية", "مضادات الحموضة لتأمين صحة الكرش"],
         ["التعبئة", "أكياس 50 كلغ أو سائب انطلاقاً من بئر جديد"],
       ],
       en: [
-        ["Target segment", "Beef cattle : Finishing stage"],
+        ["Target segment", "Beef cattle : Finishing stage (above 350 kg)"],
         ["Sanitary approval", "ONSSA ALP.53.25.17"],
         ["Crude protein (indicative)", "13.5% to 15%"],
         ["Digestive safety", "Integrated rumen buffering agents"],
