@@ -74,7 +74,14 @@ export const I18N = {
     "calc.lead": "Dimensionnez vos besoins mensuels ou saisonniers, puis transférez le récapitulatif au bureau commercial.",
     "calc.step1": "Type d’élevage ou profil acheteur",
     "calc.spBovi": "Bovins engraissement",
-    "calc.spBoviSub": "BOVI, 6,5 kg/j",
+    "calc.spBoviSub": "BOVI V1 ou V3, selon le poids",
+    "calc.stage": "Poids moyen des animaux",
+    "calc.stStarter": "Moins de 250 kg",
+    "calc.stStarterSub": "V1, 4 kg/j",
+    "calc.stGrower": "250 à 350 kg",
+    "calc.stGrowerSub": "V1, 6 kg/j",
+    "calc.stFinisher": "Plus de 350 kg",
+    "calc.stFinisherSub": "V3, 8 kg/j",
     "calc.spDairy": "Vaches laitières",
     "calc.spDairySub": "VLC GHANI, 7,5 kg/j",
     "calc.spSheep": "Ovins et Agneau Aïd",
@@ -313,9 +320,16 @@ export const I18N = {
     "calc.lead": "قدّر حجم استهلاكك الشهري أو الموسمي ثم أرسل الملخص مباشرة للفريق التجاري.",
     "calc.step1": "نوع القطيع أو صفة المشتري",
     "calc.spBovi": "عجول التسمين",
-    "calc.spBoviSub": "BOVI، 6.5 كلغ/يوم",
+    "calc.spBoviSub": "BOVI V1 أو V3 حسب الوزن",
+    "calc.stage": "متوسط وزن الحيوانات",
+    "calc.stStarter": "أقل من 250 كلغ",
+    "calc.stStarterSub": "4 كلغ/يوم، V1",
+    "calc.stGrower": "250 إلى 350 كلغ",
+    "calc.stGrowerSub": "6 كلغ/يوم، V1",
+    "calc.stFinisher": "أكثر من 350 كلغ",
+    "calc.stFinisherSub": "8 كلغ/يوم، V3",
     "calc.spDairy": "الأبقار الحلوب",
-    "calc.spDairySub": "VLC GHANI، 7.5 كلغ/يوم",
+    "calc.spDairySub": "7.5 كلغ/يوم، VLC GHANI",
     "calc.spSheep": "الأغنام وخروف العيد",
     "calc.spSheepSub": "الأغنام، 1.1 كلغ/يوم",
     "calc.spReseller": "موزع أو مستودع أعلاف",
@@ -552,7 +566,14 @@ export const I18N = {
     "calc.lead": "Size monthly or seasonal feed volume, then send the summary straight to the commercial desk.",
     "calc.step1": "Livestock type or buyer profile",
     "calc.spBovi": "Beef cattle fattening",
-    "calc.spBoviSub": "BOVI, 6.5 kg/day",
+    "calc.spBoviSub": "BOVI V1 or V3, by weight",
+    "calc.stage": "Average weight of the animals",
+    "calc.stStarter": "Under 250 kg",
+    "calc.stStarterSub": "V1, 4 kg/day",
+    "calc.stGrower": "250 to 350 kg",
+    "calc.stGrowerSub": "V1, 6 kg/day",
+    "calc.stFinisher": "Above 350 kg",
+    "calc.stFinisherSub": "V3, 8 kg/day",
     "calc.spDairy": "Dairy cows",
     "calc.spDairySub": "VLC GHANI, 7.5 kg/day",
     "calc.spSheep": "Sheep and Agneau Aïd",
@@ -1275,14 +1296,28 @@ export const PRODUCTS = [
 
 export const initialEstimate = {
   species: "bovi",
+  stage: "grower",
   count: 80,
   days: 30,
 };
 
 export const CALC_SPECIES = {
   bovi: {
-    kgPerDay: 6.5,
-    rec: { fr: "BOVI Croissance & Finition + AKSAMIX™", ar: "BOVI للتسمين + مكمل AKSAMIX™", en: "BOVI Grower & Finisher + AKSAMIX™" },
+    // Midpoints of the BOVI feeding guide ranges: 3-5, 5-7 and 7-9 kg per head daily.
+    stages: {
+      starter: {
+        kgPerDay: 4,
+        rec: { fr: "BOVI V1, moins de 250 kg + AKSAMIX™", ar: "BOVI V1، أقل من 250 كلغ + AKSAMIX™", en: "BOVI V1, under 250 kg + AKSAMIX™" },
+      },
+      grower: {
+        kgPerDay: 6,
+        rec: { fr: "BOVI V1, 250 à 350 kg + AKSAMIX™", ar: "BOVI V1، من 250 إلى 350 كلغ + AKSAMIX™", en: "BOVI V1, 250 to 350 kg + AKSAMIX™" },
+      },
+      finisher: {
+        kgPerDay: 8,
+        rec: { fr: "BOVI V3, plus de 350 kg + AKSAMIX™", ar: "BOVI V3، أكثر من 350 كلغ + AKSAMIX™", en: "BOVI V3, above 350 kg + AKSAMIX™" },
+      },
+    },
     selectVal: "Gamme BOVI (V1 / V3) : Bovins Engraissement",
     defaultCount: 80,
     sliderMax: 1000,
@@ -1310,11 +1345,16 @@ export const CALC_SPECIES = {
   },
 };
 
+export function calcProfile({ species, stage }) {
+  const cfg = CALC_SPECIES[species];
+  return cfg.stages ? { ...cfg, ...cfg.stages[stage] } : cfg;
+}
+
 // Calculate the entire order before rounding. A 50 kg sack is an equivalent,
 // not a packaging recommendation for the separate mineral supplements.
-export function estimateFeed({ species, count, days }, lang) {
+export function estimateFeed({ species, stage, count, days }, lang) {
   const t = key => I18N[lang][key];
-  const cfg = CALC_SPECIES[species];
+  const cfg = calcProfile({ species, stage });
   const totalKg = cfg.isWeeklySacks
     ? (count * 50 * days) / 7
     : (count * Math.round(cfg.kgPerDay * 1000) * days) / 1000;

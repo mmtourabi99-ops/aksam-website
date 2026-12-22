@@ -95,7 +95,7 @@ export function renderPage(page, lang, head) {
   const category = page.category || page.product?.cat;
   const species = page.path === "/distributeurs" ? "reseller" : page.path === "/genisses-holstein" ? "dairy"
     : ["bovi","dairy","sheep"].includes(category) ? category : "";
-  const estimate = home + (species ? params + "species=" + species : "") + "#calculateur";
+  const estimate = home + (species ? params + "species=" + species : "") + (page.path === "/bovi-v3" ? "&amp;stage=finisher" : "") + "#calculateur";
   const photo = picture(page, lang);
   const crumbs = breadcrumbs(page, lang);
   const mainAction = page.quote === "find-dealer" ? label("dealer") : page.quote === "holstein" ? t("opti.cta")

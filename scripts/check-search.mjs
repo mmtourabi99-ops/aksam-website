@@ -68,6 +68,7 @@ export async function checkSearch(base) {
       next.hash = "";
       next.searchParams.delete("quote");
       next.searchParams.delete("species");
+      next.searchParams.delete("stage");
       assert.ok(all.has(next.href), path + " links to unknown page " + next.href);
       targets.add(next.href);
     }

@@ -27,3 +27,19 @@ test("BOVI sheets and the feeding guide give the same V1/V3 switch weight and V3
     await expect(page.locator("#gammes")).toContainText(ration[lang]);
   }
 });
+
+test("beef estimates follow the feeding guide and the weight reaches the quote", async ({ page }) => {
+  await page.goto("/");
+  for (const [stage, tons] of [["starter", "9,6 T"], ["grower", "14,4 T"], ["finisher", "19,2 T"]]) {
+    await page.locator(`[data-stage="${stage}"]`).click();
+    await expect(page.locator("#calcTons")).toHaveText(tons);
+  }
+  await page.locator("#calcApplyBtn").click();
+  await expect(page.locator("#fMessage")).toHaveValue(/BOVI V3, plus de 350 kg/);
+  await expect(page.locator("#fTonnage")).toHaveValue(/^19,2 T/);
+  await page.locator('[data-species="dairy"]').click();
+  await expect(page.locator("#calcStage")).toBeHidden();
+  await page.goto("/bovi-v3?lang=en");
+  await page.locator(".guide-estimate").click();
+  await expect(page.locator('[data-stage="finisher"]')).toHaveAttribute("aria-pressed", "true");
+});

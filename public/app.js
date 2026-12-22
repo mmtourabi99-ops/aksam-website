@@ -1,4 +1,4 @@
-import { CALC_SPECIES, estimateFeed, initialEstimate, I18N, SPOTLIGHTS, PRODUCTS, languagePath, productCards } from "./catalog.js";
+import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIGHTS, PRODUCTS, languagePath, productCards } from "./catalog.js";
 
 /* ==========================================================================
    AKSAM (Alf Kessab Al Maghreb) : Trilingual Engine, Catalog, Gallery & B2B Tools
@@ -620,9 +620,12 @@ import { CALC_SPECIES, estimateFeed, initialEstimate, I18N, SPOTLIGHTS, PRODUCTS
   const calcError = document.getElementById("calcError");
   const speciesButtons = document.querySelectorAll("#calcSpeciesGrid .species-btn");
   const cycleButtons = document.querySelectorAll("#calcCycles .cycle-pill");
+  const calcStage = document.getElementById("calcStage");
+  const stageButtons = calcStage.querySelectorAll("[data-stage]");
 
   function updateCalculator() {
-    const cfg = CALC_SPECIES[calcState.species];
+    const cfg = calcProfile(calcState);
+    calcStage.hidden = !cfg.stages;
     const valid = calcNumber.validity.valid;
     calcNumber.setAttribute("aria-invalid", String(!valid));
     calcError.hidden = valid;
@@ -647,6 +650,15 @@ import { CALC_SPECIES, estimateFeed, initialEstimate, I18N, SPOTLIGHTS, PRODUCTS
       calcRange.max = String(cfg.sliderMax);
       calcRange.value = calcNumber.value = String(cfg.defaultCount);
       markSelection(speciesButtons, btn);
+      updateCalculator();
+    });
+  });
+
+  stageButtons.forEach((pill) => {
+    pill.setAttribute("aria-pressed", String(pill.dataset.stage === calcState.stage));
+    pill.addEventListener("click", () => {
+      calcState.stage = pill.dataset.stage;
+      markSelection(stageButtons, pill);
       updateCalculator();
     });
   });
@@ -727,7 +739,7 @@ import { CALC_SPECIES, estimateFeed, initialEstimate, I18N, SPOTLIGHTS, PRODUCTS
   }
 
   calcApplyBtn.addEventListener("click", () => {
-    const cfg = CALC_SPECIES[calcState.species];
+    const cfg = calcProfile(calcState);
     prefillQuoteForm(
       cfg.selectVal,
       () => t("ui.prefillPrefix") + localized(cfg.rec),
@@ -1123,6 +1135,8 @@ import { CALC_SPECIES, estimateFeed, initialEstimate, I18N, SPOTLIGHTS, PRODUCTS
   const species = entry.searchParams.get("species");
   if (entry.hash === "#calculateur" && Object.hasOwn(CALC_SPECIES, species)) {
     Array.from(speciesButtons).find((button) => button.dataset.species === species)?.click();
+    const stage = entry.searchParams.get("stage");
+    if (species === "bovi") Array.from(stageButtons).find((button) => button.dataset.stage === stage)?.click();
   }
   if (entry.hash === "#contact" && quote) {
     if (product) quoteProduct(product);
