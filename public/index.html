@@ -90,18 +90,18 @@
   </div>
 
   <main id="main">
-    <!-- Section 1: Monumental Full-Bleed Silos Hero -->
+    <!-- Section 1: Hero with the real Bir Jdid plant photo -->
     <section class="hero" id="accueil">
-      <div class="hero-bg" id="heroMedia" aria-hidden="true">
+      <div class="hero-stage">
+      <div class="hero-photo">
         <img
-          src="/images/hero-plant.webp"
-          alt="Unité industrielle et huit silos ventilés AKSAM à Bir Jdid, Maroc"
-          width="1344"
-          height="756"
+          src="/images/plant-bir-jdid.webp"
+          alt="Usine AKSAM de Bir Jdid : bâtiment vert, tour de manutention et huit silos"
+          width="1024"
+          height="640"
           fetchpriority="high"
         />
       </div>
-      <div class="hero-scrim" aria-hidden="true"></div>
 
       <div class="container hero-body">
         <div class="hero-copy">
@@ -122,6 +122,8 @@
             </a>
           </div>
         </div>
+      </div>
+
       </div>
 
       <div class="hero-rail">
@@ -172,7 +174,7 @@
 
         <article class="category-spotlight" id="categorySpotlight" data-reveal>
           <div class="spotlight-media">
-            <img id="spotlightImg" src="/images/bovi-cattle.webp" alt="Troupeau bovin nourri aux aliments composés AKSAM" width="1152" height="864" loading="lazy" />
+            <img id="spotlightImg" src="/images/gallery-siam-leaders.webp" alt="L’équipe AKSAM sur son stand au SIAM de Meknès" width="1024" height="768" loading="lazy" />
           </div>
           <div class="spotlight-body">
             <p class="spotlight-meta" id="spotlightTag">Ruminants et compléments minéraux</p>
@@ -236,15 +238,15 @@
           <figure class="quality-figure">
             <div class="quality-photo-frame">
               <img
-                src="/images/grain-lab.webp"
-                alt="Contrôle des matières premières et granulés par AKSAM Lab"
+                src="/images/gallery-siam-lab.webp"
+                alt="Quatre membres de l’équipe AKSAM devant les sacs AKSAMIX™"
                 loading="lazy"
-                width="1152"
-                height="864"
+                width="1024"
+                height="576"
               />
             </div>
             <figcaption class="quality-caption" data-i18n="quality.caption">
-              AKSAM Lab : analyses physico-chimiques et spectroscopie proche infrarouge (NIR) sur chaque lot.
+              L’équipe AKSAM au SIAM de Meknès, devant les compléments AKSAMIX™ et le panneau AKSAM Lab.
             </figcaption>
           </figure>
 
@@ -346,7 +348,7 @@
               <div class="species-grid" id="calcSpeciesGrid">
                 <button type="button" class="species-btn is-active" data-species="bovi">
                   <strong data-i18n="calc.spBovi">Bovins engraissement</strong>
-                  <span data-i18n="calc.spBoviSub">BOVI, 6,5 kg/j</span>
+                  <span data-i18n="calc.spBoviSub">BOVI V1 ou V3, selon le poids</span>
                 </button>
                 <button type="button" class="species-btn" data-species="dairy">
                   <strong data-i18n="calc.spDairy">Vaches laitières</strong>
@@ -360,6 +362,15 @@
                   <strong data-i18n="calc.spReseller">Revendeur ou dépôt</strong>
                   <span data-i18n="calc.spResellerSub">Sacs de 50 kg par semaine</span>
                 </button>
+              </div>
+            </fieldset>
+
+            <fieldset class="calc-group" id="calcStage">
+              <legend class="calc-group-label" data-i18n="calc.stage">Poids moyen des animaux</legend>
+              <div class="cycle-pills stage-pills">
+                <button type="button" class="cycle-pill" data-stage="starter"><strong data-i18n="calc.stStarter">Moins de 250 kg</strong> <span data-i18n="calc.stStarterSub">V1, 4 kg/j</span></button>
+                <button type="button" class="cycle-pill is-active" data-stage="grower"><strong data-i18n="calc.stGrower">250 à 350 kg</strong> <span data-i18n="calc.stGrowerSub">V1, 6 kg/j</span></button>
+                <button type="button" class="cycle-pill" data-stage="finisher"><strong data-i18n="calc.stFinisher">Plus de 350 kg</strong> <span data-i18n="calc.stFinisherSub">V3, 8 kg/j</span></button>
               </div>
             </fieldset>
 
@@ -389,18 +400,18 @@
           <div class="calc-output">
             <div class="calc-output-top">
               <p class="calc-result-label" data-i18n="calc.outKicker">Volume estimé départ usine</p>
-              <div class="calc-big-tonnage num" id="calcTons" aria-live="polite" aria-atomic="true">15,6 T</div>
-              <p class="calc-recommended" id="calcRecommended">Gamme conseillée : BOVI Croissance et Finition</p>
+              <div class="calc-big-tonnage num" id="calcTons" aria-live="polite" aria-atomic="true">14,4 T</div>
+              <p class="calc-recommended" id="calcRecommended">Gamme conseillée : BOVI V1, 250 à 350 kg + AKSAMIX™</p>
             </div>
 
             <dl class="calc-breakdown">
               <div>
                 <dt data-i18n="calc.sacksLabel">Équivalent en sacs de 50 kg</dt>
-                <dd class="num" id="calcSacks">312 sacs</dd>
+                <dd class="num" id="calcSacks">288 sacs</dd>
               </div>
               <div>
                 <dt data-i18n="calc.dailyLabel">Repère journalier</dt>
-                <dd class="num" id="calcDaily">520 kg / j</dd>
+                <dd class="num" id="calcDaily">480 kg / j</dd>
               </div>
             </dl>
 
@@ -429,17 +440,6 @@
         </div>
 
         <article class="opti-panel" data-reveal>
-          <div class="opti-media">
-            <img
-              src="/images/dairy-farm.webp"
-              alt="Génisses laitières Holstein de race pure sélectionnées par OPTI-BÉTAILS, Groupe AKSAM"
-              width="1152"
-              height="864"
-              loading="lazy"
-            />
-            <span class="opti-tag" data-i18n="opti.tag">Danemark · Holstein · Pedigree</span>
-          </div>
-
           <div class="opti-body">
             <dl class="opti-specs">
               <div class="opti-spec">
@@ -467,7 +467,7 @@
             </div>
 
             <div class="opti-actions">
-              <button type="button" class="btn btn--primary" id="optiQuoteBtn" data-i18n="opti.cta">Consulter les lots disponibles</button>
+              <button type="button" class="btn btn--primary" id="optiQuoteBtn" data-i18n="opti.cta">Demander les prochains arrivages</button>
               <button type="button" class="btn btn--quiet" id="optiDairyBtn" data-i18n="opti.dairyCta">Voir VLC GHANI &amp; V+Intaj</button>
             </div>
           </div>
@@ -500,14 +500,14 @@
 
           <dl class="trust-proofs">
             <div class="trust-proof">
-              <dt class="trust-proof-val num ltr-isolate">4,1 / 5</dt>
-              <dd class="trust-proof-title" data-i18n="plant.c1Title">Avis clients Google</dd>
-              <dd class="trust-proof-sub" data-i18n="plant.c1Sub">80 % de notes 4 et 5 étoiles saluant la qualité agro-alimentaire et la régularité des livraisons.</dd>
+              <dt class="trust-proof-val ltr-isolate">ONSSA</dt>
+              <dd class="trust-proof-title" data-i18n="plant.c1Title">Agrément sanitaire</dd>
+              <dd class="trust-proof-sub" data-i18n="plant.c1Sub">Usine de Bir Jdid agréée sous le n° ALP.53.25.17. Le numéro figure sur les fiches de nos aliments composés.</dd>
             </div>
             <div class="trust-proof">
               <dt class="trust-proof-val ltr-isolate">Coface</dt>
-              <dd class="trust-proof-title" data-i18n="plant.c2Title">Qualité et agrément ONSSA</dd>
-              <dd class="trust-proof-sub" data-i18n="plant.c2Sub">Coface Quality Label, agrément sanitaire ALP.53.25.17 et reportage TV national RTM.</dd>
+              <dd class="trust-proof-title" data-i18n="plant.c2Title">Quality Label</dd>
+              <dd class="trust-proof-sub" data-i18n="plant.c2Sub">Label obtenu auprès de Coface, et reportage diffusé sur la télévision nationale RTM.</dd>
             </div>
             <div class="trust-proof">
               <dt class="trust-proof-val" data-i18n="plant.c3Val">Stand E23</dt>
@@ -551,7 +551,6 @@
           <button type="button" class="filter-tab" data-gfilter="plant" aria-pressed="false" data-i18n="gfilter.plant">Usine et silos</button>
           <button type="button" class="filter-tab" data-gfilter="siam" aria-pressed="false" data-i18n="gfilter.siam">SIAM Meknès</button>
           <button type="button" class="filter-tab" data-gfilter="lab" aria-pressed="false" data-i18n="gfilter.lab">AKSAM Lab</button>
-          <button type="button" class="filter-tab" data-gfilter="farms" aria-pressed="false" data-i18n="gfilter.farms">Élevages</button>
         </div>
 
         <div class="gallery-grid" id="galleryGrid"></div>
@@ -893,7 +892,7 @@
   <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
     <div class="lightbox-frame">
       <div class="lightbox-stage">
-        <img id="lightboxImg" loading="lazy" src="/images/gallery-siam-lab.webp" width="1024" height="576" alt="Espace AKSAMIX™ CMV et analyses laboratoire" />
+        <img id="lightboxImg" loading="lazy" src="/images/gallery-siam-lab.webp" width="1024" height="576" alt="L’équipe AKSAM devant la gamme AKSAMIX™" />
         <button type="button" class="lightbox-btn lightbox-close" id="lightboxClose" aria-label="Fermer la galerie" data-i18n-label="ui.close">
           <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
             <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
@@ -916,7 +915,7 @@
           <h3 class="lightbox-title" id="lightboxTitle">Site industriel AKSAM</h3>
           <p class="lightbox-caption" id="lightboxCaption"></p>
         </div>
-        <span class="lightbox-counter num ltr-isolate" id="lightboxCounter">01 / 08</span>
+        <span class="lightbox-counter num ltr-isolate" id="lightboxCounter">01 / 05</span>
       </div>
     </div>
   </div>

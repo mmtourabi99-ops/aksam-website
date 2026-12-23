@@ -123,7 +123,7 @@ test("gallery navigation works with a keyboard in right-to-left mode", async ({ 
   await first.click();
   await expect(page.locator("#lightboxClose")).toBeFocused();
   await page.keyboard.press("ArrowLeft");
-  await expect(page.locator("#lightboxCounter")).toHaveText("02 / 08");
+  await expect(page.locator("#lightboxCounter")).toHaveText("02 / 05");
   await page.keyboard.press("Escape");
   await expect(first).toBeFocused();
 });

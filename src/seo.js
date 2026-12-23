@@ -1,5 +1,5 @@
 import homeMeta from "../public/head-meta.json";
-import { CALC_SPECIES, estimateFeed, initialEstimate, escapeHTML as esc, I18N, languages, languagePath, productCards, PRODUCTS, SPOTLIGHTS } from "../public/catalog.js";
+import { calcProfile, estimateFeed, initialEstimate, escapeHTML as esc, I18N, languages, languagePath, productCards, PRODUCTS, SPOTLIGHTS } from "../public/catalog.js";
 import { pages, picture, heading } from "./sections.js";
 import { renderPage, breadcrumbs } from "./pages.js";
 
@@ -69,7 +69,7 @@ function metadata(origin, page, lang) {
   const home = homeMeta[lang];
   const title = page ? heading(page, lang) + " | AKSAM" : home.title;
   const description = page ? page.lead[lang] : home.description;
-  const photo = picture(page || { image: "cereals" }, lang);
+  const photo = picture(page || { image: "plant" }, lang);
   const image = origin + (page ? photo.src : "/images/og-image.jpg");
   const shareTitle = esc(page ? title : home.ogTitle);
   const shareText = esc(page ? description : home.ogDescription);
@@ -131,7 +131,7 @@ async function homeResponse(request, env, origin, lang) {
   const defaults = {
     calcTons: values.tons, calcDaily: values.daily, calcSacks: values.sacks,
     calcCountHint: initialEstimate.count + " " + dictionary["ui.heads"],
-    calcRecommended: dictionary["ui.recPrefix"] + CALC_SPECIES[initialEstimate.species].rec[lang],
+    calcRecommended: dictionary["ui.recPrefix"] + calcProfile(initialEstimate).rec[lang],
   };
   for (const [id, value] of Object.entries(defaults)) {
     rewrite.on("#" + id, { element(el) { el.setInnerContent(value); } });
