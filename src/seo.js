@@ -1,5 +1,5 @@
 import homeMeta from "../public/head-meta.json";
-import { calcProfile, estimateFeed, initialEstimate, escapeHTML as esc, I18N, languages, languagePath, productCards, PRODUCTS, SPOTLIGHTS } from "../public/catalog.js";
+import { estimateFeed, initialEstimate, escapeHTML as esc, I18N, languages, languagePath, productCatalog, regionItems, stageButtons } from "../public/catalog.js";
 import { pages, picture, heading } from "./sections.js";
 import { renderPage, breadcrumbs } from "./pages.js";
 
@@ -78,6 +78,7 @@ function metadata(origin, page, lang) {
     return `<link rel="alternate" hreflang="${code}" href="${esc(href)}">`;
   });
   return `<title>${esc(title)}</title>
+  <link rel="preload" href="/fonts/alexandria-${lang === "ar" ? "arabic" : "latin"}.woff2" as="font" type="font/woff2" crossorigin>
   <meta name="description" content="${esc(description)}">
   <link rel="canonical" href="${esc(canonical)}">
   ${alternates.join("\n  ")}
@@ -101,7 +102,6 @@ async function homeResponse(request, env, origin, lang) {
   const asset = await env.ASSETS.fetch(new URL("/", request.url));
   if (!asset.ok) return asset;
   const dictionary = I18N[lang];
-  const spotlight = SPOTLIGHTS.all[lang];
   const rewrite = new HTMLRewriter()
     .on("html", { element(el) {
       el.setAttribute("lang", lang);
@@ -123,25 +123,19 @@ async function homeResponse(request, env, origin, lang) {
     .on('a[href^="https://wa.me/212661966072?text="]', { element(el) {
       el.setAttribute("href", "https://wa.me/212661966072?text=" + encodeURIComponent(dictionary["contact.waMessage"]));
     }})
-    .on("#productsGrid", { element(el) { el.setInnerContent(productCards(PRODUCTS, lang), html); } })
-    .on("#spotlightChips", { element(el) {
-      el.setInnerContent(spotlight.chips.map(text => `<span class="chip">${esc(text)}</span>`).join(""), html);
-    }});
+    .on("#productsGrid", { element(el) { el.setInnerContent(productCatalog(lang), html); } })
+    .on("#calcStages", { element(el) { el.setInnerContent(stageButtons(initialEstimate, lang), html); } })
+    .on("#regionList", { element(el) { el.setInnerContent(regionItems(lang), html); } });
   const values = estimateFeed(initialEstimate, lang);
   const defaults = {
     calcTons: values.tons, calcDaily: values.daily, calcSacks: values.sacks,
     calcCountHint: initialEstimate.count + " " + dictionary["ui.heads"],
-    calcRecommended: dictionary["ui.recPrefix"] + calcProfile(initialEstimate).rec[lang],
+    calcFeed: values.feed, calcBasis: values.basis, calcTip: values.note,
   };
   for (const [id, value] of Object.entries(defaults)) {
     rewrite.on("#" + id, { element(el) { el.setInnerContent(value); } });
   }
-  for (const key of ["tag","title","desc"]) {
-    rewrite.on("#spotlight" + key[0].toUpperCase() + key.slice(1), {
-      element(el) { el.setInnerContent(spotlight[key]); },
-    });
-  }
-  for (const [data, attr] of [["data-i18n-label","aria-label"], ["data-i18n-placeholder","placeholder"]]) {
+  for (const [data, attr] of [["data-i18n-label","aria-label"], ["data-i18n-placeholder","placeholder"], ["data-i18n-alt","alt"]]) {
     rewrite.on("[" + data + "]", { element(el) {
       const value = dictionary[el.getAttribute(data)];
       if (value) el.setAttribute(attr, value);

@@ -1,186 +1,15 @@
-import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIGHTS, PRODUCTS, languagePath, productCards } from "./catalog.js";
+import { CALC_SPECIES, FEEDING, estimateFeed, initialEstimate, I18N, PRODUCTS, languagePath, productCatalog, regionItems, stageButtons } from "./catalog.js";
 
 /* ==========================================================================
-   AKSAM (Alf Kessab Al Maghreb) : Trilingual Engine, Catalog, Gallery & B2B Tools
+   AKSAM (Alf Kessab Al Maghreb) : languages, catalogue, ration calculator and quote form
    ========================================================================== */
 
 (() => {
   document.documentElement.classList.add("js-ready");
 
   // ------------------------------------------------------------------------
-  // 3. Editorial Photo Gallery Data (real AKSAM photos only)
-  // ------------------------------------------------------------------------
-  const GALLERY = [
-    {
-      id: "g-siam-lab",
-      cat: "lab",
-      layout: "gallery-card--lead gallery-card--people",
-      ratioClass: "gallery-card--wide169 gallery-card--people",
-      width: 1024,
-      height: 576,
-      src: "/images/gallery-siam-lab.webp",
-      badge: { fr: "AKSAM Lab & CMV", ar: "مختبر AKSAM Lab", en: "AKSAM Lab & CMV" },
-      title: {
-        fr: "L’équipe AKSAM devant la gamme AKSAMIX™",
-        ar: "فريق أكسام أمام تشكيلة AKSAMIX™",
-        en: "The AKSAM team with the AKSAMIX™ range",
-      },
-      caption: {
-        fr: "Les 4 formules AKSAMIX™ CMV et le panneau AKSAM Lab sur notre stand au SIAM.",
-        ar: "تركيبات AKSAMIX™ الأربع ولوحة مختبر AKSAM Lab في رواقنا بمعرض SIAM.",
-        en: "All four AKSAMIX™ CMV formulas and the AKSAM Lab panel on our SIAM stand.",
-      },
-    },
-    {
-      id: "g-plant-siam",
-      cat: "plant",
-      layout: "gallery-card--side gallery-card--square",
-      ratioClass: "gallery-card--square",
-      width: 1024,
-      height: 1024,
-      src: "/images/gallery-plant-siam.webp",
-      badge: { fr: "Usine & SIAM", ar: "المصنع وSIAM", en: "Plant & SIAM" },
-      title: {
-        fr: "Unité Industrielle Bir Jdid & Gamme AKSAMIX™",
-        ar: "مصنع بئر جديد وتشكيلة مكملات AKSAMIX™",
-        en: "Bir Jdid Feed Mill & AKSAMIX™ CMV Range",
-      },
-      caption: {
-        fr: "Notre complexe de silos à Bir Jdid et les 4 compléments minéraux vitaminés AKSAMIX™ présentés au SIAM (Pôle Aliments, Stand E23).",
-        ar: "مركّب صوامع بئر جديد ومكملات AKSAMIX™ الفيتامينية المعروضة في الملتقى الدولي للفلاحة SIAM (قطب الأعلاف، جناح E23).",
-        en: "Our Bir Jdid silo facility alongside the 4 AKSAMIX™ vitamin-mineral supplements showcased at SIAM (Feed Pavilion, Booth E23).",
-      },
-    },
-    {
-      id: "g-siam-leaders",
-      cat: "siam",
-      layout: "gallery-card--people",
-      ratioClass: "gallery-card--people",
-      width: 1024,
-      height: 768,
-      src: "/images/gallery-siam-leaders.webp",
-      badge: { fr: "Direction & Équipe", ar: "الإدارة والفريق", en: "Leadership" },
-      title: {
-        fr: "Proximité Éleveurs : Votre réussite, Notre objectif",
-        ar: "روح الفريق : نجاحكم، هدفنا",
-        en: "Leadership & Field Team : Your Success, Our Objective",
-      },
-      caption: {
-        fr: "Notre force commerciale mobilisée sur le terrain et lors des rendez-vous agricoles majeurs du Royaume.",
-        ar: "تعبئة شاملة لإدارة وفريق أكسام لمواكبة الفلاحين والتعاونيات في كبرى المواعيد الفلاحية.",
-        en: "AKSAM leadership and regional sales specialists serving farms and agricultural cooperatives across Morocco.",
-      },
-    },
-    {
-      id: "g-siam-vlc",
-      cat: "siam",
-      layout: "gallery-card--people",
-      ratioClass: "gallery-card--wide169 gallery-card--people",
-      width: 1024,
-      height: 576,
-      src: "/images/gallery-siam-vlc.webp",
-      badge: { fr: "Conseil Terrain", ar: "مواكبة الكساب", en: "Field Advisory" },
-      title: {
-        fr: "VLC GHANI, V+Intaj & Agneau Aïd au SIAM",
-        ar: "لقاءات مع الكسابين حول VLC GHANI وخروف العيد",
-        en: "Breeder Consultations : VLC GHANI & Agneau Aïd",
-      },
-      caption: {
-        fr: "Échanges techniques directs avec les éleveurs autour des formules complètes VLC GHANI, V+Intaj et Agneau Aïd (ONSSA ALP.53.25.17).",
-        ar: "حوارات تقنية مباشرة مع الكسابين حول التركيبة الكاملة VLC GHANI، V+Intaj وخروف العيد.",
-        en: "Direct technical consultations with breeders featuring VLC GHANI, V+Intaj, and Agneau Aïd complete formulas.",
-      },
-    },
-    {
-      id: "g-siam-team",
-      cat: "siam",
-      layout: "gallery-card--square",
-      ratioClass: "gallery-card--square",
-      width: 1024,
-      height: 1024,
-      src: "/images/gallery-siam-team.webp",
-      badge: { fr: "SIAM Meknès", ar: "معرض SIAM مكناس", en: "SIAM Meknes" },
-      title: {
-        fr: "L’Équipe AKSAM au Salon International de l’Agriculture",
-        ar: "فريق أكسام بالملتقى الدولي للفلاحة بمكناس",
-        en: "The AKSAM Team at SIAM Meknes",
-      },
-      caption: {
-        fr: "Direction, ingénieurs et commerciaux réunis sur le stand AKSAM autour des gammes ovines, bovines et d’AKSAM Lab.",
-        ar: "الإدارة والمهندسون والفريق التجاري مجتمعون برواق أكسام حول تشكيلات الأغنام والأبقار ومختبر AKSAM Lab.",
-        en: "Management, nutritionists, and field sales representatives welcoming breeders at the AKSAM pavilion.",
-      },
-    },
-  ];
-
-  // ------------------------------------------------------------------------
-  // 3.5 Phase-by-Phase Feeding Programs Data
-  // ------------------------------------------------------------------------
-  const FEEDING_PROGRAMS = {
-    bovi: {
-      fr: [
-        { threshold: "120 à 250 kg", stage: "Démarrage et post-sevrage", feed: "BOVI Démarrage (V1)", ration: "3 à 5 kg par tête et jour", notes: "Granulé 4 mm, paille ou foin propre à volonté et AKSAMIX™ Bovins 40 kg." },
-        { threshold: "250 à 350 kg", stage: "Croissance squelettique", feed: "BOVI Croissance (V1)", ration: "5 à 7 kg par tête et jour", notes: "Transition douce pour la charpente musculaire, eau fraîche et bloc à lécher." },
-        { threshold: "Plus de 350 kg", stage: "Finition haute énergie", feed: "BOVI Finition (V3)", ration: "7 à 9 kg par tête et jour", notes: "Haute densité énergétique maïs et tampons anti-acidose pour le rendement carcasse." },
-      ],
-      ar: [
-        { threshold: "120 إلى 250 كلغ", stage: "البداية وما بعد الفطام", feed: "BOVI بداية (V1)", ration: "3 إلى 5 كلغ للرأس يومياً", notes: "حبيبات 4 ملم مع تبن أو فصة نظيفة ومكمل AKSAMIX™ لعجول التسمين 40 كلغ." },
-        { threshold: "250 إلى 350 كلغ", stage: "النمو وبناء الهيكل", feed: "BOVI نمو (V1)", ration: "5 إلى 7 كلغ للرأس يومياً", notes: "تدرج متوازن لتطوير الكتلة العضلية مع ماء نقي وحجر اللحس المعدني." },
-        { threshold: "أكثر من 350 كلغ", stage: "إنهاء التسمين الممتاز", feed: "BOVI إنهاء (V3)", ration: "7 إلى 9 كلغ للرأس يومياً", notes: "طاقة عالية بالذرة الصفراء ومنظمات الكرش لتحقيق أفضل مردودية في اللحم." },
-      ],
-      en: [
-        { threshold: "120 to 250 kg", stage: "Starter and post-weaning", feed: "BOVI Starter (V1)", ration: "3 to 5 kg per head daily", notes: "4 mm pellets, clean dry forage, and 40 kg AKSAMIX™ Beef CMV." },
-        { threshold: "250 to 350 kg", stage: "Frame and lean growth", feed: "BOVI Grower (V1)", ration: "5 to 7 kg per head daily", notes: "Smooth intake ramp for skeletal growth with constant fresh water and lick block." },
-        { threshold: "Above 350 kg", stage: "High-energy finishing", feed: "BOVI Finisher (V3)", ration: "7 to 9 kg per head daily", notes: "High corn-energy density and rumen buffers for top carcass yield and grade." },
-      ],
-    },
-    dairy: {
-      fr: [
-        { threshold: "Tarissement", stage: "Préparation vêlage", feed: "Ration tarie et AKSAMIX™ Lait", ration: "2 à 3 kg par vache et jour", notes: "Sécurise la mise bas, prépare la papille ruminale et prévient la fièvre de lait." },
-        { threshold: "Pic supérieur à 25 L/j", stage: "Début et pic de lactation", feed: "V+Intaj (V Plus Intaj)", ration: "7 à 10 kg par vache et jour", notes: "Protéines protégées, énergie concentrée et levures pour soutenir le pic sans amaigrissement." },
-        { threshold: "Persistance", stage: "Milieu et fin de lactation", feed: "VLC GHANI, formule complète", ration: "5 à 7 kg par vache et jour", notes: "Maintien durable des taux protéique et butyreux (« \u2067خدم وأنت مرتاح\u2069 ») et bloc minéral." },
-      ],
-      ar: [
-        { threshold: "فترة الجفاف", stage: "التحضير للولادة", feed: "عليقة متوازنة وAKSAMIX™ حلوب", ration: "2 إلى 3 كلغ للبقرة يومياً", notes: "تهيئة الكرش للولادة والوقاية من نقص الكالسيوم بعد الوضع." },
-        { threshold: "الذروة، أكثر من 25 لتر/يوم", stage: "بداية وذروة الإدرار", feed: "V+Intaj (V Plus Intaj)", ration: "7 إلى 10 كلغ للبقرة يومياً", notes: "بروتينات محمية وطاقة عالية وخمائر لدعم أعلى إنتاج حليب مع الحفاظ على وزن البقرة." },
-        { threshold: "الاستمرارية", stage: "منتصف ونهاية الإدرار", feed: "VLC GHANI، التركيبة الكاملة", ration: "5 إلى 7 كلغ للبقرة يومياً", notes: "استقرار كمية وجودة الحليب (« خدم وأنت مرتاح ») مع حجر اللحس المعدني." },
-      ],
-      en: [
-        { threshold: "Dry period", stage: "Close-up and calving prep", feed: "Transition ration and AKSAMIX™ Dairy", ration: "2 to 3 kg per cow daily", notes: "Primes rumen papillae for calving and supports mineral balance against milk fever." },
-        { threshold: "Peak above 25 L/day", stage: "Early and peak lactation", feed: "V+Intaj (V Plus Intaj)", ration: "7 to 10 kg per cow daily", notes: "Rumen-protected protein, dense energy, and yeast supporting peak yield and fertility." },
-        { threshold: "Persistence", stage: "Mid and late lactation", feed: "VLC GHANI, complete formula", ration: "5 to 7 kg per cow daily", notes: "Sustains milk solids and steady herd output alongside free-choice mineral lick blocks." },
-      ],
-    },
-    sheep: {
-      fr: [
-        { threshold: "15 à 25 kg", stage: "Transition et démarrage", feed: "Formule M1", ration: "0,4 à 0,7 kg par tête et jour", notes: "Introduction progressive sur 10 jours avec foin ou paille propre et eau tempérée." },
-        { threshold: "Plus de 25 kg", stage: "Engraissement et finition", feed: "Agneau Aïd (M2 / M3)", ration: "0,8 à 1,4 kg par tête et jour", notes: "Granulé appétent à équilibre minéral anti-calculs urinaires et AKSAMIX™ Ovins 40 kg." },
-        { threshold: "Reproduction", stage: "Brebis et chèvres", feed: "Gamme Brebis et Chèvre", ration: "0,6 à 1,2 kg par tête et jour", notes: "Soutient la gestation gémellaire, le colostrum et la production laitière." },
-      ],
-      ar: [
-        { threshold: "15 إلى 25 كلغ", stage: "التدرج وبداية التسمين", feed: "تركيبة M1", ration: "0.4 إلى 0.7 كلغ للرأس يومياً", notes: "تدرج غذائي على مدى 10 أيام مع التبن النظيف والماء الدائم." },
-        { threshold: "أكثر من 25 كلغ", stage: "التسمين والإنهاء", feed: "خروف العيد (M2 / M3)", ration: "0.8 إلى 1.4 كلغ للرأس يومياً", notes: "حبيبات عالية الاستساغة ومضبوطة للوقاية من الحصى البولية وAKSAMIX™ أغنام 40 كلغ." },
-        { threshold: "التوالد والحليب", stage: "النعاج والماعز", feed: "أعلاف النعاج والماعز", ration: "0.6 إلى 1.2 كلغ للرأس يومياً", notes: "دعم الحمل التوأمي، جودة اللّبأ وإدرار الحليب للنعاج والماعز." },
-      ],
-      en: [
-        { threshold: "15 to 25 kg", stage: "Transition and starter", feed: "Formula M1", ration: "0.4 to 0.7 kg per head daily", notes: "10-day gradual step-up paired with clean straw or hay and constant fresh water." },
-        { threshold: "Above 25 kg", stage: "Fattening and finishing", feed: "Agneau Aïd (M2 / M3)", ration: "0.8 to 1.4 kg per head daily", notes: "Palatable pellets with urinary mineral safety and 40 kg AKSAMIX™ Sheep CMV." },
-        { threshold: "Breeding", stage: "Ewes and goats", feed: "Ewe and goat line", ration: "0.6 to 1.2 kg per head daily", notes: "Supports late-gestation energy, strong lambs and kids, and steady dairy output." },
-      ],
-    },
-  };
-
-  // ------------------------------------------------------------------------
-  // 4. State
-  // ------------------------------------------------------------------------
   let currentLang = "fr";
-  let currentFilter = "all";
-  let currentProgram = "bovi";
-  let currentGalleryFilter = "all";
   let activeModalProduct = null;
-  let visibleGalleryItems = [...GALLERY];
-  let lightboxIndex = 0;
-
   const calcState = { ...initialEstimate };
 
   function t(key) {
@@ -195,7 +24,6 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
   // ------------------------------------------------------------------------
   // 5. Scroll Spy & Sticky B2B Order Bar
   // ------------------------------------------------------------------------
-  const siteHeader = document.getElementById("siteHeader");
   const desktopNav = document.getElementById("desktopNav");
   const navLinks = desktopNav ? Array.from(desktopNav.querySelectorAll(".nav-link")) : [];
   const stickyOrderBar = document.getElementById("stickyOrderBar");
@@ -223,34 +51,23 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
     updateScrollEffects();
   });
 
-  const trackedSections = ["accueil", "gammes", "calculateur", "optibetails", "usine", "galerie", "export"]
+  const trackedSections = ["accueil", "gammes", "calculateur", "manifeste", "usine", "distributeurs", "optibetails", "galerie", "export", "contact"]
     .map((id) => document.getElementById(id))
     .filter(Boolean);
 
   function updateScrollEffects() {
-    const sy = window.scrollY;
-    if (siteHeader) {
-      siteHeader.classList.toggle("is-scrolled", sy > 48);
-    }
-
-    let activeId = "accueil";
-    const probe = sy + window.innerHeight * 0.35;
+    const probe = window.scrollY + window.innerHeight * 0.35;
+    let activeId = "";
     for (const sec of trackedSections) {
       if (sec.offsetTop <= probe) activeId = sec.id;
     }
-    if (contactSection && contactSection.offsetTop <= probe) activeId = "contact";
-    const matchingLink = navLinks.find((l) => l.getAttribute("href") === `#${activeId}`);
-    if (matchingLink !== navLinks.find((link) => link.classList.contains("is-active"))) {
-      setActiveNav(matchingLink);
-    }
+    setActiveNav(navLinks.find((link) => link.getAttribute("href") === `#${activeId}`));
 
-    if (stickyOrderBar && heroSection && contactSection) {
-      const pastHero = sy > heroSection.offsetTop + heroSection.offsetHeight * 0.7;
-      const nearContact = sy + window.innerHeight >= contactSection.offsetTop + 120;
-      const show = pastHero && !nearContact;
-      stickyOrderBar.classList.toggle("is-visible", show);
-      stickyOrderBar.setAttribute("aria-hidden", String(!show));
-    }
+    const pastHero = window.scrollY > heroSection.offsetTop + heroSection.offsetHeight * 0.7;
+    const nearContact = window.scrollY + window.innerHeight >= contactSection.offsetTop + 120;
+    const show = pastHero && !nearContact;
+    stickyOrderBar.classList.toggle("is-visible", show);
+    stickyOrderBar.setAttribute("aria-hidden", String(!show));
   }
 
   window.addEventListener("scroll", updateScrollEffects, { passive: true });
@@ -310,103 +127,24 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
   });
 
   // ------------------------------------------------------------------------
-  // 9. Product Catalog Rendering & Category Filtering
+  // 9. Product Catalog
   // ------------------------------------------------------------------------
+  const regionList = document.getElementById("regionList");
   const productsGrid = document.getElementById("productsGrid");
-  const spotlightImg = document.getElementById("spotlightImg");
-  const spotlightTag = document.getElementById("spotlightTag");
-  const spotlightTitle = document.getElementById("spotlightTitle");
-  const spotlightDesc = document.getElementById("spotlightDesc");
-  const spotlightChips = document.getElementById("spotlightChips");
-
-  function renderSpotlight() {
-    const data = SPOTLIGHTS[currentFilter] || SPOTLIGHTS.all;
-    const copy = data[currentLang] || data.fr;
-    const spotlightEl = document.getElementById("categorySpotlight");
-    if (spotlightEl) spotlightEl.dataset.cat = currentFilter;
-    if (spotlightImg) {
-      spotlightImg.src = data.img;
-      spotlightImg.alt = localized(data.alt);
-    }
-    if (spotlightTag) spotlightTag.textContent = copy.tag;
-    if (spotlightTitle) spotlightTitle.textContent = copy.title;
-    if (spotlightDesc) spotlightDesc.textContent = copy.desc;
-    if (spotlightChips) {
-      spotlightChips.innerHTML = copy.chips.map((c) => `<span class="chip">${c}</span>`).join("");
-    }
-  }
-
-  function renderProducts() {
-    if (!productsGrid) return;
-    const list =
-      currentFilter === "all"
-        ? PRODUCTS
-        : PRODUCTS.filter((p) => p.cat === currentFilter);
-
-    productsGrid.innerHTML = productCards(list, currentLang);
-
-    productsGrid.querySelectorAll("[data-open-spec]").forEach((btn) => {
-      btn.addEventListener("click", () => openSpecModal(btn.dataset.openSpec));
-    });
-
-    productsGrid.querySelectorAll("[data-quote-product]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const prod = PRODUCTS.find((p) => p.id === btn.dataset.quoteProduct);
-        if (prod) quoteProduct(prod);
-      });
-    });
-  }
-
-  document.querySelectorAll("#productFilters .filter-tab").forEach((tab) => {
-    tab.addEventListener("click", () => {
-      currentFilter = tab.dataset.filter;
-      markSelection(document.querySelectorAll("#productFilters .filter-tab"), tab);
-      renderSpotlight();
-      renderProducts();
-    });
-  });
-
-  // ------------------------------------------------------------------------
-  // 9.5 Phase-by-Phase Feeding Programs Renderer
-  // ------------------------------------------------------------------------
-  const phasesGrid = document.getElementById("phasesGrid");
-
-  function renderPrograms() {
-    if (!phasesGrid) return;
-    const prog = FEEDING_PROGRAMS[currentProgram] || FEEDING_PROGRAMS.bovi;
-    const list = prog[currentLang] || prog.fr;
-    phasesGrid.innerHTML = list
-      .map(
-        (ph, idx) => `
-      <li class="phase-item">
-        <div>
-          <span class="phase-step num" aria-hidden="true">0${idx + 1}</span>
-          <p class="phase-threshold num">${ph.threshold}</p>
-          <h4 class="phase-stage">${ph.stage}</h4>
-          <span class="phase-feed">${ph.feed}</span>
-          <div class="phase-ration num">${ph.ration}</div>
-        </div>
-        <p class="phase-notes">${ph.notes}</p>
-      </li>`
-      )
-      .join("");
-  }
-
-  document.querySelectorAll("#programTabs .prog-tab").forEach((tab) => {
-    tab.addEventListener("click", () => {
-      currentProgram = tab.dataset.prog;
-      markSelection(document.querySelectorAll("#programTabs .prog-tab"), tab);
-      renderPrograms();
-    });
+  productsGrid.addEventListener("click", (event) => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    if (button.dataset.openSpec) openSpecModal(button.dataset.openSpec);
+    else quoteProduct(PRODUCTS.find((p) => p.id === button.dataset.quoteProduct));
   });
 
   const programQuoteBtn = document.getElementById("programQuoteBtn");
   if (programQuoteBtn) {
     programQuoteBtn.addEventListener("click", () => {
-      const program = currentProgram;
+      const program = FEEDING[calcState.species] ? "filter." + calcState.species : "form.reseller";
       prefillQuoteForm(
         "Visite Technique sur Ferme : AKSAM Lab",
-        () => t("prog.cta") + " · " + t("filter." + program),
+        () => t("prog.cta") + " · " + t(program),
         "Éleveur / Exploitation agricole"
       );
     });
@@ -436,105 +174,6 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
   }
 
   // ------------------------------------------------------------------------
-  // 10. Editorial Photo Gallery & Lightbox
-  // ------------------------------------------------------------------------
-  const galleryGrid = document.getElementById("galleryGrid");
-  const lightboxModal = document.getElementById("lightboxModal");
-  const lightboxImg = document.getElementById("lightboxImg");
-  const lightboxTitle = document.getElementById("lightboxTitle");
-  const lightboxCaption = document.getElementById("lightboxCaption");
-  const lightboxCounter = document.getElementById("lightboxCounter");
-  const lightboxClose = document.getElementById("lightboxClose");
-  const lightboxPrev = document.getElementById("lightboxPrev");
-  const lightboxNext = document.getElementById("lightboxNext");
-
-  function renderGallery() {
-    if (!galleryGrid) return;
-    visibleGalleryItems =
-      currentGalleryFilter === "all"
-        ? [...GALLERY]
-        : GALLERY.filter((item) => item.cat === currentGalleryFilter);
-
-    galleryGrid.innerHTML = visibleGalleryItems
-      .map((item, idx) => {
-        const spanClass = currentGalleryFilter === "all"
-          ? item.layout
-          : `gallery-card--filtered ${item.ratioClass || ""}`.trim();
-        return `
-      <button type="button" class="gallery-card ${spanClass}" data-gallery-idx="${idx}" aria-label="${localized(item.title)}">
-        <span class="gallery-card-frame">
-          <img src="${item.src}" alt="${localized(item.title)}" width="${item.width || 1200}" height="${item.height || 900}" loading="lazy" />
-        </span>
-        <span class="gallery-card-meta">
-          <span class="gallery-card-title">${localized(item.title)}</span>
-          <span class="gallery-card-sub">${localized(item.caption)}</span>
-        </span>
-      </button>`;
-      })
-      .join("");
-
-    galleryGrid.querySelectorAll("[data-gallery-idx]").forEach((card) => {
-      card.addEventListener("click", () => {
-        openLightbox(Number(card.dataset.galleryIdx) || 0);
-      });
-    });
-  }
-
-  function updateLightboxView() {
-    const item = visibleGalleryItems[lightboxIndex];
-    if (!item) return;
-    if (lightboxImg) {
-      lightboxImg.src = item.src;
-      lightboxImg.alt = localized(item.title);
-    }
-    if (lightboxTitle) lightboxTitle.textContent = localized(item.title);
-    if (lightboxCaption) lightboxCaption.textContent = localized(item.caption);
-    if (lightboxCounter) {
-      const cur = String(lightboxIndex + 1).padStart(2, "0");
-      const tot = String(visibleGalleryItems.length).padStart(2, "0");
-      lightboxCounter.textContent = `${cur} / ${tot}`;
-    }
-  }
-
-  function openLightbox(index) {
-    if (!lightboxModal || !visibleGalleryItems.length) return;
-    lightboxIndex = (index + visibleGalleryItems.length) % visibleGalleryItems.length;
-    updateLightboxView();
-    lightboxModal.querySelector(".lightbox-frame").scrollTop = 0;
-    showOverlay(lightboxModal, lightboxClose);
-    document.body.classList.add("modal-open");
-  }
-
-  function closeLightbox() {
-    if (!lightboxModal) return;
-    hideOverlay(lightboxModal);
-    document.body.classList.remove("modal-open");
-  }
-
-  function stepLightbox(delta) {
-    if (!visibleGalleryItems.length) return;
-    lightboxIndex = (lightboxIndex + delta + visibleGalleryItems.length) % visibleGalleryItems.length;
-    updateLightboxView();
-  }
-
-  if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
-  if (lightboxPrev) lightboxPrev.addEventListener("click", () => stepLightbox(-1));
-  if (lightboxNext) lightboxNext.addEventListener("click", () => stepLightbox(1));
-  if (lightboxModal) {
-    lightboxModal.addEventListener("click", (e) => {
-      if (e.target === lightboxModal) closeLightbox();
-    });
-  }
-
-  document.querySelectorAll("#galleryFilters .filter-tab").forEach((tab) => {
-    tab.addEventListener("click", () => {
-      currentGalleryFilter = tab.dataset.gfilter;
-      markSelection(document.querySelectorAll("#galleryFilters .filter-tab"), tab);
-      renderGallery();
-    });
-  });
-
-  // ------------------------------------------------------------------------
   // 11. Technical Datasheet Modal
   // ------------------------------------------------------------------------
   const specModal = document.getElementById("specModal");
@@ -551,9 +190,9 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
     const prod = PRODUCTS.find((p) => p.id === productId);
     if (!prod || !specModal) return;
     activeModalProduct = prod;
+    specModal.dataset.cat = prod.cat;
     if (modalCode) {
       modalCode.textContent = localized(prod.code);
-      modalCode.className = `product-code ${prod.badgeStyle || ""}`;
     }
     if (modalTitle) modalTitle.textContent = localized(prod.name);
     if (modalTarget) modalTarget.textContent = localized(prod.target);
@@ -595,12 +234,7 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       closeSpecModal();
-      closeLightbox();
       closeMobileDrawer();
-    } else if (lightboxModal && lightboxModal.classList.contains("is-open")) {
-      const forward = currentLang === "ar" ? -1 : 1;
-      if (e.key === "ArrowLeft") stepLightbox(-forward);
-      if (e.key === "ArrowRight") stepLightbox(forward);
     }
   });
 
@@ -614,18 +248,32 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
   const calcTons = document.getElementById("calcTons");
   const calcSacks = document.getElementById("calcSacks");
   const calcDaily = document.getElementById("calcDaily");
-  const calcRecommended = document.getElementById("calcRecommended");
+  const calcFeed = document.getElementById("calcFeed");
+  const calcBasis = document.getElementById("calcBasis");
+  const calcTip = document.getElementById("calcTip");
+  const calcWa = document.getElementById("calcWa");
   const calcApplyBtn = document.getElementById("calcApplyBtn");
 
   const calcError = document.getElementById("calcError");
   const speciesButtons = document.querySelectorAll("#calcSpeciesGrid .species-btn");
   const cycleButtons = document.querySelectorAll("#calcCycles .cycle-pill");
   const calcStage = document.getElementById("calcStage");
-  const stageButtons = calcStage.querySelectorAll("[data-stage]");
+  const calcStages = document.getElementById("calcStages");
+
+  // Read when a quote is drafted and again if the buyer switches language.
+  const orderLine = (state) => t("ui.prefillPrefix") + estimateFeed(state, currentLang).feed;
+  const volumeLine = (state) => {
+    const { tons, sacks } = estimateFeed(state, currentLang);
+    return `${tons} (${sacks}) · ${state.days} ${t("ui.daysUnit")}`;
+  };
+
+  function renderStages() {
+    calcStages.innerHTML = stageButtons(calcState, currentLang);
+    calcStage.hidden = !FEEDING[calcState.species];
+  }
 
   function updateCalculator() {
-    const cfg = calcProfile(calcState);
-    calcStage.hidden = !cfg.stages;
+    const cfg = CALC_SPECIES[calcState.species];
     const valid = calcNumber.validity.valid;
     calcNumber.setAttribute("aria-invalid", String(!valid));
     calcError.hidden = valid;
@@ -633,34 +281,40 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
     calcCountLabel.textContent = t(cfg.isWeeklySacks ? "calc.step2Reseller" : "calc.step2");
     const unit = t(cfg.isWeeklySacks ? "ui.sacksPerWeek" : "ui.heads");
     calcCountHint.textContent = valid ? `${calcState.count} ${unit}` : "";
-    const estimate = valid ? estimateFeed(calcState, currentLang) : null;
-    calcTons.textContent = estimate?.tons || "—";
-    calcSacks.textContent = estimate?.sacks || "—";
-    calcDaily.textContent = estimate?.daily || "—";
-    calcRecommended.textContent = valid ? t("ui.recPrefix") + localized(cfg.rec) : "";
+    const estimate = estimateFeed(calcState, currentLang);
+    calcTip.textContent = estimate.note;
+    calcFeed.textContent = estimate.feed;
+    calcBasis.textContent = estimate.basis;
+    calcTons.textContent = valid ? estimate.tons : "—";
+    calcSacks.textContent = valid ? estimate.sacks : "—";
+    calcDaily.textContent = valid ? estimate.daily : "—";
+    calcWa.hidden = !valid;
+    calcWa.href = "https://wa.me/212661966072?text=" + encodeURIComponent(
+      [t("contact.waMessage"), estimate.feed, `${calcState.count} ${unit}`, volumeLine(calcState)].join("\n")
+    );
   }
 
   speciesButtons.forEach((btn) => {
-    btn.setAttribute("aria-pressed", String(btn.dataset.species === calcState.species));
     btn.addEventListener("click", () => {
       if (calcState.species === btn.dataset.species) return;
       calcState.species = btn.dataset.species;
       const cfg = CALC_SPECIES[calcState.species];
+      calcState.stage = cfg.defaultStage;
       calcState.count = cfg.defaultCount;
       calcRange.max = String(cfg.sliderMax);
       calcRange.value = calcNumber.value = String(cfg.defaultCount);
       markSelection(speciesButtons, btn);
+      renderStages();
       updateCalculator();
     });
   });
 
-  stageButtons.forEach((pill) => {
-    pill.setAttribute("aria-pressed", String(pill.dataset.stage === calcState.stage));
-    pill.addEventListener("click", () => {
-      calcState.stage = pill.dataset.stage;
-      markSelection(stageButtons, pill);
-      updateCalculator();
-    });
+  calcStages.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-stage]");
+    if (!button) return;
+    calcState.stage = button.dataset.stage;
+    markSelection(calcStages.querySelectorAll("[data-stage]"), button);
+    updateCalculator();
   });
 
   calcRange.addEventListener("input", () => {
@@ -714,8 +368,7 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
     }
     draft.volume = "";
     if (draft.estimate && !fTonnage.value) {
-      const { tons, sacks } = estimateFeed(draft.estimate, currentLang);
-      draft.volume = `${tons} (${sacks}) · ${draft.estimate.days} ${t("ui.daysUnit")}`;
+      draft.volume = volumeLine(draft.estimate);
       fTonnage.value = draft.volume;
     }
     if (draft.role) fRole.value = draft.role;
@@ -739,12 +392,13 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
   }
 
   calcApplyBtn.addEventListener("click", () => {
-    const cfg = calcProfile(calcState);
+    const cfg = CALC_SPECIES[calcState.species];
+    const estimate = { ...calcState };
     prefillQuoteForm(
       cfg.selectVal,
-      () => t("ui.prefillPrefix") + localized(cfg.rec),
+      () => orderLine(estimate),
       cfg.isWeeklySacks ? "Revendeur / Distributeur" : "Éleveur / Exploitation agricole",
-      { ...calcState }
+      estimate
     );
   });
 
@@ -756,16 +410,6 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
         () => t("form.optiDetail"),
         "Éleveur / Exploitation agricole"
       );
-    });
-  }
-
-  const optiDairyBtn = document.getElementById("optiDairyBtn");
-  if (optiDairyBtn) {
-    optiDairyBtn.addEventListener("click", () => {
-      const dairyTab = document.querySelector('#productFilters .filter-tab[data-filter="dairy"]');
-      if (dairyTab) dairyTab.click();
-      const gammesSec = document.getElementById("gammes");
-      if (gammesSec) gammesSec.scrollIntoView();
     });
   }
 
@@ -791,16 +435,10 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
     });
   }
 
-  const labVisitCtaBtn = document.getElementById("labVisitCtaBtn");
-  if (labVisitCtaBtn) {
-    labVisitCtaBtn.addEventListener("click", () => {
-      prefillQuoteForm(
-        "Visite Technique sur Ferme : AKSAM Lab",
-        () => t("form.prod5"),
-        "Éleveur / Exploitation agricole"
-      );
-    });
-  }
+  const findDealerBtn = document.getElementById("findDealerBtn");
+  findDealerBtn.addEventListener("click", () => {
+    prefillQuoteForm("", () => t("form.findDealer"));
+  });
 
   // ------------------------------------------------------------------------
   // 13. B2B Inquiry Form Submission (Cloudflare Worker /api/inquiry)
@@ -1061,10 +699,11 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
     document.querySelectorAll("[data-i18n-label]").forEach((el) => {
       el.setAttribute("aria-label", t(el.dataset.i18nLabel));
     });
-    document.querySelectorAll(".drawer-phone[href^='https://wa.me/'], .contact-whatsapp").forEach((el) => {
-      const url = new URL(el.href);
-      url.searchParams.set("text", t("contact.waMessage"));
-      el.href = url.href;
+    document.querySelectorAll('a[href^="https://wa.me/212661966072?text="]:not(#calcWa)').forEach((el) => {
+      el.href = "https://wa.me/212661966072?text=" + encodeURIComponent(t("contact.waMessage"));
+    });
+    document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+      el.alt = t(el.dataset.i18nAlt);
     });
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -1079,10 +718,9 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
       if (translated) el.setAttribute("placeholder", translated);
     });
 
-    renderSpotlight();
-    renderProducts();
-    renderPrograms();
-    renderGallery();
+    productsGrid.innerHTML = productCatalog(currentLang);
+    regionList.innerHTML = regionItems(currentLang);
+    renderStages();
     updateCalculator();
     if (quoteDraft) {
       const editedNote = quoteDraft.note && fMessage.value !== quoteDraft.note
@@ -1091,9 +729,6 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
       renderQuoteDraft({ ...quoteDraft });
     }
     updateScrollEffects();
-    if (lightboxModal && lightboxModal.classList.contains("is-open")) {
-      updateLightboxView();
-    }
   }
 
   document.querySelectorAll(".lang-btn").forEach((btn) => {
@@ -1104,25 +739,6 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
       syncLanguageUrl(currentLang);
     });
   });
-
-  // Scroll-triggered editorial reveals (graceful fallback if unsupported)
-  const revealNodes = document.querySelectorAll("[data-reveal]");
-  if ("IntersectionObserver" in window && revealNodes.length) {
-    const revealObs = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-revealed");
-            revealObs.unobserve(entry.target);
-          }
-        });
-      },
-      { rootMargin: "0px 0px -48px 0px", threshold: 0.05 }
-    );
-    revealNodes.forEach((el) => revealObs.observe(el));
-  } else {
-    revealNodes.forEach((el) => el.classList.add("is-revealed"));
-  }
 
   // Initial mount: honour ?lang=ar|en so a shared link opens in the sender's language.
   const requestedLang = new URLSearchParams(window.location.search).get("lang");
@@ -1136,7 +752,7 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
   if (entry.hash === "#calculateur" && Object.hasOwn(CALC_SPECIES, species)) {
     Array.from(speciesButtons).find((button) => button.dataset.species === species)?.click();
     const stage = entry.searchParams.get("stage");
-    if (species === "bovi") Array.from(stageButtons).find((button) => button.dataset.stage === stage)?.click();
+    Array.from(calcStages.children).find((button) => button.dataset.stage === stage)?.click();
   }
   if (entry.hash === "#contact" && quote) {
     if (product) quoteProduct(product);
@@ -1144,8 +760,8 @@ import { CALC_SPECIES, calcProfile, estimateFeed, initialEstimate, I18N, SPOTLIG
     else if (quote === "holstein") optiQuoteBtn.click();
     else if (quote === "distributor") distributorCtaBtn.click();
     else if (quote === "export") exportCtaBtn.click();
-    else if (quote === "lab") labVisitCtaBtn.click();
-    else if (quote === "find-dealer") prefillQuoteForm("", () => t("form.findDealer"));
+    else if (quote === "lab") labServicesCta.click();
+    else if (quote === "find-dealer") findDealerBtn.click();
   }
   requestAnimationFrame(updateScrollEffects);
 })();

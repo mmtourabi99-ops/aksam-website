@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Plaquette institutionnelle et export : AKSAM (Alf Kessab Al Maghreb)</title>
   <meta name="description" content="Plaquette corporate et dossier export officiel d’AKSAM (Alf Kessab Al Maghreb S.A.R.L.) : aliments composés, compléments AKSAMIX™, AKSAM Lab et négoce céréales à Bir Jdid, Maroc." />
-  <meta name="theme-color" content="#FAF9F5" />
+  <meta name="theme-color" content="#ffffff" />
   <link rel="canonical" href="/plaquette" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="AKSAM, Alf Kessab Al Maghreb" />
@@ -20,37 +20,35 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/fonts.css" />
   <style>
-/* AKSAM /plaquette — unified organic agro-industrial brand system */
+/* AKSAM /plaquette: same colours and typeface as site.css (see design.md) */
 :root {
-  --ivory: #faf9f5;
-  --stone: #f1efe8;
+  --ivory: #ffffff;
+  --stone: #edf2ee;
   --white: #ffffff;
-  --ink: #112218;
-  --ink-2: #34453b;
-  --muted: #58695f;
+  --ink: #10231a;
+  --ink-2: #45564c;
+  --muted: #45564c;
   --rule: rgba(17, 34, 24, 0.13);
   --rule-strong: rgba(17, 34, 24, 0.28);
 
-  --forest-900: #0e2c1b;
-  --forest-700: #156936;
-  --forest-600: #10522a;
+  --forest-900: #0b3d27;
+  --forest-700: #14783f;
+  --forest-600: #0b3d27;
   --forest-soft: #e6f0e8;
-  --earth-700: #855324;
-  --grad-brand: linear-gradient(110deg, #13592f 0%, #5c752f 52%, #7d4b1e 100%);
+  --earth-700: #45564c;
+  --grad-brand: #14783f;
 
-  --c-bovi: #a8322a;
-  --c-dairy: #1d5d8f;
-  --c-sheep: #c46d1a;
-  --c-cmv: #156936;
-  --c-grain: #855324;
+  --c-bovi: #b52b25;
+  --c-dairy: #1b5fa6;
+  --c-sheep: #b4590c;
+  --c-cmv: #14783f;
+  --c-grain: #75591f;
 
-  --focus: #156936;
-  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
-  --font-sans: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --focus: #14783f;
+  --font-display: "Alexandria", system-ui, sans-serif;
+  --font-sans: "Alexandria", system-ui, -apple-system, "Segoe UI", sans-serif;
   --radius: 3px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -81,7 +79,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   position: sticky;
   top: 0;
   z-index: 300;
-  background: rgba(250, 249, 245, 0.96);
+  background: #fff;
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--rule);
 }
@@ -136,7 +134,6 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   color: var(--ink-2);
   font-size: 0.82rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
   white-space: nowrap;
 }
 .lang-group .t-btn + .t-btn { border-inline-start: 1px solid var(--rule-strong); }
@@ -150,9 +147,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   border-radius: var(--radius);
   background: var(--forest-700);
   color: #fff;
-  text-transform: uppercase;
   font-size: 0.78rem;
-  letter-spacing: 0.08em;
   transition: background-color 180ms var(--ease), border-color 180ms var(--ease);
 }
 @media (hover: hover) {
@@ -203,14 +198,11 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   font-weight: 700;
   font-size: 2rem;
   line-height: 0.95;
-  letter-spacing: 0.06em;
   color: var(--forest-700);
 }
 .doc-submark {
   font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: var(--earth-700);
 }
 .doc-meta { text-align: end; font-size: 0.84rem; color: var(--muted); line-height: 1.55; }
@@ -218,8 +210,6 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   display: block;
   font-size: 0.74rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--earth-700);
   margin-bottom: 3px;
 }
@@ -237,7 +227,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   font-weight: 700;
   letter-spacing: -0.015em;
   line-height: 1.02;
-  font-size: clamp(2.1rem, 2.6vw + 1rem, 3.1rem);
+  font-size: clamp(1.8rem, 2vw + 1rem, 2.5rem);
   color: var(--ink);
   margin-bottom: 14px;
 }
@@ -245,8 +235,6 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 .doc-slogan {
   font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--earth-700);
 }
 .doc-photo {
@@ -276,8 +264,8 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 .kpi-item dt {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 1.6rem;
-  line-height: 1.05;
+  font-size: 1.2rem;
+  line-height: 1.2;
   color: var(--forest-700);
   margin-bottom: 4px;
 }
@@ -288,7 +276,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   font-family: var(--font-display);
   font-weight: 700;
   line-height: 1.08;
-  font-size: clamp(1.65rem, 1.4vw + 1rem, 2.15rem);
+  font-size: clamp(1.35rem, 1vw + 1rem, 1.7rem);
   color: var(--ink);
   margin-bottom: 20px;
 }
@@ -306,7 +294,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 .info-col h3 {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 1.32rem;
+  font-size: 1.08rem;
   color: var(--ink);
   margin-bottom: 10px;
 }
@@ -333,8 +321,6 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   border-bottom: 1px solid var(--rule-strong);
   font-size: 0.74rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--muted);
   white-space: nowrap;
 }
@@ -352,11 +338,10 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 .sku-name {
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 1.15rem;
+  font-size: 0.95rem;
   font-variant-numeric: lining-nums;
   font-feature-settings: "lnum" 1;
   color: var(--ink);
-  white-space: nowrap;
 }
 
 .footer-strip {
@@ -408,11 +393,15 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   body { background: var(--white); }
   .doc-toolbar { display: none !important; }
   .sheets-wrap { margin: 0; padding: 0; max-width: none; gap: 0; }
-  .sheet { border: 0; padding: 18px 8px; page-break-after: always; }
+  .sheet { border: 0; padding: 18px 8px; page-break-after: always; font-size: 0.86rem; }
+  .doc-hero, .kpi-strip, .two-col { margin-bottom: 18px; }
+  .info-col ul, .prod-table { font-size: 0.8rem; }
   .sheet--first { padding-top: 22px; }
   .sheet--second { border-top: 3px solid var(--forest-900); }
-  .prod-table { margin-bottom: 24px; }
-  .prod-table th, .prod-table td { padding: 8px 10px; }
+  .prod-table { margin-bottom: 18px; }
+  .block-title { margin-bottom: 12px; font-size: 1.3rem; }
+  .prod-table th, .prod-table td { padding: 5px 8px; }
+  .prod-table tbody tr { break-inside: avoid; }
   .sheet:last-child { page-break-after: auto; }
 }
   </style>
@@ -439,9 +428,9 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
     <article class="sheet sheet--first">
       <header class="doc-head">
         <div class="doc-brand">
-          <img src="/images/aksam-emblem.png" alt="" class="doc-emblem" width="40" height="42" />
+          <img src="/images/emblem.webp" alt="" class="doc-emblem" width="40" height="42" />
           <div class="doc-brand-text">
-            <span class="doc-wordmark">AKSAM</span>
+            <img src="/images/wordmark-green.webp" alt="AKSAM" width="138" height="32" />
             <span class="doc-submark">Alf Kessab Al Maghreb</span>
           </div>
         </div>
@@ -506,7 +495,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 
       <footer class="footer-strip">
         <span>AKSAM, Alf Kessab Al Maghreb S.A.R.L.</span>
-        <span class="num">Km 5,3 RP 3475, Laghdira, Bir Jdid · +212 661 96 60 72</span>
+        <span class="num">Km 5,3 RP 3475, Laghdira, Bir Jdid, +212 661 96 60 72</span>
       </footer>
     </article>
 
