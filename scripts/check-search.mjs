@@ -46,6 +46,10 @@ export async function checkSearch(base) {
     const image = markup.match(/<meta property="og:image" content="([^"]+)"/)?.[1];
     assert.ok(image?.startsWith(origin + "/images/"), path + " share image");
     images.add(image.slice(origin.length));
+    if (["/", "/contact", "/plaquette"].includes(pathname)) {
+      const body = markup.split(/<body\b[^>]*>/)[1].replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "");
+      assert.match(body, lang === "ar" ? /الطريق الإقليمية 3475/ : /RP 3475\b/, path + " factory address");
+    }
     if (pathname === "/plaquette") return;
     assert.ok(markup.includes(`<html lang="${lang}" dir="${lang === "ar" ? "rtl" : "ltr"}"`), path + " language");
     for (const code of ["fr", "ar", "en", "x-default"]) {
@@ -57,7 +61,8 @@ export async function checkSearch(base) {
     assert.ok(raw, path + " missing schema");
     const graph = JSON.parse(raw)["@graph"];
     assert.ok(graph.some(node => node.url === url && node.inLanguage === lang), path + " schema language");
-    assert.ok(graph.some(node => node["@type"] === "LocalBusiness"), path + " business information");
+    const business = graph.find(node => node["@type"] === "LocalBusiness");
+    assert.equal(business?.address?.streetAddress, "Km 5,3 RP 3475, Laghdira", path + " business address");
     if (pathname !== "/") {
       const crumbs = graph.find(node => node["@type"] === "BreadcrumbList");
       assert.equal(crumbs?.itemListElement.at(-1).item, url, path + " breadcrumbs");

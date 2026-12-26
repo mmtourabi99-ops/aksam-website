@@ -45,7 +45,7 @@ French uses the bare path. Arabic uses `?lang=ar` and English uses `?lang=en`. T
 
 ### Connecting the company domain
 
-1. Confirm the preferred hostname, current website URLs, DNS provider and factory address with AKSAM. Record the current DNS configuration, especially mail and verification records.
+1. Confirm the preferred hostname, current website URLs and DNS provider with AKSAM. Record the current DNS configuration, especially mail and verification records. Use the confirmed factory address of Km 5,3 RP 3475, Laghdira, 24150 Bir Jdid, Maroc.
 2. Connect the hostname to the existing Worker and check HTTPS before redirecting any traffic. Set `SITE_ORIGIN` in `wrangler.jsonc` to the preferred HTTPS origin, then deploy. Leave the existing D1 binding and secrets in place.
 3. Redirect alternate site hostnames permanently to the preferred host, preserving paths and query parameters. Map any changed legacy pages to the closest corresponding pages. Keep the old hostname available for redirects.
 4. Run the live check against the new origin and verify redirects, the brochure, the quote form and the admin login. Verify the domain in Google Search Console, submit `/sitemap.xml` and inspect representative product and language URLs.

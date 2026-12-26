@@ -33,7 +33,7 @@ function structuredData(origin, page, lang, canonical, title, description, image
     url: origin + "/", logo: origin + "/images/aksam-logo.png", image: origin + "/images/og-image.jpg",
     telephone: ["+212661966072", "+212628398500"],
     address: {
-      "@type": "PostalAddress", streetAddress: "Km 5.3, Laghdira",
+      "@type": "PostalAddress", streetAddress: "Km 5,3 RP 3475, Laghdira",
       addressLocality: "Bir Jdid", postalCode: "24150", addressRegion: "Casablanca-Settat", addressCountry: "MA",
     },
     geo: { "@type": "GeoCoordinates", latitude: 33.2795506, longitude: -7.9816468 },

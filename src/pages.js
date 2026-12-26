@@ -70,7 +70,7 @@ function content(page, lang, t, label, quoteLink) {
         <div class="office-phones">${phone}<a href="tel:+212628398500"><bdi dir="ltr">+212 628 39 85 00</bdi></a></div>
         <p>${t("contact.hqValue")}</p><p>${t("contact.hqSub")}</p>
         <h3>${label("pickup")}</h3>
-        <p>${t("footer.signoff")}</p>
+        <p>${t("contact.plantVal")}</p>
         <a class="btn btn--quiet" href="${mapUrl}">${t("contact.mapsBtn")}</a>
         <a class="btn btn--quiet" href="https://wa.me/212661966072?text=${encodeURIComponent(I18N[lang]["contact.waMessage"])}">${t("contact.waBtn")}</a>
       </section>`;
